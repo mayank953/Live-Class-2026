@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain[openai]",
+    "langgraph",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "complaint_desk": "./complaint_desk.py:complaint_desk"
+  },
+  "env": "../../.env",
+  "python_version": "3.11"
+}

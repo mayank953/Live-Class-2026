@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain[openai]",
+    "langgraph",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "memory_desk": "./memory_desk.py:memory_desk"
+  },
+  "env": "../../.env",
+  "python_version": "3.11"
+}
