@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain[openai]",
+    "langgraph",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "refund_desk": "./refund_desk.py:refund_desk"
+  },
+  "env": "../../.env",
+  "python_version": "3.11"
+}

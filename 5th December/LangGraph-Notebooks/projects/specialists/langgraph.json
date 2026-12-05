@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain[openai]",
+    "langgraph",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "specialists": "./specialists.py:specialists"
+  },
+  "env": "../../.env",
+  "python_version": "3.11"
+}

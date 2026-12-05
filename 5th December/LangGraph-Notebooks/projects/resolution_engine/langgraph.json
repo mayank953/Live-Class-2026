@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langchain[openai]",
+    "langgraph",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "resolution_engine": "./resolution_engine.py:resolution_engine"
+  },
+  "env": "../../.env",
+  "python_version": "3.11"
+}
