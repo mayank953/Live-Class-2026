@@ -34,6 +34,8 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 | Code | Ping and error demo (`07_ping_and_errors.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py) |
 | Code | Timeout and cancellation demo (`08_timeout_and_cancellation.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py) |
 | Code | Progress notifications demo (`09_progress_notifications.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py) |
+| Slides | MCP client slides (`MCP-Client.pdf`) | [open](../modules/04-mcp/slides/MCP-Client.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/slides/MCP-Client.pdf) |
+| Slides | MCP lifecycle slides (updated) (`MCP-Lifecycle-updated.pdf`) | [open](../modules/04-mcp/slides/MCP-Lifecycle-updated.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/slides/MCP-Lifecycle-updated.pdf) |
 | Site | Official MCP docs (versions and changes) | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |  |
 | Site | MCP legacy vs modern explainer | [mcp-legacy-vs-modern.netlify.app](https://mcp-legacy-vs-modern.netlify.app/) |  |
 | Doc | LangChain MCP adapter docs | [docs.langchain.com](https://docs.langchain.com) |  |
@@ -101,6 +103,8 @@ Click a time to open the transcript at that moment.
 | [02:48:21](../transcripts/2026-09-20.vtt#L7539) | Ping and error demo | [`07_ping_and_errors.py`](../modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py) | Run live: client.ping returned true; a missing project returned a tool error. |
 | [02:51:24](../transcripts/2026-09-20.vtt#L7669) | Timeout and cancellation demo | [`08_timeout_and_cancellation.py`](../modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py) | Run with a 1-second timeout against the 5-second slow tool, then against list_projects with a temporary sleep added. |
 | [02:54:33](../transcripts/2026-09-20.vtt#L7849) | Progress notifications demo | [`09_progress_notifications.py`](../modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py) | Run live: progress handler printed updates 1 to 4 of 5 from the slow tool. |
+|  | MCP client slides | [`MCP-Client.pdf`](../modules/04-mcp/slides/MCP-Client.pdf) | Slides on MCP clients, sampling, elicitation and the agent loop, shared with this class. |
+|  | MCP lifecycle slides (updated) | [`MCP-Lifecycle-updated.pdf`](../modules/04-mcp/slides/MCP-Lifecycle-updated.pdf) | The updated lifecycle deck, shared with the legacy vs modern MCP material. |
 
 ## Code folders
 

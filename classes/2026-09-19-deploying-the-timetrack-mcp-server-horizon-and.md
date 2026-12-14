@@ -29,6 +29,7 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 | Doc | Steps to deploy a remote MCP server (`steps_to_remote_mcp.txt`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/steps_to_remote_mcp.txt) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/steps_to_remote_mcp.txt) |
 | Code | dummy.py calculator MCP server (`dummy.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/dummy.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/dummy.py) |
 | Code | MCP client examples (mcp-client-and-advanced) (`04_agent_loop.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) |
+| Slides | MCP server slides (`MCP-Server.pdf`) | [open](../modules/04-mcp/slides/MCP-Server.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/slides/MCP-Server.pdf) |
 | Site | Prefect Horizon | [horizon.prefect.io](https://horizon.prefect.io) |  |
 | Site | Vercel | [vercel.com](https://vercel.com) |  |
 | Site | MCP legacy vs modern | [mcp-legacy-vs-modern.netlify.app](https://mcp-legacy-vs-modern.netlify.app/) |  |
@@ -91,6 +92,7 @@ Click a time to open the transcript at that moment.
 | [03:57:33](../transcripts/2026-09-19.vtt#L11949) | Online MCP playground clients | Tool used in class | Described as ways to test a hosted server by manual calls and with AI. |
 | [02:40:05](../transcripts/2026-09-19.vtt#L7319) | MCP client examples (mcp-client-and-advanced) | [`04_agent_loop.py`](../modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) | Client code walked through (agent loop); the instructor planned to run it in the next class. |
 | [02:32:15](../transcripts/2026-09-19.vtt#L6884) | MCP legacy vs modern | [mcp-legacy-vs-modern.netlify.app](https://mcp-legacy-vs-modern.netlify.app/) | Shared as reading for the next class. |
+|  | MCP server slides | [`MCP-Server.pdf`](../modules/04-mcp/slides/MCP-Server.pdf) | Slides on building and deploying MCP servers, shared with the MCP classes. |
 
 ## Code folders
 

@@ -4576,6 +4576,22 @@
     "path": "modules/03-langchain/2026-08-16-custom-middleware/PII_middleware.py",
     "url": null,
     "how_used": "Used while answering a question to show that subclassing PIIMiddleware and overriding before_model replaces its behaviour. The file also holds a related docs example with Outer and Inner middleware using ExtendedModelResponse and Command."
+   },
+   {
+    "t": null,
+    "kind": "notebook",
+    "name": "Assignment 2: agents and prebuilt middleware",
+    "path": "modules/03-langchain/2026-08-08-middleware/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb",
+    "url": null,
+    "how_used": "Homework on agents and the built-in middlewares, shared on 13 Aug (medium and hard tasks)."
+   },
+   {
+    "t": null,
+    "kind": "notebook",
+    "name": "Assignment 1 solutions: LangChain fundamentals",
+    "path": "modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/Assignment_LangChain_Fundamentals_SOLUTIONS.ipynb",
+    "url": null,
+    "how_used": "Worked solutions for the first assignment, shared with this class."
    }
   ],
   "code": [
@@ -6712,6 +6728,14 @@
     "path": null,
     "url": "https://mcp-legacy-vs-modern.netlify.app/",
     "how_used": "Shared as reading for the next class."
+   },
+   {
+    "t": null,
+    "kind": "slides",
+    "name": "MCP server slides",
+    "path": "modules/04-mcp/slides/MCP-Server.pdf",
+    "url": null,
+    "how_used": "Slides on building and deploying MCP servers, shared with the MCP classes."
    }
   ],
   "code": [
@@ -7047,6 +7071,22 @@
     "path": "modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py",
     "url": null,
     "how_used": "Run live: progress handler printed updates 1 to 4 of 5 from the slow tool."
+   },
+   {
+    "t": null,
+    "kind": "slides",
+    "name": "MCP client slides",
+    "path": "modules/04-mcp/slides/MCP-Client.pdf",
+    "url": null,
+    "how_used": "Slides on MCP clients, sampling, elicitation and the agent loop, shared with this class."
+   },
+   {
+    "t": null,
+    "kind": "slides",
+    "name": "MCP lifecycle slides (updated)",
+    "path": "modules/04-mcp/slides/MCP-Lifecycle-updated.pdf",
+    "url": null,
+    "how_used": "The updated lifecycle deck, shared with the legacy vs modern MCP material."
    }
   ],
   "code": [

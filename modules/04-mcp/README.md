@@ -4,7 +4,7 @@ The whole MCP module in one place. Earlier copies of these files in the weekend 
 
 | Path | What it is |
 |---|---|
-| [`slides/`](slides/) | Complete-MCP, MCP-Lifecycle, MCP-Primitives and AI-Updater-Project PDFs |
+| [`slides/`](slides/) | Complete-MCP, MCP-Lifecycle (and the updated version), MCP-Primitives, MCP-Server, MCP-Client and AI-Updater-Project PDFs |
 | [`p2_MCP_Architecture.ipynb`](p2_MCP_Architecture.ipynb), [`v4a_primitives_notebook.ipynb`](v4a_primitives_notebook.ipynb) | Architecture and primitives notebooks |
 | [`mcp-warmup/`](mcp-warmup/) | First warm-up server, then primitives and auth (`server.py`, `mcp_server_with_primitives.py`, `server_with_auth.py`) |
 | [`mcp_wiretap.py`](mcp_wiretap.py), [`wiretap-live.log`](wiretap-live.log) | Relay that logs every JSON-RPC message between host and server, and a sample log |
