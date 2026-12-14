@@ -1,0 +1,69 @@
+[
+  {
+    "id": "00-orientation",
+    "title": "Orientation",
+    "summary": "What the course covers, how classes run, and the tools and accounts you need.",
+    "folder": "modules/00-orientation",
+    "from": "2026-06-21", "to": "2026-06-21"
+  },
+  {
+    "id": "01-python-and-pydantic",
+    "title": "Python and Pydantic",
+    "summary": "Python set-up with uv, the Python you need for agents, calling an AI API, and validating data with Pydantic.",
+    "folder": "modules/01-python-and-pydantic",
+    "from": "2026-06-27", "to": "2026-07-04"
+  },
+  {
+    "id": "02-agents-in-pure-python",
+    "title": "Agents in pure Python",
+    "summary": "How an agent works with no framework: the model, memory, tools and the agentic loop, built as Project 0.",
+    "folder": "modules/02-agents-in-pure-python",
+    "from": "2026-07-05", "to": "2026-07-11"
+  },
+  {
+    "id": "03-langchain",
+    "title": "LangChain",
+    "summary": "Models, messages, structured output, tools, agents, memory, middleware, runtime and human-in-the-loop.",
+    "folder": "modules/03-langchain",
+    "from": "2026-07-12", "to": "2026-08-22"
+  },
+  {
+    "id": "04-mcp",
+    "title": "Model Context Protocol (MCP)",
+    "summary": "Why MCP exists, its architecture and primitives, the lifecycle and JSON-RPC, building, deploying and calling MCP servers.",
+    "folder": "modules/04-mcp",
+    "from": "2026-08-23", "to": "2026-09-20"
+  },
+  {
+    "id": "05-langchain-mcp-and-multi-agent",
+    "title": "MCP in LangChain and multi-agent patterns",
+    "summary": "Using MCP servers from LangChain agents, then the main multi-agent patterns: subagents, handoffs, routers and skills.",
+    "folder": "modules/05-langchain-mcp-and-multi-agent",
+    "from": "2026-09-27", "to": "2026-10-04"
+  },
+  {
+    "id": "06-meridian-ai",
+    "title": "Project 1: Meridian AI",
+    "summary": "An end-to-end audit assistant: settings and logging, RAG, LangChain agents, FastAPI, a React screen, Docker and Google Cloud.",
+    "folder": "modules/06-meridian-ai",
+    "repo": "https://github.com/mayank953/meridian-ai-learner",
+    "slides": "https://meridian-ai-course.netlify.app",
+    "from": "2026-10-10", "to": "2026-10-31"
+  },
+  {
+    "id": "07-crossexam",
+    "title": "Project 2: CrossExam",
+    "summary": "A forward-deployed-engineer build from a client problem to a cloud deployment, one git branch per build step.",
+    "folder": "modules/07-crossexam",
+    "repo": "https://github.com/mayank953/crossexam-project",
+    "slides": "https://crossexam-course.netlify.app/",
+    "from": "2026-11-01", "to": "2026-11-28"
+  },
+  {
+    "id": "08-langgraph",
+    "title": "LangGraph",
+    "summary": "State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph.",
+    "folder": "modules/08-langgraph",
+    "from": "2026-11-29", "to": "2026-12-31"
+  }
+]

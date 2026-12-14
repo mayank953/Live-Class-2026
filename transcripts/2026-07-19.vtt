@@ -1,0 +1,2110 @@
+WEBVTT
+
+1
+00:00:01.521 --> 00:00:05.140
+Mayank: Yes, okay, good. So
+
+
+2
+00:00:25.901 --> 00:00:34.161
+Mayank: Cool, yeah. So, yeah, I think we are good to begin. Kindly send Lanchain.ipynb file, please. It has already been shared, I believe, right, everyone?
+
+
+3
+00:00:35.731 --> 00:00:38.121
+Mayank: I think even the file has already been shared.
+
+
+4
+00:00:38.821 --> 00:00:41.531
+Mayank: Can you check? Voice is equing. One minute.
+
+
+5
+00:00:45.041 --> 00:00:45.861
+Mayank: Strange.
+
+
+6
+00:00:48.591 --> 00:00:50.240
+Mayank: I think it should be fine, yeah.
+
+
+7
+00:00:51.471 --> 00:00:54.391
+Mayank: IPYNB file is there in GitHub, it is there on
+
+
+8
+00:00:54.531 --> 00:00:59.571
+Mayank: The collab file has also been shared, so please refresh, everyone.
+
+
+9
+00:01:00.391 --> 00:01:06.211
+Mayank: Like, just after the class only, I shared that, so yeah, there is nothing which actually is left, okay?
+
+
+10
+00:01:08.991 --> 00:01:09.741
+Mayank: Okay.
+
+
+11
+00:01:21.571 --> 00:01:24.051
+Mayank: Oh, just give me a minute here.
+
+
+12
+00:01:26.211 --> 00:01:27.151
+Mayank: Shalom.
+
+
+13
+00:01:28.091 --> 00:01:29.491
+Mayank: Let's start.
+
+
+14
+00:01:29.671 --> 00:01:32.320
+Mayank: Where were we yesterday? Let me quickly see.
+
+
+15
+00:01:34.081 --> 00:01:37.781
+Mayank: Just give me a minute, everyone. If anyone has any quick doubts, meanwhile, you can let
+
+
+16
+00:01:56.601 --> 00:02:00.591
+Mayank: Excalidraw I'm sharing. For that, just give me a minute. Excalidra
+
+
+17
+00:02:12.771 --> 00:02:15.130
+Mayank: Just a second, one minute, everyone, I'm just…
+
+
+18
+00:02:15.551 --> 00:02:17.820
+Mayank: Exporting the schedule for all of you.
+
+
+19
+00:02:44.921 --> 00:02:46.261
+Mayank: Great.
+
+
+20
+00:02:50.491 --> 00:02:55.651
+Mayank: So, we are at 8, 10, yeah, cool. So, I think we can begin, let me… Thank you.
+
+
+21
+00:03:01.631 --> 00:03:03.540
+Mayank: So you just,
+
+
+22
+00:03:03.661 --> 00:03:08.501
+Mayank: So I'm taking class at night as well, so all the things regarding that was open.
+
+
+23
+00:03:08.901 --> 00:03:13.660
+Mayank: Which I need to close. Before that class, I have to do the vice versa. Okay, Chalo.
+
+
+24
+00:03:13.921 --> 00:03:14.691
+Mayank: Great.
+
+
+25
+00:03:15.301 --> 00:03:20.911
+Mayank: Now I'm sharing my… starting to share my screen, everyone, okay?
+
+
+26
+00:03:21.581 --> 00:03:25.001
+Mayank: So, confirm me once you should be able to see it.
+
+
+27
+00:03:25.431 --> 00:03:27.050
+Mayank: And then we can begin.
+
+
+28
+00:03:31.401 --> 00:03:32.271
+Mayank: Good.
+
+
+29
+00:03:32.391 --> 00:03:35.570
+Mayank: Now you should be able to see my screen, everyone, okay?
+
+
+30
+00:03:36.231 --> 00:03:37.691
+Mayank: Screen should be visible now.
+
+
+31
+00:03:38.441 --> 00:03:43.660
+Mayank: For people who are asking for this Excalidraw, let me try to export it just quickly.
+
+
+32
+00:03:43.971 --> 00:03:45.341
+Mayank: And upload it.
+
+
+33
+00:03:51.341 --> 00:04:01.680
+Mayank: So again, they are pretty heavy in size because of all the diagrams, etc. Cool. I think we can begin. Anyone has any major doubts? Looks like your sleep was not completed. Nini, today I slept.
+
+
+34
+00:04:03.531 --> 00:04:05.150
+Mayank: Today, I actually slept.
+
+
+35
+00:04:12.301 --> 00:04:13.121
+Mayank: Great.
+
+
+36
+00:04:16.561 --> 00:04:24.760
+Mayank: So this — everyone, can you please check for me if now you're able to access the diagrams? This Excalidraw diagram, are you able to access?
+
+
+37
+00:04:26.171 --> 00:04:27.731
+Mayank: I have uploaded it.
+
+
+38
+00:04:28.371 --> 00:04:29.181
+Mayank: Okay.
+
+
+39
+00:04:29.771 --> 00:04:30.951
+Mayank: Can you check it now?
+
+
+40
+00:04:31.751 --> 00:04:32.941
+Mayank: On craft.
+
+
+41
+00:04:33.181 --> 00:04:47.760
+Mayank: It's on Kraft, okay? Shalom. Let me quickly see, Hamayan, how do you manage your time as founder? Not sure. That you will check up any other way. Does Agentic AI support explainability? How can I check this in terms of decision makings? I didn't get the question, Balaji.
+
+
+42
+00:04:47.761 --> 00:04:53.640
+Mayank: I know you experienced it a lot of time and last time when you experienced the difference between Grok and OpenRouter. Both of these are different
+
+
+43
+00:04:53.681 --> 00:04:58.330
+Mayank: ask you about one streaming question. We are going to cover on streaming, don't worry, okay?
+
+
+44
+00:04:59.451 --> 00:05:03.281
+Mayank: What exactly is streaming? Can you see my text? Yes, Mallika.
+
+
+45
+00:05:04.531 --> 00:05:06.101
+Mayank: Access denied.
+
+
+46
+00:05:06.801 --> 00:05:11.030
+Mayank: Let it upload now. It is 22 MB file. Let it upload.
+
+
+47
+00:05:11.211 --> 00:05:13.490
+Mayank: Just give me two… give it a minute, okay?
+
+
+48
+00:05:14.111 --> 00:05:17.440
+Mayank: Give it a minute, give it a minute, everyone, give it a minute, okay?
+
+
+49
+00:05:17.791 --> 00:05:18.581
+Mayank: Cello.
+
+
+50
+00:05:19.501 --> 00:05:27.381
+Mayank: Joined course yesterday, he should be good to continue, should be fine, okay? Let's, continue, everyone, let me just quickly…
+
+
+51
+00:05:27.801 --> 00:05:29.551
+Mayank: Remove any distractions.
+
+
+52
+00:05:36.841 --> 00:05:39.981
+Mayank: And… Let's move forward.
+
+
+53
+00:05:41.011 --> 00:05:52.681
+Mayank: Sharma, great. So, let me first quickly help you revise everyone. So, what I will do, I will quickly just rejoin this particular collab. I think this is the best point of contact.
+
+
+54
+00:05:53.001 --> 00:05:56.171
+Mayank: Further, I think I have to open VS Studio Code as well.
+
+
+55
+00:05:56.271 --> 00:05:57.051
+Mayank: Okay.
+
+
+56
+00:05:58.091 --> 00:06:00.170
+Mayank: So, VS Code we have to open.
+
+
+57
+00:06:05.171 --> 00:06:10.321
+Mayank: Craft, yes. On craft, it should be visible now, everyone. If you will see now, I think it should be vis
+
+
+58
+00:06:11.071 --> 00:06:12.650
+Mayank: It should have been uploaded now.
+
+
+59
+00:06:25.701 --> 00:06:33.191
+Mayank: Great. So everyone, let's quickly revise, and as I said before, all the things which I'm teaching, right, they have been provided to you.
+
+
+60
+00:06:33.321 --> 00:06:36.681
+Mayank: So I hope all of you are aware that what all I'm teaching
+
+
+61
+00:06:37.061 --> 00:06:41.021
+Mayank: As a very good revision thing I have provided, how many of you have accessed the same?
+
+
+62
+00:06:41.351 --> 00:06:43.330
+Mayank: How many of you have access to SIM?
+
+
+63
+00:06:46.141 --> 00:06:48.061
+Mayank: This thing, I hope all of you have accessed.
+
+
+64
+00:06:48.191 --> 00:06:48.991
+Mayank: Okay.
+
+
+65
+00:06:50.591 --> 00:06:51.491
+Mayank: Oh.
+
+
+66
+00:06:51.831 --> 00:06:52.661
+Mayank: Yeah.
+
+
+67
+00:06:53.641 --> 00:06:55.001
+Mayank: One problem at a time.
+
+
+68
+00:06:57.901 --> 00:06:58.601
+Mayank: Okay.
+
+
+69
+00:07:12.171 --> 00:07:14.271
+Mayank: It is there. It is opening.
+
+
+70
+00:07:16.471 --> 00:07:18.870
+Mayank: Everyone, it is there, and it is opening, Mut
+
+
+71
+00:07:18.981 --> 00:07:20.740
+Mayank: Why are you saying it's not?
+
+
+72
+00:07:25.591 --> 00:07:27.540
+Mayank: I can see it's opening.
+
+
+73
+00:07:28.261 --> 00:07:35.120
+Mayank: Why so many people are saying it's not opening? Can you please refresh, Edmadlab? I hope everyone, you are basically refreshing things.
+
+
+74
+00:07:35.601 --> 00:07:43.900
+Mayank: Like, extremely sorry, but… Hello again, let's refresh, it's 22MB, it's a big file, right? C
+
+
+75
+00:07:44.951 --> 00:08:01.121
+Mayank: Great. So let's quickly refresh everyone. We started Lanchain properly yesterday, but what do you mean by properly, Mayank? And why do you take one month for it? Because Mayank likes to cover things from depth. And you will see that as we move forward, why it's going to be very, very helpful.
+
+
+76
+00:08:01.121 --> 00:08:08.451
+Mayank: And yeah, for the first two, two and a half months, that is going to be our approach, to master each and everything in depth, and then we will see the…
+
+
+77
+00:08:09.331 --> 00:08:16.340
+Mayank: returns of the same, for sure. Now, coming back, everyone, we learned yesterday about all the different, different LANG
+
+
+78
+00:08:16.821 --> 00:08:18.161
+Mayank: Family things.
+
+
+79
+00:08:18.541 --> 00:08:21.811
+Mayank: In that, it is LangGraph, Lanchain, Deep Agents, and
+
+
+80
+00:08:22.181 --> 00:08:30.060
+Mayank: Langflow and every other thing is not official Lanchain.inc company offering, so that is why it has been not covered here.
+
+
+81
+00:08:31.501 --> 00:08:46.090
+Mayank: I gave you via this, like, to be very honest, this diagram should be much important to see, like how Lanchain gives you the foundation and structure steel. Lanchain fabricated rooms snap together, create agents, and deep agent is kind of already being built.
+
+
+82
+00:08:46.251 --> 00:08:51.961
+Mayank: This is a good starting point always, because it's middle way of things being built?
+
+
+83
+00:08:52.101 --> 00:08:56.371
+Mayank: and where you still are having lots of control. So, Lanchain is what we are starting.
+
+
+84
+00:08:56.831 --> 00:08:57.861
+Mayank: Now…
+
+
+85
+00:08:58.150 --> 00:09:05.651
+Mayank: Again, I discussed a little bit about Landsmith as well, because that is something, of course, which we will cover. And I told you that how…
+
+
+86
+00:09:05.941 --> 00:09:10.661
+Mayank: what an agent actually does, and how Lanchain kind of create this kind of a thing.
+
+
+87
+00:09:10.911 --> 00:09:21.610
+Mayank: Now, everyone we discussed about agent is equal to model plus hardness, that we have a model, okay, which, like, AIC, AI is generally just a model, if you think about this.
+
+
+88
+00:09:22.061 --> 00:09:24.621
+Mayank: AI is nothing but the model.
+
+
+89
+00:09:25.441 --> 00:09:27.811
+Mayank: LLM, ChatGPT Sonnet.
+
+
+90
+00:09:27.971 --> 00:09:36.901
+Mayank: OpenAI, anything which you want to say, that is just what AI is. Anything which you are getting around it is something being created.
+
+
+91
+00:09:37.021 --> 00:09:42.841
+Mayank: I would ask a question to check your understanding. Is Claude Webb An AI or an agent?
+
+
+92
+00:09:43.341 --> 00:09:45.500
+Mayank: Now that you have learned so many things with me.
+
+
+93
+00:09:45.751 --> 00:09:49.011
+Mayank: Is this Claude? Is this AI or an agent?
+
+
+94
+00:09:56.971 --> 00:09:57.911
+Mayank: Agent?
+
+
+95
+00:09:58.121 --> 00:10:02.000
+Mayank: I think if you are… if you have now studied with me.
+
+
+96
+00:10:02.231 --> 00:10:15.971
+Mayank: You should know that it's an agent. It's not just a simple AI because it has a memory. It can interact with multiple tools. And of course, this model is just a part of it. So with that, everyone, let's quickly move forward.
+
+
+97
+00:10:16.151 --> 00:10:20.671
+Mayank: And we learned the Lanchain journey, and of course, how it has changed a lot.
+
+
+98
+00:10:21.421 --> 00:10:24.931
+Mayank: In lieu of that, it is very, very important to understand that.
+
+
+99
+00:10:25.371 --> 00:10:39.190
+Mayank: We are majorly going to focus on this version, v1.0. This is a very, very important version, the latest version, and majorly, I have seen, and the reason I have to spend so much time on Lanchain myself as well.
+
+
+100
+00:10:39.341 --> 00:10:43.220
+Mayank: Is that no one has taught this version in this much depth?
+
+
+101
+00:10:43.451 --> 00:10:48.171
+Mayank: All the recordings, everything which you will get, you will get for previous versions, okay?
+
+
+102
+00:10:48.401 --> 00:10:52.580
+Mayank: With respect to that, everyone, let's… we then jump on to the practical learning.
+
+
+103
+00:10:52.721 --> 00:10:58.521
+Mayank: I help you set up your complete environment, if you all remember. This is where we set up our
+
+
+104
+00:10:58.711 --> 00:11:01.960
+Mayank: Overall UV environment.
+
+
+105
+00:11:02.871 --> 00:11:06.961
+Mayank: In this, in the learning part, we have this,
+
+
+106
+00:11:07.511 --> 00:11:12.280
+Mayank: Part 1 where we set up our OpenAI API key, which I will have to create again.
+
+
+107
+00:11:12.411 --> 00:11:17.880
+Mayank: And in Lanchain, this Collab notebook also, I have just uploaded everything here.
+
+
+108
+00:11:18.531 --> 00:11:32.121
+Mayank: Now, moving forward, everyone, now moving forward, let's continue, and the whole thing, this link has already been shared with you. If you want, you can download this IPYNB. Anyone with the link, I think, is a viewer, okay?
+
+
+109
+00:11:32.731 --> 00:11:38.510
+Mayank: So, yeah, not sure why this is specific… specifically asked, but yes.
+
+
+110
+00:11:38.731 --> 00:11:41.731
+Mayank: Each and every one of you are able to view the same, okay?
+
+
+111
+00:11:42.051 --> 00:11:42.841
+Mayank: Cholo.
+
+
+112
+00:11:43.231 --> 00:11:47.620
+Mayank: Great. With respect to that, everyone, now can you give me 3 yeses?
+
+
+113
+00:11:47.861 --> 00:11:49.731
+Mayank: Able to see my screen?
+
+
+114
+00:11:51.571 --> 00:11:53.911
+Mayank: right? Cool.
+
+
+115
+00:11:55.721 --> 00:12:04.620
+Mayank: What is the difference between Gen AI, Agentic AI, and AI Agent? One line explanation. Dr. Kumar Sabud let's shoot towards the end. In the starting, I must have cleared it out, okay
+
+
+116
+00:12:04.781 --> 00:12:06.211
+Mayank: Great. Ciao.
+
+
+117
+00:12:06.681 --> 00:12:10.560
+Mayank: Let's begin then. Where we are, where we are, yeah.
+
+
+118
+00:12:11.461 --> 00:12:14.791
+Mayank: So, I will quickly help you revise this as well, like, what all we did here.
+
+
+119
+00:12:14.901 --> 00:12:17.960
+Mayank: And let me create a OpenAI key, okay?
+
+
+120
+00:12:20.721 --> 00:12:25.470
+Mayank: So, in the fear of losing my key, I deleted that, of course. Let me recreate it.
+
+
+121
+00:12:32.461 --> 00:12:39.541
+Mayank: And in lieu of that, I hope all of you are also not losing out on your keys. Please take care of them.
+
+
+122
+00:12:50.691 --> 00:13:00.830
+Mayank: Be generous, Mike, you can share it. Yeah, if I will share it, I think it is having… this account is having less than $5 only, so anyway, we will not be able to use it for long.
+
+
+123
+00:13:02.181 --> 00:13:03.950
+Mayank: Cheetah, let's go.
+
+
+124
+00:13:07.091 --> 00:13:10.510
+Mayank: I hope you're not able to access it from here That would be fine, no?
+
+
+125
+00:13:27.401 --> 00:13:28.461
+Mayank: It's connected.
+
+
+126
+00:13:30.241 --> 00:13:31.071
+Mayank: Let's do it
+
+
+127
+00:13:37.601 --> 00:13:40.741
+Mayank: Secret opening. It does not exist. Let me refresh it.
+
+
+128
+00:13:41.911 --> 00:13:51.730
+Mayank: And, all of you as well, please make sure that you are, just… you are, like, pretty clear about your keys, okay? So don't just lose them up if you have… yeah.
+
+
+129
+00:13:52.171 --> 00:13:56.510
+Mayank: So… OpenAI API key.
+
+
+130
+00:13:58.891 --> 00:13:59.761
+Mayank: Thank you.
+
+
+131
+00:14:01.651 --> 00:14:02.871
+Mayank: Check what it is.
+
+
+132
+00:14:05.601 --> 00:14:06.891
+Mayank: And we should be good.
+
+
+133
+00:14:08.551 --> 00:14:09.671
+Mayank: Then this.
+
+
+134
+00:14:10.381 --> 00:14:11.061
+Mayank: this.
+
+
+135
+00:14:13.341 --> 00:14:14.201
+Mayank: Access.
+
+
+136
+00:14:16.751 --> 00:14:22.100
+Mayank: Okay, so following the best practices, because all of you might also need it, now we should be able to get it.
+
+
+137
+00:14:23.831 --> 00:14:28.751
+Mayank: Let me just get… 0 minus 3.
+
+
+138
+00:14:38.991 --> 00:14:40.690
+Mayank: It's a previous one.
+
+
+139
+00:14:42.071 --> 00:14:49.240
+Mayank: One minute, everyone, okay? Let me set it up only. Sorry, bye-by extremely sorry for this.
+
+
+140
+00:14:59.241 --> 00:15:00.371
+Mayank: What's the note taking?
+
+
+141
+00:15:34.501 --> 00:15:36.800
+Mayank: One minute. Oh, just a second.
+
+
+142
+00:15:46.991 --> 00:15:58.181
+Mayank: Cool, yeah, so sorry for this, seems like it has been fixed now. So, let us quickly just move forward without wasting time. We have to make sure that we can cover this up…
+
+
+143
+00:15:58.791 --> 00:15:59.931
+Mayank: So…
+
+
+144
+00:16:05.211 --> 00:16:20.900
+Mayank: So, now to move forward, everyone, majorly what we are focusing on is to make sure that in the Lanchain space, we are able to understand about models in depth. Now, I want that you give me the answer in yes and no. We are able to use a model in Lanchain
+
+
+145
+00:16:21.061 --> 00:16:23.410
+Mayank: We are able to use a model.
+
+
+146
+00:16:23.951 --> 00:16:24.691
+Mayank: Right?
+
+
+147
+00:16:25.001 --> 00:16:30.330
+Mayank: But, see, now what happened is that, of course, our work as a developer
+
+
+148
+00:16:30.431 --> 00:16:40.940
+Mayank: as an Agentic AI or AI engineer, doesn't just stop at a point where, hey, if you're able to easily use a particular, let's say.
+
+
+149
+00:16:41.121 --> 00:16:42.081
+Mayank: Yawn.
+
+
+150
+00:16:42.461 --> 00:16:47.181
+Mayank: AI, that's all, no. We need to make sure that how can we further
+
+
+151
+00:16:47.361 --> 00:16:54.851
+Mayank: work on making AI better, okay? For the same, of course, there are lots of things which normal people would never know.
+
+
+152
+00:16:55.021 --> 00:16:57.471
+Mayank: They would just come to this quick start.
+
+
+153
+00:16:57.701 --> 00:17:06.581
+Mayank: create an agent, and be very happy that, hey, see, it is easy. It is how easy it is to use Lanchain. We can create anything from here.
+
+
+154
+00:17:06.751 --> 00:17:22.850
+Mayank: These people, they would always be like, okay, I learned how to get an agent in Lanchain, those 5 minutes video, master Lanchain in 5 minutes, this is how you create it, just change these things up. Well, this is not what we are doing. We need to understand each and everything which is provided, right?
+
+
+155
+00:17:22.921 --> 00:17:30.210
+Mayank: By your overall different, different features, which is there in Langchain.
+
+
+156
+00:17:30.351 --> 00:17:35.810
+Mayank: With respect to the models, okay? So that is where everyone we understood first about the model in depth.
+
+
+157
+00:17:35.971 --> 00:17:44.861
+Mayank: And then moving forward, we also understood about invocating or initializing a model. Now, there were two ways of doing this.
+
+
+158
+00:17:45.061 --> 00:17:47.841
+Mayank: Init chat model and model class.
+
+
+159
+00:17:48.671 --> 00:18:02.930
+Mayank: So when we were initializing or calling a model, we were able to do the same in two ways, initChatModels and model class. Then we further saw that how we are able to easily just have any model called.
+
+
+160
+00:18:03.081 --> 00:18:05.840
+Mayank: And further, there were integrations as well.
+
+
+161
+00:18:06.121 --> 00:18:10.870
+Mayank: And in the integrations, majorly, we were able to see each and everything.
+
+
+162
+00:18:11.021 --> 00:18:23.141
+Mayank: We understood with respect to both OpenAI, which we have been using, and of course by using OpenRouter as well. So with respect to that, let's now move forward towards the end.
+
+
+163
+00:18:23.411 --> 00:18:26.251
+Mayank: And this is where everyone we have.
+
+
+164
+00:18:27.221 --> 00:18:31.310
+Mayank: installed Lanchain Open Router, so let me just quickly install it.
+
+
+165
+00:18:31.751 --> 00:18:32.741
+Mayank: Then…
+
+
+166
+00:18:32.981 --> 00:18:41.760
+Mayank: Yeah, so then we can just quickly see Hello World. Since my complete collab has restarted, I will have to install a few of the libraries again.
+
+
+167
+00:18:42.211 --> 00:18:45.470
+Mayank: But, that should be fine. I think it should not be a major problem.
+
+
+168
+00:18:46.321 --> 00:18:53.120
+Mayank: Let me see, I think my key must have been disabled, user not found, so totally makes sense. I have to actually…
+
+
+169
+00:18:53.391 --> 00:18:56.771
+Mayank: make sure that I disable my key.
+
+
+170
+00:18:57.561 --> 00:19:01.301
+Mayank: And let me quickly just create another key here.
+
+
+171
+00:19:01.981 --> 00:19:03.121
+Mayank: So new.
+
+
+172
+00:19:04.911 --> 00:19:05.861
+Mayank: Jean?
+
+
+173
+00:19:07.951 --> 00:19:10.200
+Mayank: And we can just keep it for, say, one day.
+
+
+174
+00:19:12.701 --> 00:19:16.000
+Mayank: So, creating the same everyone, I can now go back.
+
+
+175
+00:19:17.401 --> 00:19:18.991
+Mayank: And copy the same.
+
+
+176
+00:19:27.231 --> 00:19:46.440
+Mayank: So, just by changing my key and making it right, I hope all of you are able to see that how I was able to get the answer. It called Gemini 2.5 flash light on auto, okay? We can, of course, call any free model as well, and we were able to get the response. Everywhere, I think, I will have to
+
+
+177
+00:19:46.581 --> 00:19:47.971
+Mayank: Just quickly.
+
+
+178
+00:19:48.471 --> 00:19:49.901
+Mayank: Correct, Mikey.
+
+
+179
+00:19:50.021 --> 00:19:53.290
+Mayank: And yes, just like that, I was able to get my response, everyone.
+
+
+180
+00:19:53.471 --> 00:20:02.380
+Mayank: Now, in the last, we were able to also see how to use an OpenRouter free key. So free key by OpenRouter.
+
+
+181
+00:20:02.551 --> 00:20:05.221
+Mayank: This is where we also discussed that how.
+
+
+182
+00:20:05.451 --> 00:20:10.371
+Mayank: By using a single remote, or single node.
+
+
+183
+00:20:10.571 --> 00:20:18.050
+Mayank: We can have each and everything worked upon, right? So, in that sense, I told you that what is the difference between
+
+
+184
+00:20:18.241 --> 00:20:20.801
+Mayank: AI models, which are free and paid.
+
+
+185
+00:20:21.071 --> 00:20:24.491
+Mayank: So, paid AI models like OpenAI, Anthropic, Gemini
+
+
+186
+00:20:24.631 --> 00:20:30.031
+Mayank: Free are provided by Open Router, Grok, and NVIDIA and other company.
+
+
+187
+00:20:30.281 --> 00:20:36.761
+Mayank: But, as we discussed, that it is not actually free. The same is training on your data.
+
+
+188
+00:20:37.181 --> 00:20:40.210
+Mayank: Going forward, I explain you that how
+
+
+189
+00:20:40.321 --> 00:20:43.560
+Mayank: Models are closed sourced and open source.
+
+
+190
+00:20:43.861 --> 00:20:51.261
+Mayank: Now, just like we have open router, everyone, where we can see all the models. So, in open router.
+
+
+191
+00:20:51.511 --> 00:21:03.611
+Mayank: we have all the different, different models, and we learned about that what are the limit as well. That, hey, you cannot keep on using AI for free, because someone is getting paid and you are being charged for that.
+
+
+192
+00:21:03.861 --> 00:21:07.790
+Mayank: And I showed you that how open router free has limits.
+
+
+193
+00:21:08.761 --> 00:21:14.671
+Mayank: 20 requests per minute, and 50 requests per day, even for the free tier usage.
+
+
+194
+00:21:15.531 --> 00:21:19.980
+Mayank: That means, even though I'm using this open router free
+
+
+195
+00:21:20.101 --> 00:21:23.051
+Mayank: Or if I'm using NVIDIA Nemotron 3,
+
+
+196
+00:21:23.251 --> 00:21:26.391
+Mayank: I cannot make more than 50 requests per day.
+
+
+197
+00:21:27.051 --> 00:21:33.091
+Mayank: Now, in a similar manner, everyone, we have something known as GROQ, G-R-O-Q.
+
+
+198
+00:21:34.321 --> 00:21:35.311
+Mayank: Grok?
+
+
+199
+00:21:35.441 --> 00:21:47.011
+Mayank: is having, if I go on Grok models, Grok is majorly having Open source models.
+
+
+200
+00:21:47.131 --> 00:21:48.821
+Mayank: I will repeat the same again.
+
+
+201
+00:21:48.941 --> 00:21:54.241
+Mayank: Grok is majorly having Open source models.
+
+
+202
+00:21:54.631 --> 00:21:59.200
+Mayank: If the model is open source, you just have to host it on the Infra.
+
+
+203
+00:21:59.441 --> 00:22:09.741
+Mayank: and pay for infra, which Groq is happily doing for you. Now, same approach happens where we can go and create a key. So I could go here and create a key.
+
+
+204
+00:22:10.091 --> 00:22:26.821
+Mayank: Using this particular key, everyone, I would be able to access and just run my, or power up my Lanchain agents. So there is a chat grok, which we can directly use. To access grok models, you will need a grok account and get an API key.
+
+
+205
+00:22:27.181 --> 00:22:30.151
+Mayank: Again, we just have to set the key, nothing difficult here.
+
+
+206
+00:22:30.301 --> 00:22:36.231
+Mayank: And easily then we can call it just like any other thing, so just we have to do pip install lanchain grok.
+
+
+207
+00:22:36.511 --> 00:22:47.220
+Mayank: So, with that, everyone, with this thing clear, now let's move forward. Like, now we know that, okay, how can we power up our AI? So, with that, let's move forward. And…
+
+
+208
+00:22:47.411 --> 00:22:57.131
+Mayank: For the timing, now let's understand about, but these models are not as powerful as Anthropic or OpenAI. Some are yes, but that's a trade-off, right? If you're using it for free.
+
+
+209
+00:22:57.971 --> 00:22:58.731
+Mayank: Okay.
+
+
+210
+00:22:59.031 --> 00:23:00.331
+Mayank: Free food is never good.
+
+
+211
+00:23:00.671 --> 00:23:01.620
+Mayank: So, yeah.
+
+
+212
+00:23:03.851 --> 00:23:12.560
+Mayank: Now, let's quickly understand about the parameters, everyone. Now, there are some basic parameters, I think, which we have been playing around.
+
+
+213
+00:23:12.811 --> 00:23:19.331
+Mayank: Number one being model. Of course, we have to provide which model we are using. So, again.
+
+
+214
+00:23:19.941 --> 00:23:24.790
+Mayank: Whenever we initialized our chat model, this inner chat model.
+
+
+215
+00:23:24.991 --> 00:23:27.331
+Mayank: I hope all of you understand that how.
+
+
+216
+00:23:27.611 --> 00:23:33.401
+Mayank: If I write again, Model equals init chat model.
+
+
+217
+00:23:33.911 --> 00:23:37.941
+Mayank: In this, the number one requirement, everyone, is to make sure
+
+
+218
+00:23:38.051 --> 00:23:44.260
+Mayank: that we are providing the model. So, you can see that how it expects model.
+
+
+219
+00:23:44.521 --> 00:23:45.961
+Mayank: Model provider.
+
+
+220
+00:23:47.751 --> 00:23:49.321
+Mayank: Configurable fields.
+
+
+221
+00:23:49.801 --> 00:23:51.221
+Mayank: Config prefix.
+
+
+222
+00:23:51.631 --> 00:23:54.620
+Mayank: keyword arguments. So, if I go back.
+
+
+223
+00:23:54.931 --> 00:23:59.870
+Mayank: And if I see the documentation, you have to provide the model, which is very, very important.
+
+
+224
+00:24:00.101 --> 00:24:05.701
+Mayank: Then API key, the key required for authenticating with the model's provider.
+
+
+225
+00:24:05.941 --> 00:24:13.811
+Mayank: This is usually issued when you sign up for access of the model. So again, it is not a required thing here.
+
+
+226
+00:24:13.951 --> 00:24:21.731
+Mayank: focus on this. Small, small things which we need to focus on. The reason it is not required, everyone, because normally if you're using OpenAI,
+
+
+227
+00:24:22.111 --> 00:24:25.951
+Mayank: Lanchain assumes that you will be having OpenAI API key.
+
+
+228
+00:24:26.241 --> 00:24:43.840
+Mayank: Anthropic, AnthropicAPIKey, OpenRouterAPIKey. In a similar case, again, we have temperature, we have max tokens, limit the total number of tokens in the response, effectively controlling how long the output can be.
+
+
+229
+00:24:43.971 --> 00:24:48.101
+Mayank: In many of your open router calls, many of you might get an error.
+
+
+230
+00:24:48.711 --> 00:24:55.750
+Mayank: Where it will be giving an error that, hey, the output is going above this particular limit, etc.
+
+
+231
+00:24:56.051 --> 00:25:03.121
+Mayank: Change this max token to that limit, 66538 or something, I guess many of you might be getting.
+
+
+232
+00:25:03.261 --> 00:25:04.781
+Mayank: Just change that thing.
+
+
+233
+00:25:04.951 --> 00:25:06.251
+Mayank: And, it will be fine.
+
+
+234
+00:25:06.561 --> 00:25:17.031
+Mayank: Timeout, maximum time in second to wait for a response for the model before canceling the request, I think pretty simple. And maximum retries. So maximum number of retries, default is 6.
+
+
+235
+00:25:17.301 --> 00:25:21.560
+Mayank: I think it makes a lot of sense. These all are pretty straightforward, so I can just copy this.
+
+
+236
+00:25:22.551 --> 00:25:23.321
+Mayank: Right?
+
+
+237
+00:25:23.721 --> 00:25:27.950
+Mayank: Just to show you, paste it here. So these are all which were supported, everyone.
+
+
+238
+00:25:28.831 --> 00:25:36.781
+Mayank: And these are all the keywords argument. What do we mean by keywords argument? They are provided along with their
+
+
+239
+00:25:37.071 --> 00:25:42.411
+Mayank: keys. So, temperature will be set to model, timeout, max retries.
+
+
+240
+00:25:42.671 --> 00:25:48.601
+Mayank: Max tokens. All of these are being sent, and that is how we get our answer.
+
+
+241
+00:25:48.980 --> 00:25:49.971
+Mayank: No?
+
+
+242
+00:25:50.161 --> 00:25:53.161
+Mayank: Everyone, let's move forward, and let's see…
+
+
+243
+00:25:55.161 --> 00:25:58.120
+Mayank: I think we already have the… the…
+
+
+244
+00:25:58.781 --> 00:26:03.801
+Mayank: One minute, yeah. I think we already have seen the user and the… Message.
+
+
+245
+00:26:04.960 --> 00:26:07.711
+Mayank: Just a second, we saw the user.
+
+
+246
+00:26:08.921 --> 00:26:09.891
+Mayank: message.
+
+
+247
+00:26:11.531 --> 00:26:12.230
+Mayank: Yep.
+
+
+248
+00:26:12.351 --> 00:26:24.230
+Mayank: So in here, everyone, now we have already seen this user message. You're not aware about temperature. How many of you don't know what temperature is? I think I discussed and told you what the temperature was.
+
+
+249
+00:26:27.460 --> 00:26:33.601
+Mayank: I remember telling you that how temperature, if it is high, it is randomness, more random and creative answer, if it is low.
+
+
+250
+00:26:33.981 --> 00:26:38.610
+Mayank: It is that we will discuss it towards the end, okay? Towards the end. Let's focus on what we are teaching right
+
+
+251
+00:26:38.861 --> 00:26:44.170
+Mayank: So, we have already seen everyone around the system message and the human message, okay?
+
+
+252
+00:26:45.111 --> 00:26:49.741
+Mayank: Similarly, there is an AI message as well, so…
+
+
+253
+00:26:49.861 --> 00:26:57.480
+Mayank: In Lanchain, everyone, there is something which is known as AI message, which, as the name suggests, of course.
+
+
+254
+00:26:57.641 --> 00:27:07.961
+Mayank: is what your AI replies, right? So, whenever your AI gives us something, and for that, let me… yeah, this is the complete thing, everyone.
+
+
+255
+00:27:08.701 --> 00:27:09.781
+Mayank: Pay attention.
+
+
+256
+00:27:10.551 --> 00:27:23.730
+Mayank: So anatomy of an AI message, okay? So let's understand, because this is very important in the sense, this is what we get back, right? This is what we actually get back whenever we are calling any AI.
+
+
+257
+00:27:23.931 --> 00:27:31.060
+Mayank: I think many of you might remember this, that in the response, If I just…
+
+
+258
+00:27:31.761 --> 00:27:34.870
+Mayank: have this and say model.
+
+
+259
+00:27:38.361 --> 00:27:43.230
+Mayank: And let's call this. So this will be called to my open router. Let's see the call.
+
+
+260
+00:27:45.201 --> 00:27:46.701
+Mayank: we… yeah.
+
+
+261
+00:27:47.021 --> 00:27:51.311
+Mayank: Here it is telling the text, which is the answer which my AI is giving me.
+
+
+262
+00:27:52.131 --> 00:28:02.011
+Mayank: content block, ID, and tool call. So, I am able to see that how my response is having lots of things which it is returning to me.
+
+
+263
+00:28:02.181 --> 00:28:08.950
+Mayank: So in that sense, this is the complete response. And we are, of course, having lots of things inside it.
+
+
+264
+00:28:09.661 --> 00:28:14.510
+Mayank: I hope all of you understand that this was the reply AI gave to me.
+
+
+265
+00:28:14.741 --> 00:28:15.731
+Mayank: Yes or no?
+
+
+266
+00:28:26.551 --> 00:28:27.441
+Mayank: Think?
+
+
+267
+00:28:27.601 --> 00:28:28.361
+Mayank: Good.
+
+
+268
+00:28:30.771 --> 00:28:35.571
+Mayank: Now, everyone, since we are able to get a reply with AI, I think
+
+
+269
+00:28:35.771 --> 00:28:42.790
+Mayank: we have all the messages we want. So, from Lanchain underscore core, so this is where, inside the messages.
+
+
+270
+00:28:43.151 --> 00:28:46.290
+Mayank: We have each of the three major types.
+
+
+271
+00:28:46.521 --> 00:28:47.721
+Mayank: Human message?
+
+
+272
+00:28:49.341 --> 00:28:50.701
+Mayank: System message.
+
+
+273
+00:28:52.061 --> 00:28:54.751
+Mayank: And last is… EA message.
+
+
+274
+00:28:55.871 --> 00:28:58.351
+Mayank: Now, once we have this.
+
+
+275
+00:28:58.661 --> 00:29:09.431
+Mayank: we can easily create our message history and maintain the same. So, when you have a chat, let's say if I go to ChatGPT,
+
+
+276
+00:29:11.591 --> 00:29:19.380
+Mayank: Then, we know that when I will open a chat, there will be a system message, which will be there. So, let me just send a message, say…
+
+
+277
+00:29:19.591 --> 00:29:22.001
+Mayank: Hi, how are you?
+
+
+278
+00:29:22.251 --> 00:29:25.941
+Mayank: Give 5 AI headlines.
+
+
+279
+00:29:26.361 --> 00:29:28.021
+Mayank: for update.
+
+
+280
+00:29:28.691 --> 00:29:30.821
+Mayank: So it will give me the same.
+
+
+281
+00:29:32.981 --> 00:29:37.230
+Mayank: Now, there is a green Which is system message.
+
+
+282
+00:29:38.031 --> 00:29:42.481
+Mayank: This, everyone is something red, is my human message.
+
+
+283
+00:29:43.591 --> 00:29:46.620
+Mayank: And whatever reply I'm getting, which is in your yellow.
+
+
+284
+00:29:46.991 --> 00:29:50.511
+Mayank: is the AI message. I think we are all clear with this.
+
+
+285
+00:29:50.771 --> 00:29:52.540
+Mayank: This is something which we know, everyone.
+
+
+286
+00:29:52.941 --> 00:29:56.041
+Mayank: All these kind of messages? Anyone has any doubt in this?
+
+
+287
+00:30:01.321 --> 00:30:06.201
+Mayank: I hope this is fine, any… anyone has any doubt in this? Srinivas, can you check your internet?
+
+
+288
+00:30:08.591 --> 00:30:15.830
+Mayank: Okay, green section is not blank. It is some internal instructions which are being given. I showed you this in Grok very specifically.
+
+
+289
+00:30:16.021 --> 00:30:18.951
+Mayank: Okay, I don't think you are revising the class, everyone.
+
+
+290
+00:30:19.141 --> 00:30:24.351
+Mayank: I specifically remembering going to Grok in the playground, showing you these things up.
+
+
+291
+00:30:25.471 --> 00:30:28.031
+Mayank: Okay? Now I hope it rang the bell.
+
+
+292
+00:30:29.391 --> 00:30:31.111
+Mayank: I hope now it rang a bell.
+
+
+293
+00:30:31.621 --> 00:30:32.361
+Mayank: Okay.
+
+
+294
+00:30:33.511 --> 00:30:34.990
+Mayank: Last week only, yes.
+
+
+295
+00:30:36.131 --> 00:30:36.981
+Mayank: Okay.
+
+
+296
+00:30:38.821 --> 00:30:43.470
+Mayank: So, now the reason this becomes important, everyone, is that, see.
+
+
+297
+00:30:44.301 --> 00:30:47.080
+Mayank: As of now, we have seen that agent
+
+
+298
+00:30:47.351 --> 00:30:51.401
+Mayank: As a single thing was handling everything, so I was creating this agent.
+
+
+299
+00:30:51.651 --> 00:31:00.860
+Mayank: It was handling each and everything. Well, but what if I need to provide something before? If I need to provide some previous messages?
+
+
+300
+00:31:01.141 --> 00:31:05.431
+Mayank: As a very simple example, where can this be helpful?
+
+
+301
+00:31:05.631 --> 00:31:12.580
+Mayank: Let's say that your manager tomorrow comes in, so I can have this person as your manager, okay?
+
+
+302
+00:31:12.711 --> 00:31:20.751
+Mayank: He says that… R… E… I… is not performing VIN.
+
+
+303
+00:31:22.991 --> 00:31:23.991
+Mayank: Please.
+
+
+304
+00:31:24.471 --> 00:31:26.961
+Mayank: Make it right.
+
+
+305
+00:31:27.351 --> 00:31:30.380
+Mayank: So, yeah, pretty scary to be your manager.
+
+
+306
+00:31:30.541 --> 00:31:35.530
+Mayank: And this actually happened with me, so I was developing something, okay, so this I can take up as me.
+
+
+307
+00:31:35.701 --> 00:31:49.700
+Mayank: I was developing an AI application, which was a co-pilot kind of a solution, where we were asking our user that, hey, if you want to do anything, you can make sure that you just message to that particular chatbot.
+
+
+308
+00:31:50.051 --> 00:31:52.470
+Mayank: Now, what I noticed there, everyone, was…
+
+
+309
+00:31:52.801 --> 00:31:59.750
+Mayank: That, of course, I have a system message only, which I could Provide to my AI.
+
+
+310
+00:32:00.181 --> 00:32:03.581
+Mayank: So, there was just system message which I could provide.
+
+
+311
+00:32:03.771 --> 00:32:06.820
+Mayank: I hope this thing is clear to everyone. System message thing.
+
+
+312
+00:32:09.561 --> 00:32:10.381
+Mayank: Right?
+
+
+313
+00:32:12.521 --> 00:32:30.250
+Mayank: But still, I was seeing that my AI on my chatbot is not performing well, because… and there is a very, very simple reason for that. The way AI processes your system message, user message, and AI message is different. So what I did, everyone? I made sure that I added
+
+
+314
+00:32:30.611 --> 00:32:33.271
+Mayank: Few of the messages.
+
+
+315
+00:32:33.381 --> 00:32:36.621
+Mayank: So, I actually made sure that the next few messages
+
+
+316
+00:32:36.741 --> 00:32:39.961
+Mayank: Rather than bulking up my system message.
+
+
+317
+00:32:40.161 --> 00:32:47.471
+Mayank: I added them separately. So, I added them as a conversation before only. So, this
+
+
+318
+00:32:47.811 --> 00:32:50.090
+Mayank: Red one was, let's say, AI reply.
+
+
+319
+00:32:50.461 --> 00:32:52.910
+Mayank: And I gave mine as green as.
+
+
+320
+00:32:53.631 --> 00:32:54.811
+Mayank: user message.
+
+
+321
+00:32:55.241 --> 00:33:04.301
+Mayank: And since now AI had an idea that, okay, this is how it has to perform, it was able to give much better answer. So very small thing I did.
+
+
+322
+00:33:04.581 --> 00:33:24.440
+Mayank: where I just gave it some examples. And actually, this was something which a senior three, five years above than me, he asked me that, "How did you manage the same?" And I told him that, "Hey, rather than just bulking up my system message, I made sure that I'm providing the same." And this is something known as few-shot prompting.
+
+
+323
+00:33:24.671 --> 00:33:27.101
+Mayank: But I have followed this in this approach.
+
+
+324
+00:33:27.441 --> 00:33:30.750
+Mayank: So in that note, everyone, what we can do, pay attention.
+
+
+325
+00:33:31.251 --> 00:33:32.861
+Mayank: If and when required.
+
+
+326
+00:33:33.491 --> 00:33:39.091
+Mayank: we could easily just create something like this now. So, I could have…
+
+
+327
+00:33:39.941 --> 00:33:44.391
+Mayank: Lanchain core messages. We have got our AI message.
+
+
+328
+00:33:44.571 --> 00:33:45.991
+Mayank: System message?
+
+
+329
+00:33:46.511 --> 00:33:48.691
+Mayank: System human? AI human?
+
+
+330
+00:33:48.871 --> 00:33:51.650
+Mayank: Response, and we will get the answer.
+
+
+331
+00:33:51.891 --> 00:33:55.811
+Mayank: So, AI message, okay, I think we have not done this, let me know this.
+
+
+332
+00:33:56.341 --> 00:34:05.530
+Mayank: So, in a way, we are able to create this short-term memory. We are easily able to create a very, very important short-term memory.
+
+
+333
+00:34:05.721 --> 00:34:08.510
+Mayank: Where all the previous messages are present.
+
+
+334
+00:34:09.161 --> 00:34:09.961
+Mayank: And?
+
+
+335
+00:34:10.071 --> 00:34:15.681
+Mayank: This is actually how… Lanchain also suggests that, hey, if you are using it.
+
+
+336
+00:34:15.991 --> 00:34:23.211
+Mayank: you should be able to provide things like this. So, if I just show the same everyone, AI…
+
+
+337
+00:34:23.341 --> 00:34:25.810
+Mayank: Okay, I think it is in the messages part.
+
+
+338
+00:34:26.791 --> 00:34:37.011
+Mayank: Yeah. So this is where everyone, you will see all the different, different types of messages. Pay attention. There is system message tells the model how to behave and provide context for interaction.
+
+
+339
+00:34:37.921 --> 00:34:39.281
+Mayank: Human message?
+
+
+340
+00:34:39.661 --> 00:34:49.381
+Mayank: AI message, and when tool message, when the tool has to be called, or tool call will be made. So, in this, you can see that how everything has been defined in a similar manner.
+
+
+341
+00:34:49.611 --> 00:34:55.920
+Mayank: Now, if you want, and this is where I guess many people would be having a confusion.
+
+
+342
+00:34:56.041 --> 00:35:03.051
+Mayank: That may I… can we pass it as a dictionary? Well, you can pass the same as a dictionary as well, so just to show you.
+
+
+343
+00:35:03.481 --> 00:35:05.820
+Mayank: Just give me a minute.
+
+
+344
+00:35:06.991 --> 00:35:10.371
+Mayank: So, there was a… User.
+
+
+345
+00:35:10.761 --> 00:35:29.221
+Mayank: Yeah. So, you can pass the same as a dictionary format as well. Whenever we are giving our messages, either we can give it exactly with AI message, human message, or user message, or directly in the dictionary, we are giving it a role as well. So, role system, role user.
+
+
+346
+00:35:29.331 --> 00:35:38.871
+Mayank: Role assistant. And this is how the message is kind of being handled. And finally, they go back to our models, where we are able to easily work on the same.
+
+
+347
+00:35:39.461 --> 00:35:42.181
+Mayank: I hope this thing is clear, everyone. Anyone has any doubt?
+
+
+348
+00:35:47.301 --> 00:35:53.210
+Mayank: This thing is clear. Can I get a smiley face if this is clear? If not clear, sad face, but ask the doubt as well.
+
+
+349
+00:35:58.701 --> 00:35:59.631
+Mayank: Okay.
+
+
+350
+00:35:59.821 --> 00:36:03.651
+Mayank: Ideally, how complex or long should a system be?
+
+
+351
+00:36:03.831 --> 00:36:11.781
+Mayank: the message we should give to agent in your experience. It should be pretty good. Mother bit should be actually very much in depth, okay?
+
+
+352
+00:36:26.321 --> 00:36:27.191
+Mayank: Great.
+
+
+353
+00:36:30.271 --> 00:36:32.371
+Mayank: Is system message same as skill? No.
+
+
+354
+00:36:35.961 --> 00:36:38.341
+Mayank: A system message, same as kill, no?
+
+
+355
+00:36:52.301 --> 00:36:52.981
+Mayank: Okay.
+
+
+356
+00:36:54.401 --> 00:37:00.890
+Mayank: Is there any advantage to use dictionary over classes? No, no advantage. I honestly like the class mode better.
+
+
+357
+00:37:01.471 --> 00:37:03.320
+Mayank: I honestly like the class mode better.
+
+
+358
+00:37:07.701 --> 00:37:08.561
+Mayank: Okay.
+
+
+359
+00:37:17.721 --> 00:37:19.450
+Mayank: Channel. Oh.
+
+
+360
+00:37:19.951 --> 00:37:21.761
+Mayank: Any major thing?
+
+
+361
+00:37:24.321 --> 00:37:30.200
+Mayank: Can system message be considered as sectional cardinal? No. Is system message required? Majorly, yes. System message is required.
+
+
+362
+00:37:32.851 --> 00:37:35.011
+Mayank: Please explain the problem statement again.
+
+
+363
+00:37:36.101 --> 00:37:37.991
+Mayank: Please listen, everyone. Okay.
+
+
+364
+00:37:39.191 --> 00:37:41.111
+Mayank: Everyone, please listen and tell me.
+
+
+365
+00:37:41.721 --> 00:37:48.421
+Mayank: If you want to send to your agent, if you want to send to your agent, that he…
+
+
+366
+00:37:49.611 --> 00:37:51.391
+Mayank: This was the previous chat.
+
+
+367
+00:37:51.701 --> 00:37:53.470
+Mayank: This was some previous chat.
+
+
+368
+00:37:54.441 --> 00:37:55.620
+Mayank: How will you send it?
+
+
+369
+00:37:55.801 --> 00:37:58.940
+Mayank: Is there a way which you have learned through which you can send it?
+
+
+370
+00:37:59.201 --> 00:38:03.361
+Mayank: We were able to just set up our overall.
+
+
+371
+00:38:03.711 --> 00:38:07.891
+Mayank: Thing. So, we have to create a memory, if you all remember.
+
+
+372
+00:38:08.181 --> 00:38:09.761
+Mayank: We have to create a memory.
+
+
+373
+00:38:11.251 --> 00:38:14.071
+Mayank: Where we can send that, hey, this was the previous chat.
+
+
+374
+00:38:16.231 --> 00:38:20.590
+Mayank: Now, when we talk about the previous chat, I hope all of you understand that there is a system message.
+
+
+375
+00:38:20.871 --> 00:38:26.300
+Mayank: Then there is everyone a user message, then there is a
+
+
+376
+00:38:27.141 --> 00:38:34.631
+Mayank: AI message. So these are 3 things which you always cover. So there is a human message, Human message?
+
+
+377
+00:38:34.891 --> 00:38:36.901
+Mayank: And there is a EA message.
+
+
+378
+00:38:37.271 --> 00:38:41.161
+Mayank: How many of you are not clear with these 3 messages? First, tell me that.
+
+
+379
+00:38:42.021 --> 00:38:44.321
+Mayank: For those people who are not clear.
+
+
+380
+00:38:45.131 --> 00:38:47.021
+Mayank: Dermain, what are the three messages?
+
+
+381
+00:38:59.831 --> 00:39:02.371
+Mayank: Not clear. Have you revised the class?
+
+
+382
+00:39:02.691 --> 00:39:04.170
+Mayank: Have you revised the class?
+
+
+383
+00:39:06.361 --> 00:39:19.691
+Mayank: Everyone, I've explained it multiple times. See, I can explain it, but then other people will not be wrong, because I've explained it multiple times, and when I teach something, it's a base for future things. I could not jump back to the…
+
+
+384
+00:39:20.231 --> 00:39:22.481
+Mayank: Basics again and again, okay?
+
+
+385
+00:39:23.421 --> 00:39:30.510
+Mayank: So, very, very quickly, just listen, okay? I want to save other people time, and this time, all of you who have not revised are at wrong part. Understand?
+
+
+386
+00:39:30.931 --> 00:39:37.000
+Mayank: See, system message is there, and I have shown you by multiple times. I have shown you the same by multiple ways.
+
+
+387
+00:39:37.151 --> 00:39:42.311
+Mayank: When I go to my Claude, If I'm sending, pay attention.
+
+
+388
+00:39:42.751 --> 00:39:44.581
+Mayank: Who is using Claude at this in the morning
+
+
+389
+00:39:45.391 --> 00:39:47.601
+Mayank: If I'm sending a simple hi.
+
+
+390
+00:39:47.821 --> 00:39:51.590
+Mayank: It's just a single token, which I'm sending as a message.
+
+
+391
+00:39:51.971 --> 00:39:53.520
+Mayank: But this high?
+
+
+392
+00:39:53.991 --> 00:39:58.631
+Mayank: It takes up around 4169 tokens, because there is a system message in place.
+
+
+393
+00:39:59.211 --> 00:40:12.251
+Mayank: Okay, there is a system message. It increased because now it read about other things as well. The system message is something which tells Claude normally what to do, that, hey, you are an AI assistant, you have to make sure that you help
+
+
+394
+00:40:12.391 --> 00:40:17.311
+Mayank: You have to ask the user clarifying question, make sure that you ask it.
+
+
+395
+00:40:17.541 --> 00:40:22.350
+Mayank: Only 3 questions. Create the output, which is very good and everything.
+
+
+396
+00:40:22.701 --> 00:40:28.921
+Mayank: Then you have this user message, and this is finally your EA message.
+
+
+397
+00:40:29.271 --> 00:40:30.861
+Mayank: Now, everyone just tell me.
+
+
+398
+00:40:31.221 --> 00:40:34.410
+Mayank: This is an agentic solution which is created by Anthropic.
+
+
+399
+00:40:34.561 --> 00:40:39.021
+Mayank: Here, you cannot change system message. You cannot change system message.
+
+
+400
+00:40:39.151 --> 00:40:41.840
+Mayank: It is an application which they have created.
+
+
+401
+00:40:42.331 --> 00:40:48.771
+Mayank: if you tomorrow create something which is like Claude, which is an Agentic solution, Won't you…
+
+
+402
+00:40:48.901 --> 00:40:52.381
+Mayank: Want that you can control your agent, which you are creating?
+
+
+403
+00:40:53.401 --> 00:40:54.710
+Mayank: Wouldn't you want…
+
+
+404
+00:40:56.451 --> 00:41:03.520
+Mayank: So that is what a system message is which you provide. No one can change it. No one can change or override the system message. Okay.
+
+
+405
+00:41:04.461 --> 00:41:13.430
+Mayank: So, Swapnajit, I will highly agree, class is going too slow as people are not revising or attending previous classes, and I will have to take a strong foot here. Extremely sorry for everyone.
+
+
+406
+00:41:13.631 --> 00:41:17.541
+Mayank: I am moving to the next topic. I will highly suggest that you revise this thing, okay?
+
+
+407
+00:41:17.651 --> 00:41:27.280
+Mayank: Great. Very good example of this. Again, just before moving forward, I have created Mayank GPT where I have added a system message. You cannot change it.
+
+
+408
+00:41:27.421 --> 00:41:28.241
+Mayank: Okay?
+
+
+409
+00:41:28.521 --> 00:41:37.290
+Mayank: So, let's move forward, everyone. So, let's quickly move forward. This thing is very, very important because it helps you to set up the complete context
+
+
+410
+00:41:37.431 --> 00:41:38.780
+Mayank: to your agent.
+
+
+411
+00:41:38.991 --> 00:41:44.111
+Mayank: Now, if we want, we could easily just give this context
+
+
+412
+00:41:44.521 --> 00:41:50.001
+Mayank: We could easily just give this context to our agent so it knows how to behave.
+
+
+413
+00:41:50.261 --> 00:41:57.700
+Mayank: And if you are saying, Mayank, I want to become an AI engineer or an Agentic engineer, but I don't know what a system message is, extremely sorry.
+
+
+414
+00:41:58.271 --> 00:42:03.860
+Mayank: You cannot create good agents then, okay? So let's move forward, everyone, and let's quickly see.
+
+
+415
+00:42:04.881 --> 00:42:07.930
+Mayank: Next part, whenever we are creating a model.
+
+
+416
+00:42:09.471 --> 00:42:20.840
+Mayank: it is telling us each and everything about this model. So, chat, open router, around metadata, which Lanchain core version is it. So, I hope all of you are able to see that how
+
+
+417
+00:42:20.981 --> 00:42:23.260
+Mayank: It is having a lots of detail.
+
+
+418
+00:42:24.311 --> 00:42:30.790
+Mayank: Metadata, Lanchain versions, Lanchain code, Lanchain, Lanchain open router.
+
+
+419
+00:42:31.111 --> 00:42:39.821
+Mayank: So, now, if you will notice, everyone, when I was calling my open router, when I was, in fact, calling my open router.
+
+
+420
+00:42:40.361 --> 00:42:47.270
+Mayank: It was able to understand that, hey, this is not a direct API call. This call is coming via Langchain.
+
+
+421
+00:42:47.791 --> 00:42:52.331
+Mayank: And this is the reason, because my model, it has been initiated.
+
+
+422
+00:42:52.441 --> 00:42:56.670
+Mayank: With the

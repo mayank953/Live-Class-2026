@@ -1,133 +1,148 @@
-# 🚀 Live Class 2026 — Agentic AI 3.0 Specialization
+# Live Class 2026 · Agentic AI 3.0
 
-**All code, notebooks, diagrams, and class-by-class notes for the live Agentic AI 3.0 Specialization with AgentOps.**
-🎙️ Mentor: **Mayank Aggarwal** · 🏫 Krish Naik Academy · 🗓️ Every Saturday & Sunday, 8–11 AM IST
+Code, notebooks, slides, transcripts and class-by-class notes for the live **Agentic AI 3.0** course, taught by Mayank Aggarwal on Saturdays and Sundays from June 2026.
 
-📖 **[Mayank's running notes, Colab links & escalated Q&A →](https://bugs-sleep-6uj.craft.me/agentic3)** · 📄 [Full course brochure (PDF)](<Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/Agentic-3-0.pdf>)
+**Start here:** pick a class below. Each class page says what was taught, lists the main ideas, links a timeline straight into the class transcript, and names the exact files and links used.
 
-🧰 **New here? Start with [Prerequisites & First-Time Setup](<PREREQUISITES.md>)** — Python, UV, VS Code, and API keys, all in one place before Class 01.
-📖 **Revising a term?** Check the [Glossary](<GLOSSARY.md>) — every recurring concept, one line each, linked back to where it was first taught.
-📓 **Want to follow along live?** Every notebook Mayank actually ran in class is indexed in [Live Colab Notebooks](<COLAB_NOTEBOOKS.md>).
+## How the repo is organised
 
----
-
-## 🗺️ How This Repo Is Organized
-
-The course runs **every Saturday & Sunday**, so the repo is organized the same way you attend it: one **`Weekend NN - Date(s)/`** folder per calendar weekend, each nesting the real dated class folder(s) — code, notebooks, and Excalidraw diagrams exactly as built live. Every individual class also gets a **beautifully written summary** in [`classes_summary/`](<classes_summary/>), in the spirit of the mermaid-diagram-driven notes format the course community loves.
-
-```mermaid
-flowchart LR
-    W["🗓️ Weekend NN folder<br/>joint recap + nav"] --> A["📂 Dated class folder(s) inside it<br/>real code, notebooks, diagrams"]
-    A -.pairs with.-> B["📖 classes_summary/NN - Date - Topic.md<br/>recap, diagrams, Q&A, action items"]
-    B --> C["🧠 You, actually understanding<br/>what happened in class"]
-
-    style W fill:#f59e0b,color:#fff
-    style B fill:#6366f1,color:#fff
-    style C fill:#22c55e,color:#fff
+```text
+classes/       one page per class: what was taught, timeline, files used   ← start here
+modules/       all code, notebooks and slides, grouped by topic
+  00-orientation/  01-python-and-pydantic/  02-agents-in-pure-python/  03-langchain/
+  04-mcp/  05-langchain-mcp-and-multi-agent/  06-meridian-ai/  07-crossexam/  08-langgraph/
+transcripts/   the recording transcript of every class, named by date (YYYY-MM-DD.vtt)
+notes/         long written notes for each class (by date); notes/recaps/ holds the earlier short recaps
+docs/          prerequisites, glossary, Colab links, interview questions, maintenance guide
+data/          classes.json and modules.json: the data every class page is built from
+scripts/       build_docs.py (builds the class pages), normalize_transcripts.py, check_repo_paths.py
 ```
 
-Open **any** `Weekend NN/` folder on GitHub for a joint recap of both days that weekend, or open a dated class folder inside it and its own `README.md` renders right there with a quick overview and a link to the full write-up — you never have to go hunting for context. A few code folders span two calendar weekends because the same live-coding session continued across them (e.g. Class 02 → Class 03); those live in the earlier weekend, and the later weekend's `README.md` links straight back to it.
+Inside a module, a folder that starts with a date (for example `modules/03-langchain/2026-08-01-agents-memory-middleware/`) holds the code from the class on that day. The two projects, Meridian AI and CrossExam, live in their own repositories; their module folders explain how to clone them.
 
----
+## Run any code
 
-## 🗓️ Weekend Index
-
-| Weekend | Date(s) | Classes | Folder |
-|---|---|---|---|
-| 00 | 21 Jun | 00 · Course Induction & Roadmap | [`Weekend 00 - 20-21 Jun/`](<Weekend 00 - 20-21 Jun/>) |
-| 01 | 27–28 Jun | 01 · Python Setup & API Basics — 02 · Python Refresher | [`Weekend 01 - 27-28 Jun/`](<Weekend 01 - 27-28 Jun/>) |
-| 02 | 4–5 Jul | 03 · Pydantic Deep Dive — 04 · Anatomy of an Agent | [`Weekend 02 - 4-5 Jul/`](<Weekend 02 - 4-5 Jul/>) |
-| 03 | 11–12 Jul | 05 · The Agentic Loop — 06 · Introduction to LangChain | [`Weekend 03 - 11-12 Jul/`](<Weekend 03 - 11-12 Jul/>) |
-| 04 | 18–19 Jul | 07 · LangChain Family & Harness Engineering — 08 · Inside the Model | [`Weekend 04 - 18-19 Jul/`](<Weekend 04 - 18-19 Jul/>) |
-| 05 | 25–26 Jul | 09 · Structured Output Mastery — 10 · Tools Deep Dive | [`Weekend 05 - 25-26 Jul/`](<Weekend 05 - 25-26 Jul/>) |
-| 06 | 1 Aug | 11 · Agents, Middleware & Memory | [`Weekend 06 - 1 Aug/`](<Weekend 06 - 1 Aug/>) |
-| 07 | 8–9 Aug | 12 · Mastering Middleware — 13 · Guardrails & Tool Resilience | [`Weekend 07 - 8-9 Aug/`](<Weekend 07 - 8-9 Aug/>) |
-| 08 | 15–16 Aug | 14 · Shell Tools & Custom Middleware | [`Weekend 08 - 15-16 Aug/`](<Weekend 08 - 15-16 Aug/>) |
-| 09 | 22–23 Aug | 15 · Runtime & Human-in-the-Loop — 16 · MCP Begins | [`Weekend 09 - 22-23 Aug/`](<Weekend 09 - 22-23 Aug/>) |
-| 10 | 5–6 Sep | 17 · MCP Primitives, Architecture & Wiretap | [`Weekend 10 - 5-6 Sep/`](<Weekend 10 - 5-6 Sep/>) |
-| 11 | 12–13 Sep | 18 · Building & Deploying MCP Servers | [`Weekend 11 - 12-13 Sep/`](<Weekend 11 - 12-13 Sep/>) |
-
-> New weekends land as new `Weekend NN - Date(s)/` folders — this table grows with the course.
-
----
-
-## 📚 Class Index
-
-| # | Date(s) | Class | 📖 Summary | 📂 Code |
-|---|---|---|---|---|
-| 00 | 21 Jun | Course Induction & Roadmap | [notes](<classes_summary/00 - 21 Jun - Course Induction & Roadmap.md>) | — |
-| 01 | 27 Jun | Python Setup & API Basics | [notes](<classes_summary/01 - 27 Jun - Python Setup & API Basics.md>) | [`Weekend 01/01 - 27 Jun .../`](<Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/>) |
-| 02 | 28 Jun | Python Refresher | [notes](<classes_summary/02 - 28 Jun - Python Refresher.md>) | [`Weekend 01/02-03 - 28 Jun & 4 Jul .../`](<Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/>) |
-| 03 | 4 Jul | Pydantic Deep Dive | [notes](<classes_summary/03 - 4 Jul - Pydantic Deep Dive.md>) | ↑ same folder (in Weekend 01) |
-| 04 | 5 Jul | Anatomy of an Agent | [notes](<classes_summary/04 - 5 Jul - Anatomy of an Agent.md>) | [`Weekend 02/04-05 - 5 Jul & 11 Jul .../`](<Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/>) |
-| 05 | 11 Jul | The Agentic Loop (Pure Python) | [notes](<classes_summary/05 - 11 Jul - The Agentic Loop.md>) | ↑ same folder (in Weekend 02) |
-| 06 | 12 Jul | Introduction to LangChain | [notes](<classes_summary/06 - 12 Jul - Introduction to LangChain.md>) | [`Weekend 03/06 - 12 Jul .../`](<Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/>) |
-| 07 | 18 Jul | LangChain Family & Harness Engineering | [notes](<classes_summary/07 - 18 Jul - LangChain Family & Harness Engineering.md>) | [`Weekend 04/07-08 - 18-19 Jul .../`](<Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/>) |
-| 08 | 19 Jul | Inside the Model (Params, Streaming, Tools, Structured Output) | [notes](<classes_summary/08 - 19 Jul - Inside the Model.md>) | ↑ same folder |
-| 09 | 25 Jul | Structured Output Mastery (CineBot) | [notes](<classes_summary/09 - 25 Jul - Structured Output Mastery.md>) | [`Weekend 05/09-10 - 25-26 Jul .../`](<Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/>) |
-| 10 | 26 Jul | Tools Deep Dive | [notes](<classes_summary/10 - 26 Jul - Tools Deep Dive.md>) | ↑ same folder |
-| 11 | 1 Aug | Agents, Middleware & Memory | [notes](<classes_summary/11 - 01 Aug - Agents, Middleware & Memory.md>) | [`Weekend 06/11-12 - 1-8 Aug .../`](<Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/>) |
-| 12 | 8–9 Aug | Mastering Middleware | [notes](<classes_summary/12 - 08 Aug - Mastering Middleware.md>) | ↑ same folder (in Weekend 06) |
-| 13 | 9 Aug | Guardrails, Todo Lists & Tool Resilience | [notes](<classes_summary/13 - 09 Aug - Guardrails, Todo Lists & Tool Resilience.md>) | — *(not yet shared)* |
-| 14 | 16 Aug | Shell Tools & Custom Middleware | [notes](<classes_summary/14 - 16 Aug - Shell Tools & Custom Middleware.md>) | — *(not yet shared)* |
-| 15 | 22 Aug | Runtime Deep Dive & Human-in-the-Loop | [notes](<classes_summary/15 - 22 Aug - Runtime & Human-in-the-Loop.md>) | — *(not yet shared)* |
-| 16 | 23 Aug | MCP 1: Why MCP Had to Exist | [notes](<classes_summary/16 - 23 Aug - MCP Introduction.md>) | [`Weekend 09/23rd Aug - MCP/`](<Weekend 09 - 22-23 Aug/23rd Aug - MCP/>) |
-| 17 | 6 Sep | MCP Primitives, Architecture Recap & Wiretap | [notes](<classes_summary/17 - 6 Sep - MCP Primitives, Architecture & Wiretap.md>) | [`Weekend 10/06 Sep .../`](<Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/>) |
-| 18 | 12–13 Sep | Building & Deploying Real MCP Servers | [notes](<classes_summary/18 - 12-13 Sep - Building & Deploying MCP Servers.md>) | [`Weekend 11/12-13 Sep .../`](<Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/>) |
-
-> New weekends land as new `Weekend NN/` folders + a matching file in `classes_summary/` — this table grows with the course.
-
----
-
-## 🛣️ The Curriculum Arc
-
-```mermaid
-flowchart TD
-    P0["🐍 Phase 0 — Foundations<br/>Python, Pydantic, AI vocabulary"] --> P1["🤖 Phase 1 — Agents in Pure Python<br/>Brain → Memory → Tools → Agentic Loop"]
-    P1 --> P2["🔗 Phase 2 — LangChain in Depth<br/>Models, Structured Output, Tools, Agents, Middleware"]
-    P2 --> P3["🥕 Phase 3 — LangGraph & Beyond<br/>state, checkpointing, MCP, RAG"]
-    P3 --> P4["🏗️ Phase 4 — Production Capstones<br/>deployed on Cloud & VPS"]
-
-    style P1 fill:#f59e0b,color:#fff
-    style P2 fill:#6366f1,color:#fff
-    style P4 fill:#22c55e,color:#fff
-```
-
-This repository currently covers **Phase 0 through the end of Phase 2, into Phase 3** (Classes 00–18) — raw-Python fundamentals, all the way through LangChain's full middleware system (built-in and custom), runtime internals, human-in-the-loop, and the MCP module from first principles through real, deployed servers.
-
-## 🎬 Recurring Projects You'll See Throughout
-
-| Project | First appears | What it is |
-|---|---|---|
-| **Project Zero** | Class 04 | The hand-built raw-Python agent — model, tools, memory, Streamlit UI |
-| **CineBot** | Class 09 | A movie-ticket booking agent — the vehicle for Structured Output & Tools |
-| **TripMate** | Class 11 | A travel-planning agent with real weather, search, and SQLite persistence |
-
-## 🧰 Tooling Used Across the Course
-
-- 🐍 **Python 3.10+** managed with **[UV](https://docs.astral.sh/uv/)** — every class folder with code has its own `pyproject.toml`
-- 🔑 Free-tier LLM access via **Groq** and **OpenRouter**; paid via **OpenAI** / **Anthropic** — always via `.env`, never committed (`.env.example` ships in every project instead)
-- 📓 **Google Colab** for line-by-line learning; **VS Code** for real, multi-file projects
-- 🎨 **Excalidraw** for the architecture diagrams sketched live in class
-
-## 🔗 More Resources
-
-- 📖 [Mayank's Craft notes](https://bugs-sleep-6uj.craft.me/agentic3) — links for every class, Colab notebooks, doubt-solving MayankGPT
-- 🛡️ [Mastering Pydantic](https://pydantic-with-mayank.netlify.app) · 🧠 [AI Terms](https://ai-terms-with-mayank.netlify.app) · 🐍 [Agents with Pure Python](https://python-agents-with-mayank.netlify.app/) · 💾 [AI Memory Lab](https://context-with-mayank.netlify.app/)
-- 🔌 [MCP Lifecycle — Conversation Simulator](https://mcp-lifecycle-simulator.netlify.app) · [MCP Lifecycle — Complete Guide](https://mcp-lifecycle.netlify.app)
-- 🔍 [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
-
-## ▶️ Running Any Class's Code
-
-Every code folder is an independent [UV](https://docs.astral.sh/uv/) project — `cd` into the dated class folder *inside* its `Weekend NN/` parent:
+Every code folder is its own [uv](https://docs.astral.sh/uv/) project. New to the set-up? Read [docs/prerequisites.md](docs/prerequisites.md) first.
 
 ```bash
-cd "Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain"
+git clone https://github.com/mayank953/Live-Class-2026.git
+cd Live-Class-2026/modules/03-langchain/2026-07-12-intro-to-langchain
 uv sync
-cp .env.example .env   # fill in at least one free key
+cp .env.example .env   # add at least one API key; never commit .env
 uv run main.py
 ```
 
----
+Already cloned? `git pull` brings the latest classes. Folder names changed in December 2026; if an old link breaks, look up the path in [docs/moved-paths.tsv](docs/moved-paths.tsv).
 
-*Questions about a specific class? Open its folder's `README.md` on GitHub for the quick overview, or the matching file in [`classes_summary/`](<classes_summary/>) for the full write-up with diagrams and Q&A.*
+## Modules
+
+<!-- BEGIN GENERATED: modules -->
+| Module | Classes | What it covers | Code |
+|---|---|---|---|
+| **Orientation** | 1 | What the course covers, how classes run, and the tools and accounts you need. | [`modules/00-orientation/`](modules/00-orientation) |
+| **Python and Pydantic** | 2–4 | Python set-up with uv, the Python you need for agents, calling an AI API, and validating data with Pydantic. | [`modules/01-python-and-pydantic/`](modules/01-python-and-pydantic) |
+| **Agents in pure Python** | 5–6 | How an agent works with no framework: the model, memory, tools and the agentic loop, built as Project 0. | [`modules/02-agents-in-pure-python/`](modules/02-agents-in-pure-python) |
+| **LangChain** | 7–16 | Models, messages, structured output, tools, agents, memory, middleware, runtime and human-in-the-loop. | [`modules/03-langchain/`](modules/03-langchain) |
+| **Model Context Protocol (MCP)** | 17–23 | Why MCP exists, its architecture and primitives, the lifecycle and JSON-RPC, building, deploying and calling MCP servers. | [`modules/04-mcp/`](modules/04-mcp) |
+| **MCP in LangChain and multi-agent patterns** | 24–26 | Using MCP servers from LangChain agents, then the main multi-agent patterns: subagents, handoffs, routers and skills. | [`modules/05-langchain-mcp-and-multi-agent/`](modules/05-langchain-mcp-and-multi-agent) |
+| **Project 1: Meridian AI** | 27–33 | An end-to-end audit assistant: settings and logging, RAG, LangChain agents, FastAPI, a React screen, Docker and Google Cloud. | [`modules/06-meridian-ai/`](modules/06-meridian-ai) · [project repo](https://github.com/mayank953/meridian-ai-learner) |
+| **Project 2: CrossExam** | 34–39 | A forward-deployed-engineer build from a client problem to a cloud deployment, one git branch per build step. | [`modules/07-crossexam/`](modules/07-crossexam) · [project repo](https://github.com/mayank953/crossexam-project) |
+| **LangGraph** | 40–44 | State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph. | [`modules/08-langgraph/`](modules/08-langgraph) |
+<!-- END GENERATED: modules -->
+
+## Classes
+
+<!-- BEGIN GENERATED: classes -->
+### June 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 1 | Sun 21 | [Course Induction, Platform Tour and Open Q&A](classes/2026-06-21-course-induction-platform-tour-and-open-q-a.md) | A no-code induction session: where the course sits on the learning roadmap, what the curriculum and projects look like, how the platform works, and nearly four hours of student questions. |
+| 2 | Sat 27 | [Python setup: uv, virtual envs, first API call](classes/2026-06-27-python-setup-uv-virtual-envs-first-api-call.md) | First live class: class rules, a slow walk through installing tools, virtual environments and uv projects, a few Python basics, the idea of an API with a currency demo, then a long open Q&A. |
+| 3 | Sun 28 | [Windows fix-up, Python refresher and first Pydantic](classes/2026-06-28-windows-fix-up-python-refresher-and-first.md) | A Windows setup demo with Git Bash and uv, a fast refresher of lists, JSON, classes, error handling and decorators, then why Pydantic is needed. |
+
+### July 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 4 | Sat 4 | [Pydantic Deep Dive and five AI terms](classes/2026-07-04-pydantic-deep-dive-and-five-ai-terms.md) | A live, step-by-step Pydantic session (models, Field, validators, computed fields, nested models) followed by a first look at LLM, token, embedding, context window and parameter, then a long open Q&A. |
+| 5 | Sun 5 | [LLMs are stateless, and the anatomy of an agent](classes/2026-07-05-llms-are-stateless-and-the-anatomy-of-an-agent.md) | The class showed, with chat tools, API calls and a no-code workflow, that an LLM remembers nothing and that an agent is just a brain plus memory plus tools. |
+| 6 | Sat 11 | [Calling models, structured output and tool schemas in Python](classes/2026-07-11-calling-models-structured-output-and-tool.md) | A pure-Python walk from a mocked chatbot to real API calls, Pydantic output and model-chosen tool calls, ending with a long Q&A. |
+| 7 | Sun 12 | [Agent loop in Python, then first LangChain agent](classes/2026-07-12-agent-loop-in-python-then-first-langchain-agent.md) | Finish the hand-built agent loop (file 06 and a Streamlit app), then meet LangChain and run a first create_agent() project, followed by a long open Q&A. |
+| 8 | Sat 18 | [LangChain family, harness idea, setup and models](classes/2026-07-18-langchain-family-harness-idea-setup-and-models.md) | The first LangChain class: what the Lang family is, why a model needs a harness, project setup, and the model layer including OpenRouter. |
+| 9 | Sun 19 | [LangChain Models: Parameters and Message Types](classes/2026-07-19-langchain-models-parameters-and-message-types.md) | A revision of the LangChain family and model setup, then model parameters and the system, human and AI message types. |
+| 10 | Sat 25 | [Structured Output in LangChain: CineBot](classes/2026-07-25-structured-output-in-langchain-cinebot.md) | A short revision, then a deep look at structured output, with a movie-booking bot as the running example, followed by a long open Q&A. |
+| 11 | Sun 26 | [LangChain Tools Deep Dive: CineBot Gets Hands](classes/2026-07-26-langchain-tools-deep-dive-cinebot-gets-hands.md) | A long session on LangChain tools: how to write them, what the model sees, ToolRuntime and stores, return_direct, and why tools must sometimes be loaded dynamically. |
+
+### August 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 12 | Sat 1 | [Agents, dynamic tool gating, memory and TripMate](classes/2026-08-01-agents-dynamic-tool-gating-memory-and-tripmate.md) | A revision of structured output and tools, then dynamic tool loading with middleware, headless tools, the agentic loop, real tools and checkpointer memory. |
+| 13 | Sat 8 | [LangChain middleware: summarization, HITL, limits, fallback](classes/2026-08-08-langchain-middleware-summarization-hitl-limits.md) | Why agents need middleware, then five built-in middlewares (summarization, human-in-the-loop, model call limit, tool call limit, model fallback) with live CineBot demos, followed by a long open Q&A. |
+| 14 | Sun 9 | [LangChain middleware: guardrails, PII, tool resilience](classes/2026-08-09-langchain-middleware-guardrails-pii-tool.md) | The last group of built-in LangChain middlewares: tool call limits, PII guardrails, to-do list, tool selector, tool error, tool retry and tool emulator. |
+| 15 | Sun 16 | [Shell Tool Middleware and Custom Middleware Hooks](classes/2026-08-16-shell-tool-middleware-and-custom-middleware.md) | Finishes the built-in middleware list with the shell tool, then teaches how to write your own middleware with hooks, decorators, classes and execution order. |
+| 16 | Sat 22 | [Runtime and Human-in-the-Loop in LangChain](classes/2026-08-22-runtime-and-human-in-the-loop-in-langchain.md) | A deep look at agent runtime (context, store, tool runtime) and at human-in-the-loop interrupts with approve, edit, reject and respond, before the MCP detour. |
+| 17 | Sun 23 | [MCP 1: Why MCP exists, host/client/server, first server](classes/2026-08-23-mcp-1-why-mcp-exists-host-client-server-first.md) | First MCP class: the story of why MCP was needed, the host-client-server idea, a small local server added to VS Code, and a long live Q&A. |
+
+### September 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 18 | Sat 5 | [MCP Primitives, Lifecycle and JSON-RPC](classes/2026-09-05-mcp-primitives-lifecycle-and-json-rpc.md) | A recap of host, client and server, then the three MCP primitives, the three lifecycle phases, JSON-RPC and the initialization handshake with version negotiation. |
+| 19 | Sun 6 | [MCP capability negotiation, operation phase and AI news project](classes/2026-09-06-mcp-capability-negotiation-operation-phase-and.md) | The class finished capability negotiation, covered the operation phase (tools/list and tools/call) with live tools, and ended with a no-code AI news project using Claude connectors. |
+| 20 | Sat 12 | [MCP shutdown, transports and first FastMCP server](classes/2026-09-12-mcp-shutdown-transports-and-first-fastmcp-server.md) | The class finished the MCP lifecycle with the shutdown phase, explained STDIO and Streamable HTTP, and built a first RecipeBox server with FastMCP. |
+| 21 | Sun 13 | [MCP: Connecting Servers to Hosts, Time Tracker Project](classes/2026-09-13-mcp-connecting-servers-to-hosts-time-tracker.md) | A recap of the two ways to connect MCP servers to Claude, then a full Time Tracker app (SQLite, FastAPI, FastMCP) built and tested in MCP Inspector. |
+| 22 | Sat 19 | [Deploying the TimeTrack MCP Server: Horizon and Vercel](classes/2026-09-19-deploying-the-timetrack-mcp-server-horizon-and.md) | A local MCP server is moved to the internet, first on Prefect Horizon and then on Vercel, and the idea of building your own MCP client is introduced. |
+| 23 | Sun 20 | [Legacy vs modern MCP, and building MCP clients](classes/2026-09-20-legacy-vs-modern-mcp-and-building-mcp-clients.md) | The last MCP class: what changed in the 28 July 2026 spec, then a hands-on tour of client code, an agent loop, sampling, elicitation, ping, timeout and progress. |
+| 24 | Sun 27 | [LangChain MCP adapter and why multi-agent](classes/2026-09-27-langchain-mcp-adapter-and-why-multi-agent.md) | How a LangChain agent gets tools from MCP servers, then why one agent is not enough and what the common multi-agent patterns are. |
+
+### October 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 25 | Sat 3 | [MCP in LangChain: adapter, metadata, servers, auth](classes/2026-10-03-mcp-in-langchain-adapter-metadata-servers-auth.md) | A hands-on class connecting a LangChain agent to MCP servers with the new langchain.mcp adapter, then a first look at multi-agent patterns. |
+| 26 | Sun 4 | [Multi-agent patterns in LangChain, then Meridian AI intro](classes/2026-10-04-multi-agent-patterns-in-langchain-then-meridian.md) | A long, in-depth walk through subagents, handoffs, skills and routers in LangChain v1, followed by the first look at the Meridian AI project and a long open Q&A. |
+| 27 | Sat 10 | [Meridian AI: the problem, two role lenses, project setup](classes/2026-10-10-meridian-ai-the-problem-two-role-lenses-project.md) | The first project class: understand the company and its problem, view it as an AI engineer and as an FDE, then set up an empty project with uv, Git and a backend folder skeleton. |
+| 28 | Sun 11 | [Meridian AI: settings, errors, logging and RAG theory](classes/2026-10-11-meridian-ai-settings-errors-logging-and-rag.md) | The Meridian backbone (settings, custom errors, JSON logs) is built, then RAG is taught in depth with demos and a tour of RAG variants. |
+| 29 | Sat 17 | [Meridian AI: RAG backend code, file by file](classes/2026-10-17-meridian-ai-rag-backend-code-file-by-file.md) | A walk through the Meridian AI RAG backend: LLM, embeddings, vector store, document store, ingestion and three retrieval strategies, each run locally. |
+| 30 | Sun 18 | [Meridian AI: agents, tools, middleware, FastAPI basics](classes/2026-10-18-meridian-ai-agents-tools-middleware-fastapi.md) | The Meridian project moves from the RAG backend to a three-specialist audit agent team with middleware, then starts the FastAPI layer. |
+| 31 | Sat 24 | [Meridian AI Part 1: API routes, main.py, logs, tests, frontend](classes/2026-10-24-meridian-ai-part-1-api-routes-main-py-logs-tests.md) | The Meridian AI backend is finished and run locally: FastAPI schemas and routes, main.py, structured logging, pytest tests, then the React frontend in two run modes. |
+| 32 | Sun 25 | [Dockerizing Meridian AI and preparing for GCP deploy](classes/2026-10-25-dockerizing-meridian-ai-and-preparing-for-gcp.md) | Meridian AI is put into a Docker container and run locally, then the GCP services, billing and GitHub Actions set-up for the cloud deployment are explained. |
+| 33 | Sat 31 | [Meridian AI: deploy to GCP with GitHub Actions](classes/2026-10-31-meridian-ai-deploy-to-gcp-with-github-actions.md) | The class prepared a Google Cloud project, gave GitHub a service-account key, and let one deploy.yml provision storage, vector search and Cloud Run, then cleaned up. |
+
+### November 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 34 | Sun 1 | [CrossExam kickoff: the FDE view, client and solution map](classes/2026-11-01-crossexam-kickoff-the-fde-view-client-and.md) | A new project starts, taught as a Forward Deployed Engineer would meet it: a vague client request, the papers, the three failure cases, then a map of the solution and the repo. |
+| 35 | Sat 14 | [CrossExam: from vague ask to problem, Step 0 setup](classes/2026-11-14-crossexam-from-vague-ask-to-problem-step-0-setup.md) | The instructor recapped the two-layer design, defined the client's paper vocabulary and demo data, then ran Step 0 (clone, make setup, make check) and took a long Q&A. |
+| 36 | Sun 15 | [CrossExam build: one agent, fingerprint, read cheaply, split](classes/2026-11-15-crossexam-build-one-agent-fingerprint-read.md) | The first hands-on CrossExam class: Step 1 (one agent), Step 2 (kind, fingerprint, saved results), and Steps 3A and 3B (read cheaply, split a bundle by title). |
+| 37 | Sat 21 | [CrossExam: validate, group, match, then API + DB + screen](classes/2026-11-21-crossexam-validate-group-match-then-api-db.md) | The class finished CrossExam Step 3 (check, group, match) and built and ran Step 4, which puts the same logic behind FastAPI, Postgres and a one-page screen. |
+| 38 | Sun 22 | [CrossExam: queues, approval agent, observability](classes/2026-11-22-crossexam-queues-approval-agent-observability.md) | Steps 5, 6 and 7 of the CrossExam project: make it fail-proof with Redis and Celery, add a role-gated approval agent, then add monitoring. |
+| 39 | Sat 28 | [CrossExam: LangSmith tracing and live GCP deployment](classes/2026-11-28-crossexam-langsmith-tracing-and-live-gcp.md) | The class finished CrossExam monitoring with LangSmith, then deployed the whole project to Google Cloud with Terraform, GKE and GitHub Actions. |
+| 40 | Sun 29 | [Closing the CrossExam project, starting LangGraph](classes/2026-11-29-closing-the-crossexam-project-starting-langgraph.md) | The class wrapped up the deployed CrossExam project from a forward-deployed engineer's view, then introduced LangGraph and its state, nodes and edges. |
+
+### December 2026
+
+| # | Date | Class | What it covered |
+|---|---|---|---|
+| 41 | Sat 5 | [LangGraph building blocks: state, nodes and edges](classes/2026-12-05-langgraph-building-blocks-state-nodes-and-edges.md) | A walk through notebook 1.2: how a LangGraph graph is built from state, nodes and edges, then compiled, run, looped and configured. |
+| 42 | Sun 6 | [LangGraph foundations: help desk graph and tracing](classes/2026-12-06-langgraph-foundations-help-desk-graph-and.md) | create_agent shown to be a LangGraph graph, then a small three-route help desk graph built, traced in LangSmith and run in Studio and Agent Chat UI. |
+| 43 | Sat 12 | [LangGraph control flow: super-steps, reducers, joins](classes/2026-12-12-langgraph-control-flow-super-steps-reducers.md) | A slow, code-first walk through how LangGraph runs parallel branches, why same-key writes need a reducer, and how three join styles change how often a node runs. |
+| 44 | Sun 13 | [LangGraph: Send, Command, Runtime Context, Workflow Patterns](classes/2026-12-13-langgraph-send-command-runtime-context-workflow.md) | Module 2 control flow continues: MapReduce with Send, routing with Command, read-only runtime context, five workflow patterns, and a food-delivery complaint desk project. |
+<!-- END GENERATED: classes -->
+
+## More resources
+
+- Course notes page with Colab links and announcements: <https://bugs-sleep-6uj.craft.me/agentic3>
+- Doubt-solving assistant (Mayank GPT): <https://chatgpt.com/g/g-6a3ee4fd88108191924fbdc79d6deaf3-mayank-doubt-solver-agents>
+- Interactive explainers: [Mastering Pydantic](https://pydantic-with-mayank.netlify.app) · [AI terms](https://ai-terms-with-mayank.netlify.app) · [Agents with pure Python](https://python-agents-with-mayank.netlify.app/) · [AI memory lab](https://context-with-mayank.netlify.app/) · [MCP lifecycle guide](https://mcp-lifecycle.netlify.app) · [MCP lifecycle simulator](https://mcp-lifecycle-simulator.netlify.app) · [MCP legacy vs modern](https://mcp-legacy-vs-modern.netlify.app/) · [Claude and AI series](https://ai-automation-with-mayank.netlify.app/)
+- Project slides: [Meridian AI](https://meridian-ai-course.netlify.app) · [CrossExam](https://crossexam-course.netlify.app/)
+- [Glossary](docs/glossary.md) · [Detailed glossary](docs/glossary-detailed.md) · [Colab notebooks](docs/colab-notebooks.md) · [MCP interview questions](docs/interview-questions-mcp.md) · [Links and community projects](docs/links-and-community.md)
+
+Recordings are on the Krish Naik Academy platform: course "Agentic AI & AgentOps Specialization Bootcamp 3.0 with Cloud" → Live Session.
+
+## Maintaining this repo
+
+See [docs/maintaining.md](docs/maintaining.md) for how to add a class, a transcript or code without breaking the layout.

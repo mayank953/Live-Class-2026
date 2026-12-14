@@ -22,3 +22,5 @@ jobs:
           python-version: "3.12"
       - name: Audit tracked paths
         run: python scripts/check_repo_paths.py
+      - name: Class pages are up to date and links resolve
+        run: python scripts/build_docs.py --check

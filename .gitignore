@@ -22,11 +22,25 @@ __pycache__/
 # Notebook checkpoints
 .ipynb_checkpoints/
 
-# Pre-restructure local scaffolding — superseded by the dated Weekend NN folders,
-# kept on disk locally but never tracked (only stray .venv/.env content lives in these)
+# Old local folders from before the December 2026 restructure. The tracked files moved to
+# modules/, notes/ and transcripts/; only local .venv/.env/.git leftovers remain in these.
 /Class 1 Python AI/
 /Class 4 & 5 and 6.5  - Agents in Python/
 /Class 6  - Langchain Starts/
 /Class 7 - Langchain/
 /class 9 - Langchain Agents + Project/
 /class2v2/
+/Complete MCP/
+/29th Novemeber - Langraph Starts/
+/5th December/
+/Weekend */
+/classes_summary/
+/classes_transcription/
+/classes_transcription_summary/
+/interview-questions/
+
+# Logs and archives (keep a sample log only if a class uses it, like modules/04-mcp/wiretap-live.log)
+*.log
+!modules/04-mcp/wiretap-live.log
+*.zip
+
