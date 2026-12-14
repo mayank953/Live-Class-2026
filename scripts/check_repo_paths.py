@@ -85,6 +85,11 @@ def main():
             errors.append("case/unicode-only collision (breaks Windows/macOS): " + " | ".join(sorted(group)))
 
     for dirpath, dirnames, _ in os.walk("."):
+        # folders git ignores (local leftovers) never reach a clone, so skip them
+        ignored = subprocess.run(["git", "check-ignore", "-q", dirpath + "/"], capture_output=True).returncode == 0
+        if ignored and os.path.abspath(dirpath) != os.path.abspath("."):
+            dirnames[:] = []
+            continue
         if ".git" in dirnames and os.path.abspath(dirpath) != os.path.abspath("."):
             errors.append(
                 f"nested .git repo in '{dirpath}' - git will silently skip this folder; "

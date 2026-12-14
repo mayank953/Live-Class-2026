@@ -1,0 +1,612 @@
+old_path	new_path (empty = removed; see git history)
+Weekend 01 - 27-28 Jun/AI_Industry_Handbook_2026.pdf	modules/00-orientation/AI_Industry_Handbook_2026.pdf
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/Agentic-3-0.pdf	modules/00-orientation/Agentic-3-0-course-brochure.pdf
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/Class-1-Python-and-AI.pdf	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/Class-1-Python-and-AI.pdf
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/OOPS.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/OOPS.py
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/Python_foundamentals.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/Python_foundamentals.py
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/README.md	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/README.md
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/currency.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/currency.py
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/functions or tools.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/functions or tools.py
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/.python-version	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/.python-version
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/README.md	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/README.md
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/main.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/main.py
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/pyproject.toml	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/pyproject.toml
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/requirements.txt	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/requirements.txt
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/my-first-project/uv.lock	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/uv.lock
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/notebook.ipynb	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/notebook.ipynb
+Weekend 01 - 27-28 Jun/01 - 27 Jun - Python Setup & API Basics/tools.py	modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/tools.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/.env.example	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/.env.example
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/.python-version	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/.python-version
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/1. Why Pydantic.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/1. Why Pydantic.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/Pydantic_From_Scratch.ipynb	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/Pydantic_From_Scratch.ipynb
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/README.md	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/README.md
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/main.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/main.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/pyproject.toml	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/pyproject.toml
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/8_Pydantic/test.ipynb	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/test.ipynb
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/Class-3-4.pdf	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/Class-3-4.pdf
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/Python_run.ipynb	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/Python_run.ipynb
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/README.md	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/README.md
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_0_basics_refresher.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_0_basics_refresher.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_10_tool_with_ai_call.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_10_tool_with_ai_call.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_11_agent_class_ai_only.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_11_agent_class_ai_only.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_12_agent_with_one_tool.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_12_agent_with_one_tool.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_13_agent_with_more_tools.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_13_agent_with_more_tools.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_14_agent_with_memory.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_14_agent_with_memory.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_1_data_structures.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_1_data_structures.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_2_oop_classes.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_2_oop_classes.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_3_error_handling.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_3_error_handling.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_4_decorators.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_4_decorators.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_5_calling_a_real_api.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_5_calling_a_real_api.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_6_fake_ai_call.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_6_fake_ai_call.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_7_ai_call_free_and_paid.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_7_ai_call_free_and_paid.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_8_pydantic_with_ai.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_8_pydantic_with_ai.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/_9_api_call_with_structure.py	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_9_api_call_with_structure.py
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/pyproject.toml	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/pyproject.toml
+Weekend 01 - 27-28 Jun/02-03 - 28 Jun & 4 Jul - Python Refresher & Pydantic Deep Dive/uv.lock	modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/uv.lock
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/README.md	modules/02-agents-in-pure-python/project-0/README.md
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_01_ai_model_vs_chatbot_vs_agent.py	modules/02-agents-in-pure-python/project-0/_01_ai_model_vs_chatbot_vs_agent.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_02_calling_the_ai_paid_and_free.py	modules/02-agents-in-pure-python/project-0/_02_calling_the_ai_paid_and_free.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_03_structuring_with_pydantic.py	modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_04_giving_it_a_tool.py	modules/02-agents-in-pure-python/project-0/_04_giving_it_a_tool.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_05_teaching_it_to_choose.py	modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_06_project_zero_agent.py	modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/_07_streamlit_app.py	modules/02-agents-in-pure-python/project-0/_07_streamlit_app.py
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/output	modules/02-agents-in-pure-python/project-0/output
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/Project 0/pyproject.toml	modules/02-agents-in-pure-python/project-0/pyproject.toml
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/.gitignore	modules/02-agents-in-pure-python/.gitignore
+Weekend 02 - 4-5 Jul/04-05 - 5 Jul & 11 Jul - Anatomy of an Agent & The Agentic Loop/README.md	
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/.env.example	modules/03-langchain/2026-07-12-intro-to-langchain/.env.example
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/.gitignore	modules/03-langchain/2026-07-12-intro-to-langchain/.gitignore
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/.python-version	modules/03-langchain/2026-07-12-intro-to-langchain/.python-version
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/Agentic-Python.pdf	modules/03-langchain/2026-07-12-intro-to-langchain/Agentic-Python.pdf
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/README.md	modules/03-langchain/2026-07-12-intro-to-langchain/README.md
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/Untitled-scene.pdf	modules/03-langchain/2026-07-12-intro-to-langchain/Untitled-scene.pdf
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/langchain_agents.py	modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/langchain_basics.py	modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/main.py	modules/03-langchain/2026-07-12-intro-to-langchain/main.py
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/pyproject.toml	modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml
+Weekend 03 - 11-12 Jul/06 - 12 Jul - Introduction to LangChain/uv.lock	modules/03-langchain/2026-07-12-intro-to-langchain/uv.lock
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/.env.example	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/.env.example
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/.gitignore	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/.gitignore
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/.python-version	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/.python-version
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part - 0 Overview/Common FAQs	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part - 0 Overview/Common FAQs
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part 1  - Environment Setup/commands.txt	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part 1  - Environment Setup/commands.txt
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part 1  - Environment Setup/setup_check.ipynb	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part 1  - Environment Setup/setup_check.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part 2 - Models/Langchain (1).ipynb	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part 2 - Models/Langchain (1).ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part 2 - Models/Langchain - Colab.ipynb	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part 2 - Models/Langchain - Colab.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/Learning/Part 3  - Messages/messages.py	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/Learning/Part 3  - Messages/messages.py
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/README.md	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/README.md
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/main.py	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/main.py
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/pyproject.toml	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/pyproject.toml
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/requirements.txt	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/requirements.txt
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain Practical/langchain-course/uv.lock	modules/03-langchain/2026-07-18-model-layer/Langchain Practical/langchain-course/uv.lock
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Langchain.pdf	modules/03-langchain/2026-07-18-model-layer/Langchain.pdf
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Notebook For Reference/01_landscape_student_notes.ipynb	modules/03-langchain/2026-07-18-model-layer/Notebook For Reference/01_landscape_student_notes.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Notebook For Reference/02_03_environment_models_messages_student_notes.ipynb	modules/03-langchain/2026-07-18-model-layer/Notebook For Reference/02_03_environment_models_messages_student_notes.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Notebook For Reference/04_05_prompt_templates_structured_output_student_notes.ipynb	modules/03-langchain/2026-07-18-model-layer/Notebook For Reference/04_05_prompt_templates_structured_output_student_notes.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Notebook For Reference/Langchain_structured_output_tools_agents.ipynb	modules/03-langchain/2026-07-18-model-layer/Notebook For Reference/Langchain_structured_output_tools_agents.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/Notebook For Reference/Revision_Parts_1-4.ipynb	modules/03-langchain/2026-07-18-model-layer/Notebook For Reference/Revision_Parts_1-4.ipynb
+Weekend 04 - 18-19 Jul/07-08 - 18-19 Jul - LangChain Family & the Model Layer/README.md	modules/03-langchain/2026-07-18-model-layer/README.md
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Assignment & Questions/Assignment_LangChain_Fundamentals_Landscape_to_Tools.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/Assignment_LangChain_Fundamentals_Landscape_to_Tools.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Assignment & Questions/Assignment_LangChain_Fundamentals_SOLUTIONS.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/Assignment_LangChain_Fundamentals_SOLUTIONS.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Assignment & Questions/LangChain_Interview_Questions_Researched.md.pdf	modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/LangChain_Interview_Questions_Researched.md.pdf
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Assignment & Questions/Student_Reference_Structured_Output_and_Tools.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/Student_Reference_Structured_Output_and_Tools.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Langchain-2.pdf	modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain-2.pdf
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Langchain-Session-2.pdf	modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain-Session-2.pdf
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Langchain-Tools.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain-Tools.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Langchain_Structured_OUTPUT_COLAB.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain_Structured_OUTPUT_COLAB.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/Langchain_Till_Agents.ipynb	modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain_Till_Agents.ipynb
+Weekend 05 - 25-26 Jul/09-10 - 25-26 Jul - Structured Output & Tools (CineBot)/README.md	modules/03-langchain/2026-07-25-structured-output-and-tools/README.md
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/Agent-Middleware-Architecture.excalidraw	modules/03-langchain/2026-08-01-agents-memory-middleware/Agent-Middleware-Architecture.excalidraw
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/Agent-Middleware-Architecture.pdf	modules/03-langchain/2026-08-01-agents-memory-middleware/Agent-Middleware-Architecture.pdf
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/Assignment & Questions/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb	modules/03-langchain/2026-08-01-agents-memory-middleware/Assignment & Questions/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/Langchain-2-Updated.pdf	modules/03-langchain/2026-08-01-agents-memory-middleware/Langchain-2-Updated.pdf
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/MIddleware.ipynb	modules/03-langchain/2026-08-01-agents-memory-middleware/MIddleware.ipynb
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/Middleware-Architecture-Sketch.ipynb	modules/03-langchain/2026-08-01-agents-memory-middleware/Middleware-Architecture-Sketch.ipynb
+Weekend 06 - 1 Aug/11-12 - 1-8 Aug - Agents, Memory & Middleware/README.md	modules/03-langchain/2026-08-01-agents-memory-middleware/README.md
+Weekend 07 - 8-9 Aug/MIddleware.ipynb	modules/03-langchain/2026-08-08-middleware/Middleware.ipynb
+Weekend 07 - 8-9 Aug/Agent-Middleware-Architecture.pdf	modules/03-langchain/2026-08-08-middleware/Agent-Middleware-Architecture.pdf
+Weekend 07 - 8-9 Aug/Agent-Middleware-Architecture.png	modules/03-langchain/2026-08-08-middleware/Agent-Middleware-Architecture.png
+Weekend 07 - 8-9 Aug/Agent-Middleware-Architecture.excalidraw	
+Weekend 09 - 22-23 Aug/22nd Aug - Runtime & HITL/README.md	modules/03-langchain/2026-08-22-runtime-and-hitl/README.md
+Weekend 09 - 22-23 Aug/22nd Aug - Runtime & HITL/Runtime-HITL.excalidraw	modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.excalidraw
+Weekend 09 - 22-23 Aug/22nd Aug - Runtime & HITL/Runtime-HITL.pdf	modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.pdf
+Weekend 09 - 22-23 Aug/22nd Aug - Runtime & HITL/Runtime_and_HITL.ipynb	modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime_and_HITL.ipynb
+Complete MCP/McpWarmup/.gitignore	
+Complete MCP/McpWarmup/.python-version	
+Complete MCP/McpWarmup/README.md	
+Complete MCP/McpWarmup/mcp_server_with_primitives.py	
+Complete MCP/McpWarmup/pyproject.toml	
+Complete MCP/McpWarmup/server.py	
+Complete MCP/McpWarmup/server_with_auth.py	
+Complete MCP/McpWarmup/src/mcp_warmup/__init__.py	
+Complete MCP/McpWarmup/uv.lock	
+Complete MCP/mcp.log	
+Complete MCP/TimeTrackProject/mcp-client-and-advanced.zip	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/README.md	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/01_raw_client.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/02_fastmcp_client.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/03_agent_loop.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/04_sampling_demo.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/05_elicitation_demo.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/06_ping_and_errors.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/07_timeout_and_cancellation.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/client/08_progress_notifications.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/database.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/main.py	
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp-client-and-advanced/pyproject.toml	
+Complete MCP/v4a_primitives_notebook (3).ipynb	modules/04-mcp/v4a_primitives_notebook.ipynb
+Complete MCP/first-mcp-server/Untitled-1.json	modules/04-mcp/first-mcp-server/example_tools_list.json
+Complete MCP/claude_desktop_config.json	modules/04-mcp/claude_desktop_config.example.json
+Complete MCP/link.txt	modules/04-mcp/gmail-mcp-example-link.txt
+Complete MCP/TimeTrackProject/timetrack mcp server/.python-version	modules/04-mcp/timetrack-project/timetrack-server/.python-version
+Complete MCP/TimeTrackProject/timetrack mcp server/README.md	modules/04-mcp/timetrack-project/timetrack-server/README.md
+Complete MCP/TimeTrackProject/timetrack mcp server/database.py	modules/04-mcp/timetrack-project/timetrack-server/database.py
+Complete MCP/TimeTrackProject/timetrack mcp server/dummy.py	modules/04-mcp/timetrack-project/timetrack-server/dummy.py
+Complete MCP/TimeTrackProject/timetrack mcp server/main.py	modules/04-mcp/timetrack-project/timetrack-server/main.py
+Complete MCP/TimeTrackProject/timetrack mcp server/main_to_understand.py	modules/04-mcp/timetrack-project/timetrack-server/main_to_understand.py
+Complete MCP/TimeTrackProject/timetrack mcp server/mcp_htttp_connection.txt	modules/04-mcp/timetrack-project/timetrack-server/mcp_htttp_connection.txt
+Complete MCP/TimeTrackProject/timetrack mcp server/pyproject.toml	modules/04-mcp/timetrack-project/timetrack-server/pyproject.toml
+Complete MCP/TimeTrackProject/timetrack mcp server/scripts/concurrency_showcase.py	modules/04-mcp/timetrack-project/timetrack-server/scripts/concurrency_showcase.py
+Complete MCP/TimeTrackProject/timetrack mcp server/static/app.js	modules/04-mcp/timetrack-project/timetrack-server/static/app.js
+Complete MCP/TimeTrackProject/timetrack mcp server/static/index.html	modules/04-mcp/timetrack-project/timetrack-server/static/index.html
+Complete MCP/TimeTrackProject/timetrack mcp server/static/style.css	modules/04-mcp/timetrack-project/timetrack-server/static/style.css
+Complete MCP/TimeTrackProject/timetrack mcp server/steps_to_remote_mcp.txt	modules/04-mcp/timetrack-project/timetrack-server/steps_to_remote_mcp.txt
+Complete MCP/TimeTrackProject/timetrack mcp server/timetrack.db	modules/04-mcp/timetrack-project/timetrack-server/timetrack.db
+Complete MCP/TimeTrackProject/timetrack mcp server/uv.lock	modules/04-mcp/timetrack-project/timetrack-server/uv.lock
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/MCP_PROTOCOL_CHANGES_SUMMARY.txt	modules/04-mcp/timetrack-project/mcp-client/MCP_PROTOCOL_CHANGES_SUMMARY.txt
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/README.md	modules/04-mcp/timetrack-project/mcp-client/README.md
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/01_raw_client.py	modules/04-mcp/timetrack-project/mcp-client/client/01_raw_client.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/02_fastmcp_client_explained.py	modules/04-mcp/timetrack-project/mcp-client/client/02_fastmcp_client_explained.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/03_fastmcp_client_http.py	modules/04-mcp/timetrack-project/mcp-client/client/03_fastmcp_client_http.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/04_agent_loop.py	modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/05_sampling_demo.py	modules/04-mcp/timetrack-project/mcp-client/client/05_sampling_demo.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/06_elicitation_demo.py	modules/04-mcp/timetrack-project/mcp-client/client/06_elicitation_demo.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/07_ping_and_errors.py	modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/08_timeout_and_cancellation.py	modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/client/09_progress_notifications.py	modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/database.py	modules/04-mcp/timetrack-project/mcp-client/database.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/main.py	modules/04-mcp/timetrack-project/mcp-client/main.py
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/pyproject.toml	modules/04-mcp/timetrack-project/mcp-client/pyproject.toml
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/timetrack.db	modules/04-mcp/timetrack-project/mcp-client/timetrack.db
+Complete MCP/TimeTrackProject/mcp-client-and-advanced/uv.lock	modules/04-mcp/timetrack-project/mcp-client/uv.lock
+Complete MCP/TimeTrackProject/timetrack_notebook.ipynb	modules/04-mcp/timetrack-project/timetrack_notebook.ipynb
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/Complete-MCP.pdf	modules/04-mcp/slides/Complete-MCP.pdf
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/MCP-Lifecycle.pdf	modules/04-mcp/slides/MCP-Lifecycle.pdf
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/MCP-Primitives.pdf	modules/04-mcp/slides/MCP-Primitives.pdf
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/AI-Updater-Project.pdf	modules/04-mcp/slides/AI-Updater-Project.pdf
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/Commands.txt	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/Why MCP Had to Exist.txt	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/.gitignore	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/.python-version	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/README.md	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/pyproject.toml	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/server.py	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/src/mcp_warmup/__init__.py	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/mcp-warmup/uv.lock	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/Complete MCP/p2_MCP_Architecture.ipynb	
+Weekend 09 - 22-23 Aug/23rd Aug - MCP/README.md	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/Link.txt	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/README.md	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/claude_desktop_config.example.json	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/mcp_wiretap.py	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/mcp_wiretap_no_color.py	
+Weekend 10 - 5-6 Sep/06 Sep - MCP Primitives & Architecture/v4a_primitives_notebook.ipynb	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/MCP-Precoded/README.md	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/MCP-Precoded/recipebox_fastmcp.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/MCP-Precoded/recipebox_lowlevel.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/README.md	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/.python-version	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/README.md	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/database.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/main.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/main_to_understand.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/pyproject.toml	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/static/app.js	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/static/index.html	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/static/style.css	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/timetrack.db	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack/uv.lock	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/TimeTrackProject/timetrack_notebook.ipynb	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/.python-version	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/README.md	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/Untitled-1.json	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/main.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/pyproject.toml	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/recipebox_fastmcp.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/recipebox_lowlevel.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/first-mcp-server/uv.lock	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/.gitignore	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/.python-version	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/README.md	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/mcp_server_with_primitives.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/pyproject.toml	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/server.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/server_with_auth.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/src/mcp_warmup/__init__.py	
+Weekend 11 - 12-13 Sep/12-13 Sep - Building & Deploying MCP Servers/mcp-warmup-primitives/uv.lock	
+Complete MCP/Commands.txt	modules/04-mcp/Commands.txt
+Complete MCP/MCP-Precoded/README.md	modules/04-mcp/MCP-Precoded/README.md
+Complete MCP/MCP-Precoded/recipebox_fastmcp.py	modules/04-mcp/MCP-Precoded/recipebox_fastmcp.py
+Complete MCP/MCP-Precoded/recipebox_lowlevel.py	modules/04-mcp/MCP-Precoded/recipebox_lowlevel.py
+Complete MCP/Why MCP Had to Exist.txt	modules/04-mcp/Why MCP Had to Exist.txt
+Complete MCP/first-mcp-server/.python-version	modules/04-mcp/first-mcp-server/.python-version
+Complete MCP/first-mcp-server/README.md	modules/04-mcp/first-mcp-server/README.md
+Complete MCP/first-mcp-server/main.py	modules/04-mcp/first-mcp-server/main.py
+Complete MCP/first-mcp-server/pyproject.toml	modules/04-mcp/first-mcp-server/pyproject.toml
+Complete MCP/first-mcp-server/recipebox_fastmcp.py	modules/04-mcp/first-mcp-server/recipebox_fastmcp.py
+Complete MCP/first-mcp-server/recipebox_lowlevel.py	modules/04-mcp/first-mcp-server/recipebox_lowlevel.py
+Complete MCP/first-mcp-server/uv.lock	modules/04-mcp/first-mcp-server/uv.lock
+Complete MCP/mcp-warmup/.gitignore	modules/04-mcp/mcp-warmup/.gitignore
+Complete MCP/mcp-warmup/.python-version	modules/04-mcp/mcp-warmup/.python-version
+Complete MCP/mcp-warmup/README.md	modules/04-mcp/mcp-warmup/README.md
+Complete MCP/mcp-warmup/mcp_server_with_primitives.py	modules/04-mcp/mcp-warmup/mcp_server_with_primitives.py
+Complete MCP/mcp-warmup/pyproject.toml	modules/04-mcp/mcp-warmup/pyproject.toml
+Complete MCP/mcp-warmup/server.py	modules/04-mcp/mcp-warmup/server.py
+Complete MCP/mcp-warmup/server_with_auth.py	modules/04-mcp/mcp-warmup/server_with_auth.py
+Complete MCP/mcp-warmup/src/mcp_warmup/__init__.py	modules/04-mcp/mcp-warmup/src/mcp_warmup/__init__.py
+Complete MCP/mcp-warmup/uv.lock	modules/04-mcp/mcp-warmup/uv.lock
+Complete MCP/mcp_wiretap.py	modules/04-mcp/mcp_wiretap.py
+Complete MCP/mcp_wiretap_no_color.py	modules/04-mcp/mcp_wiretap_no_color.py
+Complete MCP/p2_MCP_Architecture.ipynb	modules/04-mcp/p2_MCP_Architecture.ipynb
+Complete MCP/wiretap-live.log	modules/04-mcp/wiretap-live.log
+Weekend 13 - 27th Sep/.python-version	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/.python-version
+Weekend 13 - 27th Sep/Langchain MCP.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/Langchain MCP.ipynb
+Weekend 13 - 27th Sep/README.md	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/README.md
+Weekend 13 - 27th Sep/langchain.py	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/langchain.py
+Weekend 13 - 27th Sep/main.py	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/main.py
+Weekend 13 - 27th Sep/pyproject.toml	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/pyproject.toml
+Weekend 13 - 27th Sep/uv.lock	modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/uv.lock
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_elicit_server.log	
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_error_server.log	
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_mcp_server.log	
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/.gitignore	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/.gitignore
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/MCP_MultiServer_Live_Demo.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_MultiServer_Live_Demo.ipynb
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/MCP_in_Langchain.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_in_Langchain.ipynb
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_elicit_server.py	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_elicit_server.py
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_error_server.py	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_error_server.py
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/cinebot_mcp_server.py	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_mcp_server.py
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/pyproject.toml	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/pyproject.toml
+Weekend 14 - Oct 3 & Oct 4/MCP in Langchain/uv.lock	modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/uv.lock
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/.gitignore	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/.gitignore
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/00_Multi_Agent_Overview.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/00_Multi_Agent_Overview.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/01_Subagents_Personal_Assistant.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/01_Subagents_Personal_Assistant.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/02_Handoffs_Customer_Support.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/02_Handoffs_Customer_Support.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/03_Router_Knowledge_Base.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/03_Router_Knowledge_Base.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/04_Skills_SQL_Assistant.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/04_Skills_SQL_Assistant.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/LangChain_MultiAgent_Patterns_VSCode.ipynb	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/LangChain_MultiAgent_Patterns_VSCode.ipynb
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/README.md	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/README.md
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/pyproject.toml	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/pyproject.toml
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/test.py	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/test.py
+Weekend 14 - Oct 3 & Oct 4/Multi Agents in Langchain/uv.lock	modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/uv.lock
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main.zip	
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/.dockerignore	modules/06-meridian-ai/snapshot-2026-10-03/.dockerignore
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/.env.example	modules/06-meridian-ai/snapshot-2026-10-03/.env.example
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/.github/workflows/deploy.yml	modules/06-meridian-ai/snapshot-2026-10-03/.github/workflows/deploy.yml
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/.gitignore	modules/06-meridian-ai/snapshot-2026-10-03/.gitignore
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/DEPLOY.md	modules/06-meridian-ai/snapshot-2026-10-03/DEPLOY.md
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/Dockerfile	modules/06-meridian-ai/snapshot-2026-10-03/Dockerfile
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/README.md	modules/06-meridian-ai/snapshot-2026-10-03/README.md
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/agent/__init__.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/agent/__init__.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/agent/agents.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/agent/agents.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/agent/prompts.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/agent/prompts.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/agent/tools.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/agent/tools.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/api/__init__.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/api/__init__.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/api/endpoints.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/api/endpoints.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/api/main.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/api/main.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/api/schemas.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/api/schemas.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/config/__init__.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/config/__init__.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/config/settings.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/config/settings.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/logger/__init__.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/logger/__init__.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/logger/custom_logger.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/logger/custom_logger.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/__init__.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/__init__.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/data_ingestion.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/data_ingestion.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/embeddings.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/embeddings.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/llm.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/llm.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/retrieval.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/retrieval.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/rag/vector_store.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/rag/vector_store.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/tests/conftest.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/tests/conftest.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/backend/tests/test_api.py	modules/06-meridian-ai/snapshot-2026-10-03/backend/tests/test_api.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/bun.lock	modules/06-meridian-ai/snapshot-2026-10-03/frontend/bun.lock
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/components.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/components.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/eslint.config.js	modules/06-meridian-ai/snapshot-2026-10-03/frontend/eslint.config.js
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/index.html	modules/06-meridian-ai/snapshot-2026-10-03/frontend/index.html
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/package-lock.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/package-lock.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/package.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/package.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/playwright-fixture.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/playwright-fixture.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/playwright.config.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/playwright.config.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/postcss.config.js	modules/06-meridian-ai/snapshot-2026-10-03/frontend/postcss.config.js
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/App.css	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/App.css
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/App.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/App.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/AuditTab.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/AuditTab.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/DocumentUploadTab.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/DocumentUploadTab.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/NavLink.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/NavLink.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/RagQATab.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/RagQATab.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/SystemStatusTab.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/SystemStatusTab.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/accordion.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/accordion.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/alert-dialog.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/alert-dialog.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/alert.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/alert.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/aspect-ratio.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/aspect-ratio.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/avatar.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/avatar.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/badge.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/badge.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/breadcrumb.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/breadcrumb.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/button.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/button.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/calendar.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/calendar.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/card.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/card.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/carousel.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/carousel.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/chart.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/chart.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/checkbox.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/checkbox.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/collapsible.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/collapsible.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/command.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/command.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/context-menu.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/context-menu.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/dialog.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/dialog.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/drawer.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/drawer.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/dropdown-menu.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/dropdown-menu.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/form.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/form.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/hover-card.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/hover-card.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/input-otp.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/input-otp.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/input.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/input.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/label.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/label.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/menubar.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/menubar.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/navigation-menu.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/navigation-menu.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/pagination.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/pagination.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/popover.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/popover.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/progress.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/progress.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/radio-group.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/radio-group.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/resizable.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/resizable.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/scroll-area.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/scroll-area.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/select.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/select.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/separator.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/separator.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/sheet.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/sheet.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/sidebar.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/sidebar.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/skeleton.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/skeleton.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/slider.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/slider.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/sonner.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/sonner.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/switch.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/switch.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/table.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/table.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/tabs.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/tabs.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/textarea.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/textarea.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/toast.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/toast.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/toaster.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/toaster.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/toggle-group.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/toggle-group.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/toggle.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/toggle.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/tooltip.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/tooltip.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/components/ui/use-toast.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/components/ui/use-toast.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/hooks/use-mobile.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/hooks/use-mobile.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/hooks/use-toast.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/hooks/use-toast.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/index.css	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/index.css
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/lib/api.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/lib/api.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/lib/utils.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/lib/utils.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/main.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/main.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/pages/Index.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/pages/Index.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/pages/NotFound.tsx	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/pages/NotFound.tsx
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/test/example.test.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/test/example.test.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/test/setup.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/test/setup.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/src/vite-env.d.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/src/vite-env.d.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/tailwind.config.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/tailwind.config.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/tsconfig.app.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/tsconfig.app.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/tsconfig.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/tsconfig.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/tsconfig.node.json	modules/06-meridian-ai/snapshot-2026-10-03/frontend/tsconfig.node.json
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/vite.config.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/vite.config.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/frontend/vitest.config.ts	modules/06-meridian-ai/snapshot-2026-10-03/frontend/vitest.config.ts
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/generate_json.py	modules/06-meridian-ai/snapshot-2026-10-03/generate_json.py
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/requirements-dev.txt	modules/06-meridian-ai/snapshot-2026-10-03/requirements-dev.txt
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/requirements.txt	modules/06-meridian-ai/snapshot-2026-10-03/requirements.txt
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/sample_docs/aldermoor_accounting_policy_ifrs.pdf	modules/06-meridian-ai/snapshot-2026-10-03/sample_docs/aldermoor_accounting_policy_ifrs.pdf
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/sample_docs/aldermoor_annual_report_fy2024.pdf	modules/06-meridian-ai/snapshot-2026-10-03/sample_docs/aldermoor_annual_report_fy2024.pdf
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/sample_docs/aldermoor_procurement_policy.pdf	modules/06-meridian-ai/snapshot-2026-10-03/sample_docs/aldermoor_procurement_policy.pdf
+Weekend 14 - Oct 3 & Oct 4/meridian-ai-learner-main/sample_docs/eu_tariff_schedule_excerpt.pdf	modules/06-meridian-ai/snapshot-2026-10-03/sample_docs/eu_tariff_schedule_excerpt.pdf
+Weekend 15-18 - 10-31 Oct/Meridian AI for Learners	
+Weekend 19-22- 01-28 Nov/CrossExam	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/# Step 2 - Define tools and model.py	modules/08-langgraph/2026-11-29-first-class/step2_define_tools_and_model.py
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/1.1_why_langgraph.ipynb	modules/08-langgraph/2026-11-29-first-class/1.1_why_langgraph.ipynb
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/README.md	modules/08-langgraph/LangGraph-Notebooks-README-29-Nov.md
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/.env.example	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/.gitignore	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/.python-version	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/01-foundations/1.2_state_nodes_edges.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/01-foundations/1.3_agent_from_raw_parts.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/01-foundations/1.4_project_help_desk.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/02-control-flow/2.1_parallel_branches.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/02-control-flow/2.2_send_and_command.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/02-control-flow/2.3_runtime_context.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/02-control-flow/2.4_workflow_patterns.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/02-control-flow/2.5_project_complaint_desk.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/03-memory-streaming/3.1_threads_and_checkpoints.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/03-memory-streaming/3.2_short_term_memory.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/03-memory-streaming/3.3_long_term_memory.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/03-memory-streaming/3.4_streaming.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/03-memory-streaming/3.5_project_memory_desk.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/04-hitl-time-travel/4.1_interrupts.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/04-hitl-time-travel/4.2_hitl_patterns.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/04-hitl-time-travel/4.3_time_travel.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/04-hitl-time-travel/4.4_fault_tolerance.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/04-hitl-time-travel/4.5_project_refund_desk.ipynb	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/complaint_desk/langgraph.json	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/help_desk/help_desk.py	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/help_desk/langgraph.json	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/memory_desk/langgraph.json	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/memory_desk/memory_desk.py	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/refund_desk/langgraph.json	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/projects/refund_desk/refund_desk.py	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/pyproject.toml	
+Weekend 22 - 29 Nov/29th Novemeber - Langraph Starts/LangGraph-Notebooks/uv.lock	
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/.env.example	modules/08-langgraph/LangGraph-Notebooks/.env.example
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/.gitignore	modules/08-langgraph/LangGraph-Notebooks/.gitignore
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/.python-version	modules/08-langgraph/LangGraph-Notebooks/.python-version
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb	modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/01-foundations/1.2_state_nodes_edges.ipynb	modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.2_state_nodes_edges.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/01-foundations/1.3_agent_from_raw_parts.ipynb	modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.3_agent_from_raw_parts.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/01-foundations/1.4_project_help_desk.ipynb	modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.4_project_help_desk.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/01-foundations/Module-1-Foundations-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/01-foundations/Module-1-Foundations-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/2.1_parallel_branches.ipynb	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.1_parallel_branches.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/2.2_send_and_command.ipynb	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.2_send_and_command.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/2.3_runtime_context.ipynb	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.3_runtime_context.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/2.4_workflow_patterns.ipynb	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.4_workflow_patterns.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/2.5_project_complaint_desk.ipynb	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.5_project_complaint_desk.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/3.1_threads_and_checkpoints.ipynb	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.1_threads_and_checkpoints.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/3.2_short_term_memory.ipynb	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.2_short_term_memory.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/3.3_long_term_memory.ipynb	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.3_long_term_memory.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/3.4_streaming.ipynb	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.4_streaming.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/3.5_project_memory_desk.ipynb	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.5_project_memory_desk.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/03-memory-streaming/Module-3-Memory-Streaming-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/Module-3-Memory-Streaming-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/4.1_interrupts.ipynb	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.1_interrupts.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/4.2_hitl_patterns.ipynb	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.2_hitl_patterns.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/4.3_time_travel.ipynb	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.3_time_travel.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/4.4_fault_tolerance.ipynb	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.4_fault_tolerance.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/4.5_project_refund_desk.ipynb	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.5_project_refund_desk.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/04-hitl-time-travel/Module-4-HITL-Time-Travel-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/Module-4-HITL-Time-Travel-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/05-subgraphs-multi-agent/5.1_subgraphs.ipynb	modules/08-langgraph/LangGraph-Notebooks/05-subgraphs-multi-agent/5.1_subgraphs.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/05-subgraphs-multi-agent/5.2_subgraph_persistence.ipynb	modules/08-langgraph/LangGraph-Notebooks/05-subgraphs-multi-agent/5.2_subgraph_persistence.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/05-subgraphs-multi-agent/5.3_multi_agent_handoffs.ipynb	modules/08-langgraph/LangGraph-Notebooks/05-subgraphs-multi-agent/5.3_multi_agent_handoffs.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/05-subgraphs-multi-agent/5.4_project_specialists.ipynb	modules/08-langgraph/LangGraph-Notebooks/05-subgraphs-multi-agent/5.4_project_specialists.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/05-subgraphs-multi-agent/Module-5-Subgraphs-Multi-Agent-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/05-subgraphs-multi-agent/Module-5-Subgraphs-Multi-Agent-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/06-test-ship-capstone/6.1_testing.ipynb	modules/08-langgraph/LangGraph-Notebooks/06-test-ship-capstone/6.1_testing.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/06-test-ship-capstone/6.2_ship.ipynb	modules/08-langgraph/LangGraph-Notebooks/06-test-ship-capstone/6.2_ship.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/06-test-ship-capstone/6.3_project_resolution_engine.ipynb	modules/08-langgraph/LangGraph-Notebooks/06-test-ship-capstone/6.3_project_resolution_engine.ipynb
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/06-test-ship-capstone/Module-6-Test-Ship-Capstone-Slides.pdf	modules/08-langgraph/LangGraph-Notebooks/06-test-ship-capstone/Module-6-Test-Ship-Capstone-Slides.pdf
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py	modules/08-langgraph/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/complaint_desk/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/complaint_desk/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/help_desk/help_desk.py	modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/help_desk.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/help_desk/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/memory_desk/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/memory_desk/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/memory_desk/memory_desk.py	modules/08-langgraph/LangGraph-Notebooks/projects/memory_desk/memory_desk.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/refund_desk/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/refund_desk/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/refund_desk/refund_desk.py	modules/08-langgraph/LangGraph-Notebooks/projects/refund_desk/refund_desk.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/resolution_engine/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/resolution_engine/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/resolution_engine/refund_desk.py	modules/08-langgraph/LangGraph-Notebooks/projects/resolution_engine/refund_desk.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/resolution_engine/resolution_engine.py	modules/08-langgraph/LangGraph-Notebooks/projects/resolution_engine/resolution_engine.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/resolution_engine/specialists.py	modules/08-langgraph/LangGraph-Notebooks/projects/resolution_engine/specialists.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/specialists/langgraph.json	modules/08-langgraph/LangGraph-Notebooks/projects/specialists/langgraph.json
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/projects/specialists/specialists.py	modules/08-langgraph/LangGraph-Notebooks/projects/specialists/specialists.py
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/pyproject.toml	modules/08-langgraph/LangGraph-Notebooks/pyproject.toml
+Weekend 23 - 5-6 Dec/5th December/LangGraph-Notebooks/uv.lock	modules/08-langgraph/LangGraph-Notebooks/uv.lock
+PREREQUISITES.md	docs/prerequisites.md
+GLOSSARY.md	docs/glossary.md
+classes_transcription_summary/glossary.md	docs/glossary-detailed.md
+COLAB_NOTEBOOKS.md	docs/colab-notebooks.md
+interview-questions/mcp.md	docs/interview-questions-mcp.md
+classes_transcription_summary/Readme.md	docs/links-and-community.md
+Weekend 00 - 20-21 Jun/README.md	
+Weekend 01 - 27-28 Jun/README.md	
+Weekend 02 - 4-5 Jul/README.md	
+Weekend 03 - 11-12 Jul/README.md	
+Weekend 04 - 18-19 Jul/README.md	
+Weekend 05 - 25-26 Jul/README.md	
+Weekend 06 - 1 Aug/README.md	
+Weekend 07 - 8-9 Aug/README.md	
+Weekend 08 - 15-16 Aug/README.md	
+Weekend 09 - 22-23 Aug/README.md	
+Weekend 10 - 5-6 Sep/README.md	
+Weekend 11 - 12-13 Sep/README.md	
+classes_transcription_summary/00 - 21 June - Course Induction & Roadmap.md	notes/2026-06-21-course-induction-roadmap.md
+classes_transcription_summary/01 - 27 June - Python Setup & API Basics.md	notes/2026-06-27-python-setup-api-basics.md
+classes_transcription_summary/02 - 28 June - Python Refresher.md	notes/2026-06-28-python-refresher.md
+classes_transcription_summary/03 - 4 Jul - Pydantic Deep Dive.md	notes/2026-07-04-pydantic-deep-dive.md
+classes_transcription_summary/04 - 5 Jul - Anatomy of an Agent.md	notes/2026-07-05-anatomy-of-an-agent.md
+classes_transcription_summary/05 - 11 Jul - The Agentic Loop (Pure Python).md	notes/2026-07-11-the-agentic-loop-pure-python.md
+classes_transcription_summary/06 - 12 Jul - Introduction to LangChain.md	notes/2026-07-12-introduction-to-langchain.md
+classes_transcription_summary/07 - 18 Jul - LangChain Family & Harness Engineering.md	notes/2026-07-18-langchain-family-harness-engineering.md
+classes_transcription_summary/08 - 19 Jul - LangChain - Inside the Model.md	notes/2026-07-19-langchain-inside-the-model.md
+classes_transcription_summary/09 - 25 Jul - LangChain - Structured Output Mastery.md	notes/2026-07-25-langchain-structured-output-mastery.md
+classes_transcription_summary/10 - 26 Jul - LangChain - Tools Deep Dive.md	notes/2026-07-26-langchain-tools-deep-dive.md
+classes_transcription_summary/11 - 01 Aug - LangChain - Agents, Memory, Middleware.md	notes/2026-08-01-langchain-agents-memory-middleware.md
+classes_transcription_summary/12 - 08 Aug - LangChain - Mastering Middleware.md	notes/2026-08-08-langchain-mastering-middleware.md
+classes_transcription_summary/13 - 09 Aug - LangChain - Middlware & Tools.md	notes/2026-08-09-langchain-middlware-tools.md
+classes_transcription_summary/14 - 16 Aug - LangChain - Shell Tools & Custom Middleware.md	notes/2026-08-16-langchain-shell-tools-custom-middleware.md
+classes_transcription_summary/15 - 22 Aug - LangChain - Runtime & Human-in-loop.md	notes/2026-08-22-langchain-runtime-human-in-loop.md
+classes_transcription_summary/16 - 23 Aug - MCP Introduction.md	notes/2026-08-23-mcp-introduction.md
+classes_transcription_summary/17 - 5 Sep - MCP Deep Dive — Primitives, Lifecycle & JSON-RPC.md	notes/2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md
+classes_transcription_summary/18 - 6 Sep - MCP Capability Negotiation.md	notes/2026-09-06-mcp-capability-negotiation.md
+classes_transcription_summary/19 - 12 Sep - MCP - Shutdown, Transport Layer.md	notes/2026-09-12-mcp-shutdown-transport-layer.md
+classes_transcription_summary/20 - 13 Sep - MCP - The Time Tracker Project.md	notes/2026-09-13-mcp-the-time-tracker-project.md
+classes_transcription_summary/21 - 19 Sep - MCP Deployment.md	notes/2026-09-19-mcp-deployment.md
+classes_transcription_summary/22 - 20 Sep - Legacy vs Modern MCP.md	notes/2026-09-20-legacy-vs-modern-mcp.md
+classes_transcription_summary/23 - 27 Sep - MCP In LangChain.md	notes/2026-09-27-mcp-in-langchain.md
+classes_transcription_summary/24 - 03 Oct - MCP in LangChain (Practical).md	notes/2026-10-03-mcp-in-langchain-practical.md
+classes_transcription_summary/25 - 04 Oct - Multi-Agent Patterns in LangChain.md	notes/2026-10-04-multi-agent-patterns-in-langchain.md
+classes_transcription_summary/26 - 10 Oct - Meridian AI_Understanding the Problem & Setting Up the Project.md	notes/2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md
+classes_transcription_summary/27 - 11 Oct - Meridian AI_Settings, Logging & RAG.md	notes/2026-10-11-meridian-ai-settings-logging-rag.md
+classes_transcription_summary/28 - 17 Oct - Meridian_AI_RAG_Backend.md	notes/2026-10-17-meridian-ai-rag-backend.md
+classes_transcription_summary/29 - 18_Oct - Meridian_AI_Agents_and_FastAPI.md	notes/2026-10-18-meridian-ai-agents-and-fastapi.md
+classes_transcription_summary/30 - 24 Oct-Meridian-AI.md	notes/2026-10-24-meridian-ai.md
+classes_transcription_summary/31 - 25-Oct-Containerizing and Preparing Meridian AI for GCP Deployment.md	notes/2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md
+classes_transcription_summary/32 -  31-Oct - Meridian AI Deployment to GCP.md	notes/2026-10-31-meridian-ai-deployment-to-gcp.md
+classes_transcription_summary/33 - 01 Nov - CrossExam_FDE_Project_Kickoff.md	notes/2026-11-01-crossexam-fde-project-kickoff.md
+classes_transcription_summary/34 - 14 Nov - CrossExam_Problem_Framing_and_Step_0_Setup.md	notes/2026-11-14-crossexam-problem-framing-and-step-0-setup.md
+classes_transcription_summary/35 - 15 Nov - CrossExam_Steps_1_to_3B_Agent_Fingerprint_Split.md	notes/2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md
+classes_transcription_summary/36 - 21 Nov - CrossExam Validate Group Match API.md	notes/2026-11-21-crossexam-validate-group-match-api.md
+classes_transcription_summary/37 - 22 Nov - Cross-Exam Queues Approval and Observability.md	notes/2026-11-22-cross-exam-queues-approval-and-observability.md
+classes_transcription_summary/38 - 28 Nov - CrossExam Deployment.md	notes/2026-11-28-crossexam-deployment.md
+classes_transcription_summary/39 - 29 Nov - Starting LangGraph.md	notes/2026-11-29-starting-langgraph.md
+classes_transcription_summary/40 - 05 Dec - LangGraph Building Blocks.md	notes/2026-12-05-langgraph-building-blocks.md
+classes_transcription_summary/41 - 06 Dec - LangGraph Foundations.md	notes/2026-12-06-langgraph-foundations.md
+classes_transcription_summary/42 - 12 Dec - LangGraph Control Flow.md	notes/2026-12-12-langgraph-control-flow.md
+classes_transcription_summary/43 - 13 Dec - LangGraph-Send, Command, Runtime Context & Workflow Patterns.md	notes/2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md
+classes_summary/00 - 21 Jun - Course Induction & Roadmap.md	notes/recaps/2026-06-21-course-induction-roadmap.md
+classes_summary/01 - 27 Jun - Python Setup & API Basics.md	notes/recaps/2026-06-27-python-setup-api-basics.md
+classes_summary/02 - 28 Jun - Python Refresher.md	notes/recaps/2026-06-28-python-refresher.md
+classes_summary/03 - 4 Jul - Pydantic Deep Dive.md	notes/recaps/2026-07-04-pydantic-deep-dive.md
+classes_summary/04 - 5 Jul - Anatomy of an Agent.md	notes/recaps/2026-07-05-anatomy-of-an-agent.md
+classes_summary/05 - 11 Jul - The Agentic Loop.md	notes/recaps/2026-07-11-the-agentic-loop.md
+classes_summary/06 - 12 Jul - Introduction to LangChain.md	notes/recaps/2026-07-12-introduction-to-langchain.md
+classes_summary/07 - 18 Jul - LangChain Family & Harness Engineering.md	notes/recaps/2026-07-18-langchain-family-harness-engineering.md
+classes_summary/08 - 19 Jul - Inside the Model.md	notes/recaps/2026-07-19-inside-the-model.md
+classes_summary/09 - 25 Jul - Structured Output Mastery.md	notes/recaps/2026-07-25-structured-output-mastery.md
+classes_summary/10 - 26 Jul - Tools Deep Dive.md	notes/recaps/2026-07-26-tools-deep-dive.md
+classes_summary/11 - 01 Aug - Agents, Middleware & Memory.md	notes/recaps/2026-08-01-agents-middleware-memory.md
+classes_summary/12 - 08 Aug - Mastering Middleware.md	notes/recaps/2026-08-08-mastering-middleware.md
+classes_summary/13 - 09 Aug - Guardrails, Todo Lists & Tool Resilience.md	notes/recaps/2026-08-09-guardrails-todo-lists-tool-resilience.md
+classes_summary/14 - 16 Aug - Shell Tools & Custom Middleware.md	notes/recaps/2026-08-16-shell-tools-custom-middleware.md
+classes_summary/15 - 22 Aug - Runtime & Human-in-the-Loop.md	notes/recaps/2026-08-22-runtime-human-in-the-loop.md
+classes_summary/16 - 23 Aug - MCP Introduction.md	notes/recaps/2026-08-23-mcp-introduction.md
+classes_summary/17 - 6 Sep - MCP Primitives, Architecture & Wiretap.md	notes/recaps/2026-09-05-mcp-primitives-architecture-wiretap.md
+classes_summary/18 - 12-13 Sep - Building & Deploying MCP Servers.md	notes/recaps/2026-09-12-building-deploying-mcp-servers.md
+classes_transcription/10_class_19-July-transcript.txt	transcripts/2026-07-19.vtt
+classes_transcription/11_class_25-July-transcript.txt	transcripts/2026-07-25.vtt
+classes_transcription/12_class_26-July-transcript.txt	transcripts/2026-07-26.vtt
+classes_transcription/13_class_01-Aug-transcript.txt	transcripts/2026-08-01.vtt
+classes_transcription/14_class_08-Aug-transcript.txt	transcripts/2026-08-08.vtt
+classes_transcription/15_class_09-Aug-transcript.txt	transcripts/2026-08-09.vtt
+classes_transcription/16_class_16-Aug-transcript.txt	transcripts/2026-08-16.vtt
+classes_transcription/17_class_22-Aug-transcript.txt	transcripts/2026-08-22.vtt
+classes_transcription/18_class_23-Aug-transcript.txt	transcripts/2026-08-23.vtt
+classes_transcription/19_class_05-Sep-transcript.txt	transcripts/2026-09-05.vtt
+classes_transcription/1_class_21-June-transcript.txt	transcripts/2026-06-21.vtt
+classes_transcription/20_class_06-Sep-transcript.txt	transcripts/2026-09-06.vtt
+classes_transcription/21_class_12-Sep-transcript.txt	transcripts/2026-09-12.vtt
+classes_transcription/22_class_13-Sep-transcript.txt	transcripts/2026-09-13.vtt
+classes_transcription/23_class_19-Sep-transcript.txt	transcripts/2026-09-19.vtt
+classes_transcription/24_class_20-Sep-transcript.txt	transcripts/2026-09-20.vtt
+classes_transcription/25_class_27-sept_transcript.txt	transcripts/2026-09-27.vtt
+classes_transcription/26_class_03-Oct-transcript.txt	transcripts/2026-10-03.vtt
+classes_transcription/27_class_04-Oct-transcript.txt	transcripts/2026-10-04.vtt
+classes_transcription/29_class_10-Oct-transcript.txt	transcripts/2026-10-10.vtt
+classes_transcription/2_class_27-June-transcript.txt	transcripts/2026-06-27.vtt
+classes_transcription/30_class_11-Oct-transcript.txt	transcripts/2026-10-11.vtt
+classes_transcription/31_class_17-Oct-transcript.txt	transcripts/2026-10-17.vtt
+classes_transcription/32_class_18-Oct-transcript.txt	transcripts/2026-10-18.vtt
+classes_transcription/33_class_24-Oct-transcript.txt	transcripts/2026-10-24.vtt
+classes_transcription/34_class_25-Oct_transcript.txt	transcripts/2026-10-25.vtt
+classes_transcription/35_class_31-Oct-transcript.txt	transcripts/2026-10-31.vtt
+classes_transcription/36_class_01-Nov-transcript.txt	transcripts/2026-11-01.vtt
+classes_transcription/37_class_14-Nov-transcript.txt	transcripts/2026-11-14.vtt
+classes_transcription/38_class_15-Nov-transcript.txt	transcripts/2026-11-15.vtt
+classes_transcription/39_class_21-Nov-transcript.txt	transcripts/2026-11-21.vtt
+classes_transcription/3_class_28-June-transcript.txt	transcripts/2026-06-28.vtt
+classes_transcription/40_class_22-Nov-transcript.txt	transcripts/2026-11-22.vtt
+classes_transcription/41_class_28-Nov-transcript.txt	transcripts/2026-11-28.vtt
+classes_transcription/42_class_29-Nov-transcript.txt	transcripts/2026-11-29.vtt
+classes_transcription/43_class_05-Dec-transcript.txt	transcripts/2026-12-05.vtt
+classes_transcription/44_class_06-Dec-transcript.txt	transcripts/2026-12-06.vtt
+classes_transcription/45_class_12-Dec-transcript.txt	transcripts/2026-12-12.vtt
+classes_transcription/46_class_13-Dec-transcript.txt	transcripts/2026-12-13.vtt
+classes_transcription/4_class_04-July-transcript.txt	transcripts/2026-07-04.vtt
+classes_transcription/5_class_05-July-transcript.txt	transcripts/2026-07-05.vtt
+classes_transcription/6_class_11-July-transcript.txt	transcripts/2026-07-11.vtt
+classes_transcription/7_class_12-July-transcript.txt	transcripts/2026-07-12.vtt
+classes_transcription/8_class_18-July-transcript.txt	transcripts/2026-07-18.vtt
+classes_transcription/9_class_18-July-doubt-session-transcript.txt	
