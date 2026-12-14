@@ -12,9 +12,11 @@ modules/       all code, notebooks and slides, grouped by topic
   00-orientation/  01-python-and-pydantic/  02-agents-in-pure-python/  03-langchain/
   04-mcp/  05-langchain-mcp-and-multi-agent/  06-meridian-ai/  07-crossexam/  08-langgraph/
 transcripts/   the recording transcript of every class, named by date (YYYY-MM-DD.vtt)
+colab/         copies of the Colab notebooks used in class (open them in Colab from GitHub)
 notes/         long written notes for each class (by date); notes/recaps/ holds the earlier short recaps
 docs/          prerequisites, glossary, Colab links, interview questions, maintenance guide
-data/          classes.json and modules.json: the data every class page is built from
+data/          classes.json (the source for every page) and csv/ (the same data as tables: classes,
+               timeline, resources, Colab notebooks, questions)
 scripts/       build_docs.py (builds the class pages), normalize_transcripts.py, check_repo_paths.py
 ```
 
@@ -139,6 +141,7 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 - Doubt-solving assistant (Mayank GPT): <https://chatgpt.com/g/g-6a3ee4fd88108191924fbdc79d6deaf3-mayank-doubt-solver-agents>
 - Interactive explainers: [Mastering Pydantic](https://pydantic-with-mayank.netlify.app) · [AI terms](https://ai-terms-with-mayank.netlify.app) · [Agents with pure Python](https://python-agents-with-mayank.netlify.app/) · [AI memory lab](https://context-with-mayank.netlify.app/) · [MCP lifecycle guide](https://mcp-lifecycle.netlify.app) · [MCP lifecycle simulator](https://mcp-lifecycle-simulator.netlify.app) · [MCP legacy vs modern](https://mcp-legacy-vs-modern.netlify.app/) · [Claude and AI series](https://ai-automation-with-mayank.netlify.app/)
 - Project slides: [Meridian AI](https://meridian-ai-course.netlify.app) · [CrossExam](https://crossexam-course.netlify.app/)
+- [All class data as tables (CSV)](data/README.md): one file each for classes, timelines, resources, Colab notebooks and questions
 - [Recordings guide (PDF)](docs/recordings-guide.pdf): the name, section, description and chapters for every class recording
 - [Glossary](docs/glossary.md) · [Detailed glossary](docs/glossary-detailed.md) · [Colab notebooks](docs/colab-notebooks.md) · [MCP interview questions](docs/interview-questions-mcp.md) · [Links and community projects](docs/links-and-community.md)
 

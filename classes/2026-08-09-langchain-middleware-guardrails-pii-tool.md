@@ -64,9 +64,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [01:00:35](../transcripts/2026-08-09.vtt#L3289) | [MIddleware](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) | Continued from 8 Aug (the 9 Aug section). |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [01:00:35](../transcripts/2026-08-09.vtt#L3289) | [MIddleware](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) | [`2026-08-08-middleware.ipynb`](../colab/2026-08-08-middleware.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-08-middleware.ipynb) | Continued from 8 Aug (the 9 Aug section). |
 
 ## Code folders
 

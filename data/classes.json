@@ -1091,7 +1091,8 @@
     "url": "https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm",
     "shared": true,
     "note": "",
-    "t": "01:00:00"
+    "t": "01:00:00",
+    "repo": "colab/2026-06-28-python-refresher-and-pydantic.ipynb"
    }
   ]
  },
@@ -1445,7 +1446,8 @@
     "url": "https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi",
     "shared": true,
     "note": "",
-    "t": "00:08:19"
+    "t": "00:08:19",
+    "repo": "colab/2026-07-04-pydantic-from-scratch.ipynb"
    }
   ]
  },
@@ -1761,7 +1763,8 @@
     "url": "https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi",
     "shared": true,
     "note": "Continued from 4 Jul.",
-    "t": "00:05:49"
+    "t": "00:05:49",
+    "repo": "colab/2026-07-04-pydantic-from-scratch.ipynb"
    }
   ]
  },
@@ -2124,7 +2127,8 @@
     "url": "https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl",
     "shared": true,
     "note": "",
-    "t": "00:11:50"
+    "t": "00:11:50",
+    "repo": "colab/2026-07-11-python-and-agents.ipynb"
    }
   ]
  },
@@ -2491,14 +2495,16 @@
     "url": "https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl",
     "shared": true,
     "note": "Continued from 11 Jul.",
-    "t": "01:34:40"
+    "t": "01:34:40",
+    "repo": "colab/2026-07-11-python-and-agents.ipynb"
    },
    {
     "name": "verbose_tool_agent_colab",
     "url": "https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim",
     "shared": true,
     "note": "The agent loop walkthrough.",
-    "t": null
+    "t": null,
+    "repo": "colab/2026-07-12-verbose-tool-agent.ipynb"
    }
   ]
  },
@@ -2867,7 +2873,8 @@
     "url": "https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc",
     "shared": true,
     "note": "",
-    "t": "00:23:15"
+    "t": "00:23:15",
+    "repo": "colab/2026-07-18-langchain-collab.ipynb"
    }
   ]
  },
@@ -3137,7 +3144,8 @@
     "url": "https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc",
     "shared": true,
     "note": "Continued from 18 Jul.",
-    "t": "00:00:54"
+    "t": "00:00:54",
+    "repo": "colab/2026-07-18-langchain-collab.ipynb"
    }
   ]
  },
@@ -3451,14 +3459,16 @@
     "url": "https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W",
     "shared": true,
     "note": "Revision at the start of class.",
-    "t": "00:08:26"
+    "t": "00:08:26",
+    "repo": "colab/2026-07-25-revision-parts-1-4.ipynb"
    },
    {
     "name": "Langchain_Continue (CineBot)",
     "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
     "shared": true,
     "note": "",
-    "t": null
+    "t": null,
+    "repo": "colab/2026-07-25-langchain-continue-cinebot.ipynb"
    }
   ]
  },
@@ -3772,7 +3782,8 @@
     "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
     "shared": true,
     "note": "Continued from 25 Jul.",
-    "t": "00:15:06"
+    "t": "00:15:06",
+    "repo": "colab/2026-07-25-langchain-continue-cinebot.ipynb"
    }
   ]
  },
@@ -4114,14 +4125,16 @@
     "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
     "shared": true,
     "note": "Agents and TripMate were added on 1 Aug.",
-    "t": "01:49:03"
+    "t": "01:49:03",
+    "repo": "colab/2026-07-25-langchain-continue-cinebot.ipynb"
    },
    {
     "name": "Student_Reference_Structured_Output_and_Tools",
     "url": "https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD",
     "shared": true,
     "note": "Reference notebook shared this day.",
-    "t": null
+    "t": null,
+    "repo": "colab/2026-08-01-student-reference-structured-output-and-tools.ipynb"
    }
   ]
  },
@@ -4468,7 +4481,8 @@
     "url": "https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_",
     "shared": true,
     "note": "",
-    "t": "00:39:19"
+    "t": "00:39:19",
+    "repo": "colab/2026-08-08-middleware.ipynb"
    }
   ]
  },
@@ -4838,7 +4852,8 @@
     "url": "https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_",
     "shared": true,
     "note": "Continued from 8 Aug (the 9 Aug section).",
-    "t": "01:00:35"
+    "t": "01:00:35",
+    "repo": "colab/2026-08-08-middleware.ipynb"
    }
   ]
  },
@@ -5218,7 +5233,8 @@
     "url": "https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH",
     "shared": true,
     "note": "",
-    "t": "00:41:48"
+    "t": "00:41:48",
+    "repo": "colab/2026-08-16-custom-middleware.ipynb"
    }
   ]
  },
@@ -5511,7 +5527,8 @@
     "url": "https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL",
     "shared": true,
     "note": "",
-    "t": "00:27:19"
+    "t": "00:27:19",
+    "repo": "colab/2026-08-22-runtime-and-hitl.ipynb"
    }
   ]
  },
@@ -8317,7 +8334,8 @@
     "url": "https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8",
     "shared": true,
     "note": "Posted on the course notes page as \"Langchain MCP\".",
-    "t": "00:04:26"
+    "t": "00:04:26",
+    "repo": "colab/2026-09-27-langchain-mcp.ipynb"
    },
    {
     "name": "MCP_in_LangChain_CineBot (2)",
@@ -14772,7 +14790,8 @@
     "url": "https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi",
     "shared": true,
     "note": "",
-    "t": "00:16:26"
+    "t": "00:16:26",
+    "repo": "colab/2026-12-06-langgraph-state-and-nodes.ipynb"
    }
   ]
  },
@@ -15106,14 +15125,16 @@
     "url": "https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi",
     "shared": true,
     "note": "Revision at the start of class.",
-    "t": "00:27:03"
+    "t": "00:27:03",
+    "repo": "colab/2026-12-06-langgraph-state-and-nodes.ipynb"
    },
    {
     "name": "Langgraph - Control Flow",
     "url": "https://colab.research.google.com/drive/1JHlyP7yUPXpBouRWbcrGKQ7WiwgHRVQQ",
     "shared": true,
     "note": "",
-    "t": null
+    "t": null,
+    "repo": "colab/2026-12-12-langgraph-control-flow.ipynb"
    }
   ]
  },
@@ -15412,7 +15433,8 @@
     "url": "https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv",
     "shared": true,
     "note": "",
-    "t": "00:27:45"
+    "t": "00:27:45",
+    "repo": "colab/2026-12-13-send-command-and-workflows.ipynb"
    },
    {
     "name": "Project",

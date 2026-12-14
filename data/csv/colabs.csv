@@ -1,0 +1,26 @@
+n,date,time,name,drive_url,shared,repo_copy,note
+2,2026-06-28,01:00:00,Python Refresher & Pydantic,https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm,yes,colab/2026-06-28-python-refresher-and-pydantic.ipynb,
+3,2026-07-04,00:08:19,Pydantic From Scratch,https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi,yes,colab/2026-07-04-pydantic-from-scratch.ipynb,
+4,2026-07-05,00:05:49,Pydantic From Scratch,https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi,yes,colab/2026-07-04-pydantic-from-scratch.ipynb,Continued from 4 Jul.
+5,2026-07-11,00:11:50,Python & Agents,https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl,yes,colab/2026-07-11-python-and-agents.ipynb,
+6,2026-07-12,01:34:40,Python & Agents,https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl,yes,colab/2026-07-11-python-and-agents.ipynb,Continued from 11 Jul.
+6,2026-07-12,,verbose_tool_agent_colab,https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim,yes,colab/2026-07-12-verbose-tool-agent.ipynb,The agent loop walkthrough.
+7,2026-07-18,00:23:15,Langchain Collab,https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc,yes,colab/2026-07-18-langchain-collab.ipynb,
+8,2026-07-19,00:00:54,Langchain Collab,https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc,yes,colab/2026-07-18-langchain-collab.ipynb,Continued from 18 Jul.
+9,2026-07-25,00:08:26,Revision_Parts_1-4,https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W,yes,colab/2026-07-25-revision-parts-1-4.ipynb,Revision at the start of class.
+9,2026-07-25,,Langchain_Continue (CineBot),https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T,yes,colab/2026-07-25-langchain-continue-cinebot.ipynb,
+10,2026-07-26,00:15:06,Langchain_Continue (CineBot),https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T,yes,colab/2026-07-25-langchain-continue-cinebot.ipynb,Continued from 25 Jul.
+11,2026-08-01,01:49:03,Langchain_Continue (CineBot),https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T,yes,colab/2026-07-25-langchain-continue-cinebot.ipynb,Agents and TripMate were added on 1 Aug.
+11,2026-08-01,,Student_Reference_Structured_Output_and_Tools,https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD,yes,colab/2026-08-01-student-reference-structured-output-and-tools.ipynb,Reference notebook shared this day.
+12,2026-08-08,00:39:19,MIddleware,https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_,yes,colab/2026-08-08-middleware.ipynb,
+13,2026-08-09,01:00:35,MIddleware,https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_,yes,colab/2026-08-08-middleware.ipynb,Continued from 8 Aug (the 9 Aug section).
+14,2026-08-16,00:41:48,Custom Middleware,https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH,yes,colab/2026-08-16-custom-middleware.ipynb,
+15,2026-08-22,00:27:19,Runtime and HITL,https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL,yes,colab/2026-08-22-runtime-and-hitl.ipynb,
+23,2026-09-27,00:04:26,LangChain MCP (Untitled2),https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8,yes,colab/2026-09-27-langchain-mcp.ipynb,"Posted on the course notes page as ""Langchain MCP""."
+23,2026-09-27,,MCP_in_LangChain_CineBot (2),https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC,no,,
+39,2026-11-29,02:42:13,LangGraph quickstart (Untitled4),https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi,no,,
+41,2026-12-06,00:16:26,Langgraph (state and nodes),https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi,yes,colab/2026-12-06-langgraph-state-and-nodes.ipynb,
+42,2026-12-12,00:27:03,Langgraph (state and nodes),https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi,yes,colab/2026-12-06-langgraph-state-and-nodes.ipynb,Revision at the start of class.
+42,2026-12-12,,Langgraph - Control Flow,https://colab.research.google.com/drive/1JHlyP7yUPXpBouRWbcrGKQ7WiwgHRVQQ,yes,colab/2026-12-12-langgraph-control-flow.ipynb,
+43,2026-12-13,00:27:45,Send command and Workflows,https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv,yes,colab/2026-12-13-send-command-and-workflows.ipynb,
+43,2026-12-13,,Project,https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve,no,,Empty when checked on 14 Dec.

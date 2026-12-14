@@ -64,9 +64,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:11:50](../transcripts/2026-07-11.vtt#L220) | [Python & Agents](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:11:50](../transcripts/2026-07-11.vtt#L220) | [Python & Agents](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) | [`2026-07-11-python-and-agents.ipynb`](../colab/2026-07-11-python-and-agents.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-11-python-and-agents.ipynb) |  |
 
 ## Code folders
 

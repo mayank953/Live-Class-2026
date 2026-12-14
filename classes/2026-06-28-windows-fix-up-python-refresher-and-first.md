@@ -71,9 +71,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [01:00:00](../transcripts/2026-06-28.vtt#L1832) | [Python Refresher & Pydantic](https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [01:00:00](../transcripts/2026-06-28.vtt#L1832) | [Python Refresher & Pydantic](https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm) | [`2026-06-28-python-refresher-and-pydantic.ipynb`](../colab/2026-06-28-python-refresher-and-pydantic.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-06-28-python-refresher-and-pydantic.ipynb) |  |
 
 ## Code folders
 

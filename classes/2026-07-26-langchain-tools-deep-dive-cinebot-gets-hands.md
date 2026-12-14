@@ -60,9 +60,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:15:06](../transcripts/2026-07-26.vtt#L268) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | Continued from 25 Jul. |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:15:06](../transcripts/2026-07-26.vtt#L268) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | [`2026-07-25-langchain-continue-cinebot.ipynb`](../colab/2026-07-25-langchain-continue-cinebot.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) | Continued from 25 Jul. |
 
 ## Code folders
 

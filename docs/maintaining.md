@@ -12,18 +12,19 @@ The layout has one rule: **a class is described once, in `data/classes.json`; ev
    ```
 
    It is saved as `transcripts/2026-12-19.vtt` with the text encoding fixed.
-3. **Notes (optional).** Long notes go in `notes/YYYY-MM-DD-topic.md`.
-4. **Class entry.** Write it from the transcript, following [class-review-brief.md](class-review-brief.md), and append it to `data/classes.json`. Copy the last entry and change every field. `t` values must be timestamps that exist in the transcript (`HH:MM:SS`), and `path` values must be real paths in this repo. Keep student names, emails and coupon codes out of the data.
-5. **Build and check.**
+3. **Colab notebook (if one was used).** Download it from Drive (File → Download .ipynb), remove any API key, save it as `colab/YYYY-MM-DD-topic.ipynb`, and add it to the class's `colabs` list in `data/classes.json` with `name`, `url` (the Drive link), `shared`, `repo` and the time it first comes up.
+4. **Notes (optional).** Long notes go in `notes/YYYY-MM-DD-topic.md`.
+5. **Class entry.** Write it from the transcript, following [class-review-brief.md](class-review-brief.md), and append it to `data/classes.json`. Copy the last entry and change every field. `t` values must be timestamps that exist in the transcript (`HH:MM:SS`), and `path` values must be real paths in this repo. Keep student names, emails and coupon codes out of the data.
+6. **Build and check.**
 
    ```bash
-   python3 scripts/build_docs.py          # writes classes/*.md and the README tables
+   python3 scripts/build_docs.py          # writes classes/*.md, README tables, colab/README.md, data/csv/*.csv
    python3 scripts/build_docs.py --check  # fails on stale pages or broken links
    python3 scripts/check_repo_paths.py    # file names that break git on Windows/macOS/Linux
    ```
 
-6. **Recordings guide.** Give the class a `short_title` (under 50 characters) in `data/classes.json`, then run `python3 scripts/build_recordings_guide.py` to refresh `docs/recordings-guide.pdf` (recording names, sections, descriptions and chapters).
-7. Commit `data/`, `classes/`, `README.md`, `docs/recordings-guide.*`, the module README and the new files together.
+7. **Recordings guide.** Give the class a `short_title` (under 50 characters) in `data/classes.json`, then run `python3 scripts/build_recordings_guide.py` to refresh `docs/recordings-guide.pdf` (recording names, sections, descriptions and chapters).
+8. Commit `data/`, `classes/`, `README.md`, `docs/recordings-guide.*`, the module README and the new files together.
 
 ## Fields in `data/classes.json`
 

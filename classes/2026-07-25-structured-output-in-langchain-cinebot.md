@@ -59,10 +59,10 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:08:26](../transcripts/2026-07-25.vtt#L314) | [Revision_Parts_1-4](https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W) | Revision at the start of class. |
-|  | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:08:26](../transcripts/2026-07-25.vtt#L314) | [Revision_Parts_1-4](https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W) | [`2026-07-25-revision-parts-1-4.ipynb`](../colab/2026-07-25-revision-parts-1-4.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-revision-parts-1-4.ipynb) | Revision at the start of class. |
+|  | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | [`2026-07-25-langchain-continue-cinebot.ipynb`](../colab/2026-07-25-langchain-continue-cinebot.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) |  |
 
 ## Code folders
 

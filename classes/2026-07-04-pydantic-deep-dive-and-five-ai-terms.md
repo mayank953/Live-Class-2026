@@ -63,9 +63,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:08:19](../transcripts/2026-07-04.vtt#L384) | [Pydantic From Scratch](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:08:19](../transcripts/2026-07-04.vtt#L384) | [Pydantic From Scratch](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) | [`2026-07-04-pydantic-from-scratch.ipynb`](../colab/2026-07-04-pydantic-from-scratch.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-04-pydantic-from-scratch.ipynb) |  |
 
 ## Code folders
 

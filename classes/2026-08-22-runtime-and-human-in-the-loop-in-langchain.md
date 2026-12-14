@@ -58,9 +58,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:27:19](../transcripts/2026-08-22.vtt#L354) | [Runtime and HITL](https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:27:19](../transcripts/2026-08-22.vtt#L354) | [Runtime and HITL](https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL) | [`2026-08-22-runtime-and-hitl.ipynb`](../colab/2026-08-22-runtime-and-hitl.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-22-runtime-and-hitl.ipynb) |  |
 
 ## Code folders
 

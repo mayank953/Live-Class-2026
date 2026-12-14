@@ -61,9 +61,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:16:26](../transcripts/2026-12-06.vtt#L769) | [Langgraph (state and nodes)](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:16:26](../transcripts/2026-12-06.vtt#L769) | [Langgraph (state and nodes)](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) | [`2026-12-06-langgraph-state-and-nodes.ipynb`](../colab/2026-12-06-langgraph-state-and-nodes.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-06-langgraph-state-and-nodes.ipynb) |  |
 
 ## Code folders
 

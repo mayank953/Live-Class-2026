@@ -63,10 +63,10 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:04:26](../transcripts/2026-09-27.vtt#L229) | [LangChain MCP (Untitled2)](https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8) | Posted on the course notes page as "Langchain MCP". |
-|  | [MCP_in_LangChain_CineBot (2)](https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC) (not shared yet) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:04:26](../transcripts/2026-09-27.vtt#L229) | [LangChain MCP (Untitled2)](https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8) | [`2026-09-27-langchain-mcp.ipynb`](../colab/2026-09-27-langchain-mcp.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-09-27-langchain-mcp.ipynb) | Posted on the course notes page as "Langchain MCP". |
+|  | [MCP_in_LangChain_CineBot (2)](https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC) (private) | not copied (private) |  |
 
 ## Code folders
 

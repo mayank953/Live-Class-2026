@@ -60,9 +60,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [02:42:13](../transcripts/2026-11-29.vtt#L7009) | [LangGraph quickstart (Untitled4)](https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi) (not shared yet) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [02:42:13](../transcripts/2026-11-29.vtt#L7009) | [LangGraph quickstart (Untitled4)](https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi) (private) | not copied (private) |  |
 
 ## Code folders
 

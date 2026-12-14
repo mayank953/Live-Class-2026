@@ -61,10 +61,10 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [01:49:03](../transcripts/2026-08-01.vtt#L5034) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | Agents and TripMate were added on 1 Aug. |
-|  | [Student_Reference_Structured_Output_and_Tools](https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD) | Reference notebook shared this day. |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [01:49:03](../transcripts/2026-08-01.vtt#L5034) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | [`2026-07-25-langchain-continue-cinebot.ipynb`](../colab/2026-07-25-langchain-continue-cinebot.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) | Agents and TripMate were added on 1 Aug. |
+|  | [Student_Reference_Structured_Output_and_Tools](https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD) | [`2026-08-01-student-reference-structured-output-and-tools.ipynb`](../colab/2026-08-01-student-reference-structured-output-and-tools.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-01-student-reference-structured-output-and-tools.ipynb) | Reference notebook shared this day. |
 
 ## Code folders
 

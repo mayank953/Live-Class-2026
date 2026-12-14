@@ -59,10 +59,10 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:27:45](../transcripts/2026-12-13.vtt#L704) | [Send command and Workflows](https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv) |  |
-|  | [Project](https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve) (not shared yet) | Empty when checked on 14 Dec. |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:27:45](../transcripts/2026-12-13.vtt#L704) | [Send command and Workflows](https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv) | [`2026-12-13-send-command-and-workflows.ipynb`](../colab/2026-12-13-send-command-and-workflows.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-13-send-command-and-workflows.ipynb) |  |
+|  | [Project](https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve) (private) | not copied (private) | Empty when checked on 14 Dec. |
 
 ## Code folders
 

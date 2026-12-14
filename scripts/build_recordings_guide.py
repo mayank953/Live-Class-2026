@@ -71,7 +71,7 @@ def build() -> str:
     <div>
       <h4>Description to paste</h4>
       <p class="desc">{e(c['tagline'])} {e(c['what_taught'])}</p>
-      {"".join(f'<p class="links">Colab: {e(x["name"])}: {e(x["url"])}{"" if x.get("shared", True) else " (not shared yet)"}</p>' for x in c.get("colabs", []))}
+      {"".join(f'<p class="links">Colab: {e(x["name"])}: {e(x["url"])}{"" if x.get("shared", True) else " (private)"}{(" · copy: " + e(REPO + x["repo"])) if x.get("repo") else ""}</p>' for x in c.get("colabs", []))}
       <p class="links">Class page: {e(REPO + c['page'])}</p>
     </div>
     <div>

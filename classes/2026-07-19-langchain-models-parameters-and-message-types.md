@@ -61,9 +61,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:00:54](../transcripts/2026-07-19.vtt#L39) | [Langchain Collab](https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc) | Continued from 18 Jul. |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:00:54](../transcripts/2026-07-19.vtt#L39) | [Langchain Collab](https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc) | [`2026-07-18-langchain-collab.ipynb`](../colab/2026-07-18-langchain-collab.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-18-langchain-collab.ipynb) | Continued from 18 Jul. |
 
 ## Code folders
 

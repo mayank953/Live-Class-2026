@@ -63,9 +63,9 @@ Click a time to open the transcript at that moment.
 
 ## Colab notebooks
 
-| Time | Notebook | Note |
-|---|---|---|
-| [00:41:48](../transcripts/2026-08-16.vtt#L1248) | [Custom Middleware](https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH) |  |
+| Time | Notebook | Copy in this repo | Note |
+|---|---|---|---|
+| [00:41:48](../transcripts/2026-08-16.vtt#L1248) | [Custom Middleware](https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH) | [`2026-08-16-custom-middleware.ipynb`](../colab/2026-08-16-custom-middleware.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-16-custom-middleware.ipynb) |  |
 
 ## Code folders
 
