@@ -11,7 +11,7 @@
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 24 | Sun 27 Sep 2026 | [LangChain MCP adapter and why multi-agent](../../classes/2026-09-27-langchain-mcp-adapter-and-why-multi-agent.md) |
-| 25 | Sat 3 Oct 2026 | [MCP in LangChain: adapter, metadata, servers, auth](../../classes/2026-10-03-mcp-in-langchain-adapter-metadata-servers-auth.md) |
-| 26 | Sun 4 Oct 2026 | [Multi-agent patterns in LangChain, then Meridian AI intro](../../classes/2026-10-04-multi-agent-patterns-in-langchain-then-meridian.md) |
+| 23 | Sun 27 Sep 2026 | [LangChain MCP adapter and why multi-agent](../../classes/2026-09-27-langchain-mcp-adapter-and-why-multi-agent.md) |
+| 24 | Sat 3 Oct 2026 | [MCP in LangChain: adapter, metadata, servers, auth](../../classes/2026-10-03-mcp-in-langchain-adapter-metadata-servers-auth.md) |
+| 25 | Sun 4 Oct 2026 | [Multi-agent patterns in LangChain, then Meridian AI intro](../../classes/2026-10-04-multi-agent-patterns-in-langchain-then-meridian.md) |
 <!-- END GENERATED: classes -->

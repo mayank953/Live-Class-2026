@@ -30,10 +30,10 @@ git switch build/step-0-start
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 34 | Sun 1 Nov 2026 | [CrossExam kickoff: the FDE view, client and solution map](../../classes/2026-11-01-crossexam-kickoff-the-fde-view-client-and.md) |
-| 35 | Sat 14 Nov 2026 | [CrossExam: from vague ask to problem, Step 0 setup](../../classes/2026-11-14-crossexam-from-vague-ask-to-problem-step-0-setup.md) |
-| 36 | Sun 15 Nov 2026 | [CrossExam build: one agent, fingerprint, read cheaply, split](../../classes/2026-11-15-crossexam-build-one-agent-fingerprint-read.md) |
-| 37 | Sat 21 Nov 2026 | [CrossExam: validate, group, match, then API + DB + screen](../../classes/2026-11-21-crossexam-validate-group-match-then-api-db.md) |
-| 38 | Sun 22 Nov 2026 | [CrossExam: queues, approval agent, observability](../../classes/2026-11-22-crossexam-queues-approval-agent-observability.md) |
-| 39 | Sat 28 Nov 2026 | [CrossExam: LangSmith tracing and live GCP deployment](../../classes/2026-11-28-crossexam-langsmith-tracing-and-live-gcp.md) |
+| 33 | Sun 1 Nov 2026 | [CrossExam kickoff: the FDE view, client and solution map](../../classes/2026-11-01-crossexam-kickoff-the-fde-view-client-and.md) |
+| 34 | Sat 14 Nov 2026 | [CrossExam: from vague ask to problem, Step 0 setup](../../classes/2026-11-14-crossexam-from-vague-ask-to-problem-step-0-setup.md) |
+| 35 | Sun 15 Nov 2026 | [CrossExam build: one agent, fingerprint, read cheaply, split](../../classes/2026-11-15-crossexam-build-one-agent-fingerprint-read.md) |
+| 36 | Sat 21 Nov 2026 | [CrossExam: validate, group, match, then API + DB + screen](../../classes/2026-11-21-crossexam-validate-group-match-then-api-db.md) |
+| 37 | Sun 22 Nov 2026 | [CrossExam: queues, approval agent, observability](../../classes/2026-11-22-crossexam-queues-approval-agent-observability.md) |
+| 38 | Sat 28 Nov 2026 | [CrossExam: LangSmith tracing and live GCP deployment](../../classes/2026-11-28-crossexam-langsmith-tracing-and-live-gcp.md) |
 <!-- END GENERATED: classes -->

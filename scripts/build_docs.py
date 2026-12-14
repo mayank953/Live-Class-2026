@@ -85,7 +85,7 @@ def class_page(c: dict, prev: dict | None, nxt: dict | None, modules: dict) -> s
     if c.get("recap"):
         meta.append(f"**Earlier recap:** [{Path(c['recap']).name}]({link(c['recap'], frm)})")
     o += [" · ".join(meta), ""]
-    if c.get("confidence") == "low" or c.get("transcript_issues_major"):
+    if c.get("transcript_issues_major") or c.get("confidence") == "low":
         o += ["> **Note:** " + esc(c.get("transcript_issues_major") or "The transcript for this class is incomplete; parts of this page come from the notes and are unverified."), ""]
     o += ["## What was taught", "", c["what_taught"], "", "## Main ideas", ""]
     o += [f"- {x}" for x in c["main_ideas"]] + [""]
@@ -221,10 +221,29 @@ def main() -> int:
                 old.unlink()
                 print(f"removed stale page {old.name}")
         print(f"wrote {len(stale)} file(s)")
-    bad = broken_links(files)
+    bad = broken_links(files) + data_problems()
     for b in bad:
-        print(f"broken link: {b}")
+        print(f"problem: {b}")
     return 1 if (bad or (check and stale)) else 0
+
+
+def data_problems() -> list[str]:
+    """Every timestamp must exist in its transcript; numbering must run 0, 1, 2… in date order."""
+    classes, modules, _ = load()
+    out = []
+    for i, c in enumerate(classes):
+        if c["n"] != i:
+            out.append(f"{c['date']}: n is {c['n']}, expected {i} (classes must be in date order)")
+        if c["module"] not in modules:
+            out.append(f"{c['date']}: unknown module {c['module']}")
+        cues = cue_lines(ROOT / c["transcript"]) if (ROOT / c["transcript"]).exists() else {}
+        if not cues:
+            out.append(f"{c['date']}: transcript {c['transcript']} missing")
+        for sec in ("timeline", "resources", "qa", "notes_corrections"):
+            for item in c.get(sec, []):
+                if item.get("t") and item["t"] not in cues:
+                    out.append(f"{c['date']}: {sec} time {item['t']} is not a cue in {c['transcript']}")
+    return out
 
 
 if __name__ == "__main__":

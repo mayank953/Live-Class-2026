@@ -19,7 +19,7 @@ uv run _0_basics_refresher.py
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 2 | Sat 27 Jun 2026 | [Python setup: uv, virtual envs, first API call](../../classes/2026-06-27-python-setup-uv-virtual-envs-first-api-call.md) |
-| 3 | Sun 28 Jun 2026 | [Windows fix-up, Python refresher and first Pydantic](../../classes/2026-06-28-windows-fix-up-python-refresher-and-first.md) |
-| 4 | Sat 4 Jul 2026 | [Pydantic Deep Dive and five AI terms](../../classes/2026-07-04-pydantic-deep-dive-and-five-ai-terms.md) |
+| 1 | Sat 27 Jun 2026 | [Python setup: uv, virtual envs, first API call](../../classes/2026-06-27-python-setup-uv-virtual-envs-first-api-call.md) |
+| 2 | Sun 28 Jun 2026 | [Windows fix-up, Python refresher and first Pydantic](../../classes/2026-06-28-windows-fix-up-python-refresher-and-first.md) |
+| 3 | Sat 4 Jul 2026 | [Pydantic Deep Dive and five AI terms](../../classes/2026-07-04-pydantic-deep-dive-and-five-ai-terms.md) |
 <!-- END GENERATED: classes -->

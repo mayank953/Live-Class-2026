@@ -1,6 +1,6 @@
 [
  {
-  "n": 1,
+  "n": 0,
   "date": "2026-06-21",
   "module": "00-orientation",
   "title": "Course Induction, Platform Tour and Open Q&A",
@@ -313,7 +313,7 @@
   "confidence": "high"
  },
  {
-  "n": 2,
+  "n": 1,
   "date": "2026-06-27",
   "module": "01-python-and-pydantic",
   "title": "Python setup: uv, virtual envs, first API call",
@@ -665,7 +665,7 @@
   "confidence": "high"
  },
  {
-  "n": 3,
+  "n": 2,
   "date": "2026-06-28",
   "module": "01-python-and-pydantic",
   "title": "Windows fix-up, Python refresher and first Pydantic",
@@ -1084,7 +1084,7 @@
   "confidence": "high"
  },
  {
-  "n": 4,
+  "n": 3,
   "date": "2026-07-04",
   "module": "01-python-and-pydantic",
   "title": "Pydantic Deep Dive and five AI terms",
@@ -1428,7 +1428,7 @@
   "confidence": "high"
  },
  {
-  "n": 5,
+  "n": 4,
   "date": "2026-07-05",
   "module": "02-agents-in-pure-python",
   "title": "LLMs are stateless, and the anatomy of an agent",
@@ -1734,7 +1734,7 @@
   "confidence": "high"
  },
  {
-  "n": 6,
+  "n": 5,
   "date": "2026-07-11",
   "module": "02-agents-in-pure-python",
   "title": "Calling models, structured output and tool schemas in Python",
@@ -2087,7 +2087,7 @@
   "confidence": "high"
  },
  {
-  "n": 7,
+  "n": 6,
   "date": "2026-07-12",
   "module": "03-langchain",
   "title": "Agent loop in Python, then first LangChain agent",
@@ -2444,7 +2444,7 @@
   "confidence": "high"
  },
  {
-  "n": 8,
+  "n": 7,
   "date": "2026-07-18",
   "module": "03-langchain",
   "title": "LangChain family, harness idea, setup and models",
@@ -2803,7 +2803,7 @@
   "confidence": "high"
  },
  {
-  "n": 9,
+  "n": 8,
   "date": "2026-07-19",
   "module": "03-langchain",
   "title": "LangChain Models: Parameters and Message Types",
@@ -3059,10 +3059,11 @@
    "Not in this transcript: streaming, batching, tool binding, ToolMessage and artifacts, local models, prompt templates and structured output. These topic names come from the unverified notes only.",
    "Speech-to-text errors are common: 'Lanchain', 'collab', 'EA message', 'Grok' for Groq, and 'hardness' for harness."
   ],
-  "confidence": "low"
+  "confidence": "low",
+  "transcript_issues_major": "The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked."
  },
  {
-  "n": 10,
+  "n": 9,
   "date": "2026-07-25",
   "module": "03-langchain",
   "title": "Structured Output in LangChain: CineBot",
@@ -3366,7 +3367,7 @@
   "confidence": "high"
  },
  {
-  "n": 11,
+  "n": 10,
   "date": "2026-07-26",
   "module": "03-langchain",
   "title": "LangChain Tools Deep Dive: CineBot Gets Hands",
@@ -3670,7 +3671,7 @@
   "confidence": "high"
  },
  {
-  "n": 12,
+  "n": 11,
   "date": "2026-08-01",
   "module": "03-langchain",
   "title": "Agents, dynamic tool gating, memory and TripMate",
@@ -4002,7 +4003,7 @@
   "confidence": "high"
  },
  {
-  "n": 13,
+  "n": 12,
   "date": "2026-08-08",
   "module": "03-langchain",
   "title": "LangChain middleware: summarization, HITL, limits, fallback",
@@ -4339,7 +4340,7 @@
   "confidence": "high"
  },
  {
-  "n": 14,
+  "n": 13,
   "date": "2026-08-09",
   "module": "03-langchain",
   "title": "LangChain middleware: guardrails, PII, tool resilience",
@@ -4699,7 +4700,7 @@
   "confidence": "high"
  },
  {
-  "n": 15,
+  "n": 14,
   "date": "2026-08-16",
   "module": "03-langchain",
   "title": "Shell Tool Middleware and Custom Middleware Hooks",
@@ -5069,7 +5070,7 @@
   "confidence": "high"
  },
  {
-  "n": 16,
+  "n": 15,
   "date": "2026-08-22",
   "module": "03-langchain",
   "title": "Runtime and Human-in-the-Loop in LangChain",
@@ -5352,7 +5353,7 @@
   "confidence": "high"
  },
  {
-  "n": 17,
+  "n": 16,
   "date": "2026-08-23",
   "module": "04-mcp",
   "title": "MCP 1: Why MCP exists, host/client/server, first server",
@@ -5673,10 +5674,11 @@
    "Many Hindi-English passages from 04:50 to 05:22 are badly transcribed (repeated words, nonsense lines); the topics shown in the timeline are the ones that can be read reliably.",
    "Some lines are attributed oddly (instructor and student turns merge); speaker names are not given."
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "transcript_issues_major": "About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook."
  },
  {
-  "n": 18,
+  "n": 17,
   "date": "2026-09-05",
   "module": "04-mcp",
   "title": "MCP Primitives, Lifecycle and JSON-RPC",
@@ -6021,7 +6023,7 @@
   "confidence": "high"
  },
  {
-  "n": 19,
+  "n": 18,
   "date": "2026-09-06",
   "module": "04-mcp",
   "title": "MCP capability negotiation, operation phase and AI news project",
@@ -6336,7 +6338,7 @@
   "confidence": "high"
  },
  {
-  "n": 20,
+  "n": 19,
   "date": "2026-09-12",
   "module": "04-mcp",
   "title": "MCP shutdown, transports and first FastMCP server",
@@ -6694,7 +6696,7 @@
   "confidence": "high"
  },
  {
-  "n": 21,
+  "n": 20,
   "date": "2026-09-13",
   "module": "04-mcp",
   "title": "MCP: Connecting Servers to Hosts, Time Tracker Project",
@@ -7084,7 +7086,7 @@
   "confidence": "high"
  },
  {
-  "n": 22,
+  "n": 21,
   "date": "2026-09-19",
   "module": "04-mcp",
   "title": "Deploying the TimeTrack MCP Server: Horizon and Vercel",
@@ -7429,7 +7431,7 @@
   "confidence": "high"
  },
  {
-  "n": 23,
+  "n": 22,
   "date": "2026-09-20",
   "module": "04-mcp",
   "title": "Legacy vs modern MCP, and building MCP clients",
@@ -7796,7 +7798,7 @@
   "confidence": "high"
  },
  {
-  "n": 24,
+  "n": 23,
   "date": "2026-09-27",
   "module": "05-langchain-mcp-and-multi-agent",
   "title": "LangChain MCP adapter and why multi-agent",
@@ -8140,7 +8142,7 @@
   "confidence": "high"
  },
  {
-  "n": 25,
+  "n": 24,
   "date": "2026-10-03",
   "module": "05-langchain-mcp-and-multi-agent",
   "title": "MCP in LangChain: adapter, metadata, servers, auth",
@@ -8534,7 +8536,7 @@
   "confidence": "high"
  },
  {
-  "n": 26,
+  "n": 25,
   "date": "2026-10-04",
   "module": "05-langchain-mcp-and-multi-agent",
   "title": "Multi-agent patterns in LangChain, then Meridian AI intro",
@@ -8911,7 +8913,7 @@
   "confidence": "medium"
  },
  {
-  "n": 27,
+  "n": 26,
   "date": "2026-10-10",
   "module": "06-meridian-ai",
   "title": "Meridian AI: the problem, two role lenses, project setup",
@@ -9275,7 +9277,7 @@
   "confidence": "high"
  },
  {
-  "n": 28,
+  "n": 27,
   "date": "2026-10-11",
   "module": "06-meridian-ai",
   "title": "Meridian AI: settings, errors, logging and RAG theory",
@@ -9600,7 +9602,7 @@
   "confidence": "high"
  },
  {
-  "n": 29,
+  "n": 28,
   "date": "2026-10-17",
   "module": "06-meridian-ai",
   "title": "Meridian AI: RAG backend code, file by file",
@@ -10012,7 +10014,7 @@
   "confidence": "high"
  },
  {
-  "n": 30,
+  "n": 29,
   "date": "2026-10-18",
   "module": "06-meridian-ai",
   "title": "Meridian AI: agents, tools, middleware, FastAPI basics",
@@ -10384,7 +10386,7 @@
   "confidence": "high"
  },
  {
-  "n": 31,
+  "n": 30,
   "date": "2026-10-24",
   "module": "06-meridian-ai",
   "title": "Meridian AI Part 1: API routes, main.py, logs, tests, frontend",
@@ -10727,7 +10729,7 @@
   "confidence": "medium"
  },
  {
-  "n": 32,
+  "n": 31,
   "date": "2026-10-25",
   "module": "06-meridian-ai",
   "title": "Dockerizing Meridian AI and preparing for GCP deploy",
@@ -11054,7 +11056,7 @@
   "confidence": "high"
  },
  {
-  "n": 33,
+  "n": 32,
   "date": "2026-10-31",
   "module": "06-meridian-ai",
   "title": "Meridian AI: deploy to GCP with GitHub Actions",
@@ -11364,7 +11366,7 @@
   "confidence": "high"
  },
  {
-  "n": 34,
+  "n": 33,
   "date": "2026-11-01",
   "module": "07-crossexam",
   "title": "CrossExam kickoff: the FDE view, client and solution map",
@@ -11740,7 +11742,7 @@
   "confidence": "high"
  },
  {
-  "n": 35,
+  "n": 34,
   "date": "2026-11-14",
   "module": "07-crossexam",
   "title": "CrossExam: from vague ask to problem, Step 0 setup",
@@ -12161,7 +12163,7 @@
   "confidence": "medium"
  },
  {
-  "n": 36,
+  "n": 35,
   "date": "2026-11-15",
   "module": "07-crossexam",
   "title": "CrossExam build: one agent, fingerprint, read cheaply, split",
@@ -12472,7 +12474,7 @@
   "confidence": "medium"
  },
  {
-  "n": 37,
+  "n": 36,
   "date": "2026-11-21",
   "module": "07-crossexam",
   "title": "CrossExam: validate, group, match, then API + DB + screen",
@@ -12852,7 +12854,7 @@
   "confidence": "high"
  },
  {
-  "n": 38,
+  "n": 37,
   "date": "2026-11-22",
   "module": "07-crossexam",
   "title": "CrossExam: queues, approval agent, observability",
@@ -13258,7 +13260,7 @@
   "confidence": "high"
  },
  {
-  "n": 39,
+  "n": 38,
   "date": "2026-11-28",
   "module": "07-crossexam",
   "title": "CrossExam: LangSmith tracing and live GCP deployment",
@@ -13615,7 +13617,7 @@
   "confidence": "high"
  },
  {
-  "n": 40,
+  "n": 39,
   "date": "2026-11-29",
   "module": "08-langgraph",
   "title": "Closing the CrossExam project, starting LangGraph",
@@ -13949,7 +13951,7 @@
   "confidence": "high"
  },
  {
-  "n": 41,
+  "n": 40,
   "date": "2026-12-05",
   "module": "08-langgraph",
   "title": "LangGraph building blocks: state, nodes and edges",
@@ -14238,7 +14240,7 @@
   "confidence": "high"
  },
  {
-  "n": 42,
+  "n": 41,
   "date": "2026-12-06",
   "module": "08-langgraph",
   "title": "LangGraph foundations: help desk graph and tracing",
@@ -14552,7 +14554,7 @@
   "confidence": "high"
  },
  {
-  "n": 43,
+  "n": 42,
   "date": "2026-12-12",
   "module": "08-langgraph",
   "title": "LangGraph control flow: super-steps, reducers, joins",
@@ -14876,7 +14878,7 @@
   "confidence": "high"
  },
  {
-  "n": 44,
+  "n": 43,
   "date": "2026-12-13",
   "module": "08-langgraph",
   "title": "LangGraph: Send, Command, Runtime Context, Workflow Patterns",

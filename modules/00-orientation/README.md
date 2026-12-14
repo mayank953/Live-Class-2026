@@ -14,5 +14,5 @@ Before Class 2, set up your machine with [docs/prerequisites.md](../../docs/prer
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 1 | Sun 21 Jun 2026 | [Course Induction, Platform Tour and Open Q&A](../../classes/2026-06-21-course-induction-platform-tour-and-open-q-a.md) |
+| 0 | Sun 21 Jun 2026 | [Course Induction, Platform Tour and Open Q&A](../../classes/2026-06-21-course-induction-platform-tour-and-open-q-a.md) |
 <!-- END GENERATED: classes -->

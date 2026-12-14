@@ -16,11 +16,11 @@ git clone https://github.com/mayank953/meridian-ai-learner.git
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 27 | Sat 10 Oct 2026 | [Meridian AI: the problem, two role lenses, project setup](../../classes/2026-10-10-meridian-ai-the-problem-two-role-lenses-project.md) |
-| 28 | Sun 11 Oct 2026 | [Meridian AI: settings, errors, logging and RAG theory](../../classes/2026-10-11-meridian-ai-settings-errors-logging-and-rag.md) |
-| 29 | Sat 17 Oct 2026 | [Meridian AI: RAG backend code, file by file](../../classes/2026-10-17-meridian-ai-rag-backend-code-file-by-file.md) |
-| 30 | Sun 18 Oct 2026 | [Meridian AI: agents, tools, middleware, FastAPI basics](../../classes/2026-10-18-meridian-ai-agents-tools-middleware-fastapi.md) |
-| 31 | Sat 24 Oct 2026 | [Meridian AI Part 1: API routes, main.py, logs, tests, frontend](../../classes/2026-10-24-meridian-ai-part-1-api-routes-main-py-logs-tests.md) |
-| 32 | Sun 25 Oct 2026 | [Dockerizing Meridian AI and preparing for GCP deploy](../../classes/2026-10-25-dockerizing-meridian-ai-and-preparing-for-gcp.md) |
-| 33 | Sat 31 Oct 2026 | [Meridian AI: deploy to GCP with GitHub Actions](../../classes/2026-10-31-meridian-ai-deploy-to-gcp-with-github-actions.md) |
+| 26 | Sat 10 Oct 2026 | [Meridian AI: the problem, two role lenses, project setup](../../classes/2026-10-10-meridian-ai-the-problem-two-role-lenses-project.md) |
+| 27 | Sun 11 Oct 2026 | [Meridian AI: settings, errors, logging and RAG theory](../../classes/2026-10-11-meridian-ai-settings-errors-logging-and-rag.md) |
+| 28 | Sat 17 Oct 2026 | [Meridian AI: RAG backend code, file by file](../../classes/2026-10-17-meridian-ai-rag-backend-code-file-by-file.md) |
+| 29 | Sun 18 Oct 2026 | [Meridian AI: agents, tools, middleware, FastAPI basics](../../classes/2026-10-18-meridian-ai-agents-tools-middleware-fastapi.md) |
+| 30 | Sat 24 Oct 2026 | [Meridian AI Part 1: API routes, main.py, logs, tests, frontend](../../classes/2026-10-24-meridian-ai-part-1-api-routes-main-py-logs-tests.md) |
+| 31 | Sun 25 Oct 2026 | [Dockerizing Meridian AI and preparing for GCP deploy](../../classes/2026-10-25-dockerizing-meridian-ai-and-preparing-for-gcp.md) |
+| 32 | Sat 31 Oct 2026 | [Meridian AI: deploy to GCP with GitHub Actions](../../classes/2026-10-31-meridian-ai-deploy-to-gcp-with-github-actions.md) |
 <!-- END GENERATED: classes -->

@@ -13,7 +13,7 @@ The layout has one rule: **a class is described once, in `data/classes.json`; ev
 
    It is saved as `transcripts/2026-12-19.vtt` with the text encoding fixed.
 3. **Notes (optional).** Long notes go in `notes/YYYY-MM-DD-topic.md`.
-4. **Class entry.** Append an object to `data/classes.json`. Copy the last entry and change every field. `t` values must be timestamps that exist in the transcript (`HH:MM:SS`), and `path` values must be real paths in this repo. Keep student names, emails and coupon codes out of the data.
+4. **Class entry.** Write it from the transcript, following [class-review-brief.md](class-review-brief.md), and append it to `data/classes.json`. Copy the last entry and change every field. `t` values must be timestamps that exist in the transcript (`HH:MM:SS`), and `path` values must be real paths in this repo. Keep student names, emails and coupon codes out of the data.
 5. **Build and check.**
 
    ```bash

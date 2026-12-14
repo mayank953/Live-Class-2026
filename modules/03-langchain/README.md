@@ -17,14 +17,14 @@ One folder per class date. Later folders build on earlier ones.
 <!-- BEGIN GENERATED: classes -->
 | # | Date | Class |
 |---|---|---|
-| 7 | Sun 12 Jul 2026 | [Agent loop in Python, then first LangChain agent](../../classes/2026-07-12-agent-loop-in-python-then-first-langchain-agent.md) |
-| 8 | Sat 18 Jul 2026 | [LangChain family, harness idea, setup and models](../../classes/2026-07-18-langchain-family-harness-idea-setup-and-models.md) |
-| 9 | Sun 19 Jul 2026 | [LangChain Models: Parameters and Message Types](../../classes/2026-07-19-langchain-models-parameters-and-message-types.md) |
-| 10 | Sat 25 Jul 2026 | [Structured Output in LangChain: CineBot](../../classes/2026-07-25-structured-output-in-langchain-cinebot.md) |
-| 11 | Sun 26 Jul 2026 | [LangChain Tools Deep Dive: CineBot Gets Hands](../../classes/2026-07-26-langchain-tools-deep-dive-cinebot-gets-hands.md) |
-| 12 | Sat 1 Aug 2026 | [Agents, dynamic tool gating, memory and TripMate](../../classes/2026-08-01-agents-dynamic-tool-gating-memory-and-tripmate.md) |
-| 13 | Sat 8 Aug 2026 | [LangChain middleware: summarization, HITL, limits, fallback](../../classes/2026-08-08-langchain-middleware-summarization-hitl-limits.md) |
-| 14 | Sun 9 Aug 2026 | [LangChain middleware: guardrails, PII, tool resilience](../../classes/2026-08-09-langchain-middleware-guardrails-pii-tool.md) |
-| 15 | Sun 16 Aug 2026 | [Shell Tool Middleware and Custom Middleware Hooks](../../classes/2026-08-16-shell-tool-middleware-and-custom-middleware.md) |
-| 16 | Sat 22 Aug 2026 | [Runtime and Human-in-the-Loop in LangChain](../../classes/2026-08-22-runtime-and-human-in-the-loop-in-langchain.md) |
+| 6 | Sun 12 Jul 2026 | [Agent loop in Python, then first LangChain agent](../../classes/2026-07-12-agent-loop-in-python-then-first-langchain-agent.md) |
+| 7 | Sat 18 Jul 2026 | [LangChain family, harness idea, setup and models](../../classes/2026-07-18-langchain-family-harness-idea-setup-and-models.md) |
+| 8 | Sun 19 Jul 2026 | [LangChain Models: Parameters and Message Types](../../classes/2026-07-19-langchain-models-parameters-and-message-types.md) |
+| 9 | Sat 25 Jul 2026 | [Structured Output in LangChain: CineBot](../../classes/2026-07-25-structured-output-in-langchain-cinebot.md) |
+| 10 | Sun 26 Jul 2026 | [LangChain Tools Deep Dive: CineBot Gets Hands](../../classes/2026-07-26-langchain-tools-deep-dive-cinebot-gets-hands.md) |
+| 11 | Sat 1 Aug 2026 | [Agents, dynamic tool gating, memory and TripMate](../../classes/2026-08-01-agents-dynamic-tool-gating-memory-and-tripmate.md) |
+| 12 | Sat 8 Aug 2026 | [LangChain middleware: summarization, HITL, limits, fallback](../../classes/2026-08-08-langchain-middleware-summarization-hitl-limits.md) |
+| 13 | Sun 9 Aug 2026 | [LangChain middleware: guardrails, PII, tool resilience](../../classes/2026-08-09-langchain-middleware-guardrails-pii-tool.md) |
+| 14 | Sun 16 Aug 2026 | [Shell Tool Middleware and Custom Middleware Hooks](../../classes/2026-08-16-shell-tool-middleware-and-custom-middleware.md) |
+| 15 | Sat 22 Aug 2026 | [Runtime and Human-in-the-Loop in LangChain](../../classes/2026-08-22-runtime-and-human-in-the-loop-in-langchain.md) |
 <!-- END GENERATED: classes -->
