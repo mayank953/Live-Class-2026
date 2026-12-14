@@ -4,6 +4,24 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-25.vtt](../transcripts/2026-10-25.vtt) · **Recording:** 3 h 52 min · **Full notes:** [2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md](../notes/2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Slides | Meridian AI course slides (Project 1 deck) | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Code | Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/Dockerfile) |  |
+| Code | .dockerignore | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/.dockerignore) |  |
+| Code | .env.example | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.env.example) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.env.example) |
+| Doc | Docker commands file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/Docker_commands.txt) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/Docker_commands.txt) |
+| Code | GitHub Actions deploy workflow | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.github/workflows/deploy.yml) |
+| Doc | Repo README with gcloud service-account commands | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Transcript | `2026-10-25.vtt` | [open](../transcripts/2026-10-25.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-25.vtt) |
+| Notes | `2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md` | [open](../notes/2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-25-containerizing-and-preparing-meridian-ai-for-gcp-deployment.md) |
+
 ## What was taught
 
 The class opens Part 2 of the Meridian AI project and explains why Docker is needed, using a noodles analogy. The Dockerfile is read line by line (Node 20 Alpine frontend stage, Python 3.12 slim backend stage), then the image is built, run, inspected and stopped on the instructor's laptop. After a break, each GCP service used in the project is explained in the console (Cloud Run, Cloud Build, Artifact Registry, Cloud Storage, Vertex AI, Secret Manager, IAM, logging, billing), followed by account, gcloud and GitHub secrets set-up and a walk through the deploy.yml workflow. The actual cloud deployment is not run; it is left for the next class. About an hour of open Q&A follows.

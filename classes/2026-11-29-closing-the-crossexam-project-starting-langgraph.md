@@ -4,6 +4,22 @@
 
 **Module:** [LangGraph](../modules/08-langgraph) · **Transcript:** [2026-11-29.vtt](../transcripts/2026-11-29.vtt) · **Recording:** 3 h 52 min · **Full notes:** [2026-11-29-starting-langgraph.md](../notes/2026-11-29-starting-langgraph.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | LangGraph quickstart (Untitled4) | [Colab](https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi) (private) |  |
+| Code folder | `modules/08-langgraph/2026-11-29-first-class/` | [open](../modules/08-langgraph/2026-11-29-first-class) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | Quickstart calculator agent (tools, state, llm_call, tool_node, should_continue) (`step2_define_tools_and_model.py`) | [open](../modules/08-langgraph/2026-11-29-first-class/step2_define_tools_and_model.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/2026-11-29-first-class/step2_define_tools_and_model.py) |
+| Notebook | LangGraph Module 1 notebooks (why LangGraph, state/nodes/edges, agent from raw parts) (`1.1_why_langgraph.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb) |
+| Slides | CrossExam course slides (Vercel version) | [crossexam-course.vercel.app](https://crossexam-course.vercel.app/part-3-cloud-deploy) |  |
+| Repo | CrossExam project repository | [github.com](https://github.com/mayank953/crossexam-project) |  |
+| Transcript | `2026-11-29.vtt` | [open](../transcripts/2026-11-29.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-29.vtt) |
+| Notes | `2026-11-29-starting-langgraph.md` | [open](../notes/2026-11-29-starting-langgraph.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-29-starting-langgraph.md) |
+
 ## What was taught
 
 The first half closed the CrossExam project: KEDA recap, tearing down the GCP deployment, real cost, and the four kinds of work after deployment (research, communication, presentation, handling), taught from the project slides. After a break of about ten minutes, Mayank showed his new whiteboard tool and introduced LangGraph: what it is, the Lang family, why an agent loop is not enough, and workflows versus agents. He then explained the Graph API (state, nodes, edges), built a first mock graph, walked through state and reducers with a visual demo, and built the calculator agent loop by hand, running it in Colab. The recording continues for about an hour of open questions on CrossExam extensions, RBAC, latency, governance, the AI system design course and Terraform teardown.

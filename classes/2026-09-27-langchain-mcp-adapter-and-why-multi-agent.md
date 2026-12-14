@@ -4,6 +4,22 @@
 
 **Module:** [MCP in LangChain and multi-agent patterns](../modules/05-langchain-mcp-and-multi-agent) · **Transcript:** [2026-09-27.vtt](../transcripts/2026-09-27.vtt) · **Recording:** 2 h 53 min · **Full notes:** [2026-09-27-mcp-in-langchain.md](../notes/2026-09-27-mcp-in-langchain.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | LangChain MCP (Untitled2) | [Colab](https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-09-27-langchain-mcp.ipynb) · [view on GitHub](../colab/2026-09-27-langchain-mcp.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-09-27-langchain-mcp.ipynb) |
+| Colab notebook | MCP_in_LangChain_CineBot (2) | [Colab](https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC) (private) |  |
+| Code folder | `modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/` | [open](../modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | LangChain MCP notebook (Colab) (`Langchain MCP.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/Langchain%20MCP.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/Langchain%20MCP.ipynb) |
+| Code | langchain.py agent runner (`langchain.py`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/langchain.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client/langchain.py) |
+| Site | Claude and AI interactive series, agents section | [ai-automation-with-mayank.netlify.app](https://ai-automation-with-mayank.netlify.app/#agents) |  |
+| Tool | Agent Flow visualiser | [github.com](https://github.com/patoles/agent-flow) |  |
+| Transcript | `2026-09-27.vtt` | [open](../transcripts/2026-09-27.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-27.vtt) |
+| Notes | `2026-09-27-mcp-in-langchain.md` | [open](../notes/2026-09-27-mcp-in-langchain.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-27-mcp-in-langchain.md) |
+
 ## What was taught
 
 The class returned to LangChain after the long MCP detour and announced a GCP project for next weekend. Mayank explained the LangChain MCP adapter as a translator on top of the FastMCP client, covering one server, several servers, client groups, protocol versions, authentication, per-user credentials and elicitation as a LangGraph interrupt. A live notebook demo failed because of a LangChain version change, so the adapter was taught from the docs and the code shape. After a break he introduced multi-agent systems with no framework, showed context bloat versus a sub-agent using the Agent Flow visualiser on Claude Code, and walked through chain, parallel, router, reactive, hierarchical and planner-executor patterns. The last hour was student questions on sub-agents, routing, context, Agent Flow and interviews.

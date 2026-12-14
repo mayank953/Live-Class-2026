@@ -4,6 +4,30 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-01.vtt](../transcripts/2026-11-01.vtt) · **Recording:** 4 h 11 min · **Full notes:** [2026-11-01-crossexam-fde-project-kickoff.md](../notes/2026-11-01-crossexam-fde-project-kickoff.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Repo | CrossExam project repository | [github.com](https://github.com/mayank953/crossexam-project/blob/main/README.md) | [download](https://github.com/mayank953/crossexam-project/raw/main/README.md) |
+| Slides | CrossExam course presentation | [crossexam-course.netlify.app](https://crossexam-course.netlify.app/) |  |
+| Doc | Project README and docs folder | [github.com](https://github.com/mayank953/crossexam-project/blob/main/docs/STEP-BY-STEP-BUILD.md) | [download](https://github.com/mayank953/crossexam-project/raw/main/docs/STEP-BY-STEP-BUILD.md) |
+| Code | Makefile | [github.com](https://github.com/mayank953/crossexam-project/tree/main/Makefile) |  |
+| Code | Dockerfile | [github.com](https://github.com/mayank953/crossexam-project/tree/main/Dockerfile) |  |
+| Code | .env.example | [github.com](https://github.com/mayank953/crossexam-project/blob/main/.env.example) | [download](https://github.com/mayank953/crossexam-project/raw/main/.env.example) |
+| Code | docker-compose.yml | [github.com](https://github.com/mayank953/crossexam-project/blob/main/docker-compose.yml) | [download](https://github.com/mayank953/crossexam-project/raw/main/docker-compose.yml) |
+| Code | FastAPI server (main.py) | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/api/main.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/api/main.py) |
+| Code | File storage and hashing | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/ingestion/storage.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/ingestion/storage.py) |
+| Code | Format readers | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/ingestion/readers.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/ingestion/readers.py) |
+| Code | Vision transcription | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/agents/vision.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/agents/vision.py) |
+| Code | Database models | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/db/models.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/db/models.py) |
+| Code | Agents file | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/agents/agents.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/agents/agents.py) |
+| Transcript | `2026-11-01.vtt` | [open](../transcripts/2026-11-01.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-01.vtt) |
+| Notes | `2026-11-01-crossexam-fde-project-kickoff.md` | [open](../notes/2026-11-01-crossexam-fde-project-kickoff.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-01-crossexam-fde-project-kickoff.md) |
+
 ## What was taught
 
 The class opens by making the earlier project's code public and showing a real voice-agent client project from the instructor's agency. It then explains the FDE role, the fictional client (Kaveri Distributors), its people, one shipment's paperwork and three cases where manual checking fails. The vague request is turned into six questions, a one-sentence brief, five success measures and six client concerns. After a break the instructor tours the repo, the nine-step pipeline, key files (API, storage, readers, vision, agents) and the architecture, with a Base64 demo. The last hour is open Q&A, with no live run of the app.

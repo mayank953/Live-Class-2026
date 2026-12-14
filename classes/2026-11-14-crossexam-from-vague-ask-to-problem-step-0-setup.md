@@ -4,6 +4,28 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-14.vtt](../transcripts/2026-11-14.vtt) · **Recording:** 4 h 25 min · **Full notes:** [2026-11-14-crossexam-problem-framing-and-step-0-setup.md](../notes/2026-11-14-crossexam-problem-framing-and-step-0-setup.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Site | CrossExam course slides page | [crossexam-course.netlify.app](https://crossexam-course.netlify.app/) |  |
+| Code | Celery app | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/workers/celery_app.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/workers/celery_app.py) |
+| Code | Agents and tools | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/agents/agents.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/agents/agents.py) |
+| Code | Makefile | [github.com](https://github.com/mayank953/crossexam-project/tree/main/Makefile) |  |
+| Doc | .env.example | [github.com](https://github.com/mayank953/crossexam-project/blob/main/.env.example) | [download](https://github.com/mayank953/crossexam-project/raw/main/.env.example) |
+| Code | Dockerfile | [github.com](https://github.com/mayank953/crossexam-project/tree/main/Dockerfile) |  |
+| Doc | Demo papers (51 files) | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/files/0002_bundle_scan.pdf) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/files/0002_bundle_scan.pdf) |
+| Doc | Master data | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/master.json) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/master.json) |
+| Doc | Answer key | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/ground_truth.json) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/ground_truth.json) |
+| Doc | PO 4002 e-way bill and certificates | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/files/0002_ewaybill.pdf) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/files/0002_ewaybill.pdf) |
+| Doc | PO 4003 e-invoice and LR photo | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/files/0003_einvoice.json) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/files/0003_einvoice.json) |
+| Transcript | `2026-11-14.vtt` | [open](../transcripts/2026-11-14.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-14.vtt) |
+| Notes | `2026-11-14-crossexam-problem-framing-and-step-0-setup.md` | [open](../notes/2026-11-14-crossexam-problem-framing-and-step-0-setup.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-14-crossexam-problem-framing-and-step-0-setup.md) |
+
 ## What was taught
 
 The class began with a check of the new hosted course pages and a recap of the CrossExam solution: Celery plus Redis for volume, LangChain agents for judgment, five agents, and an interactive slide that scores four designs. He then explained how the build is split into branch-per-step stages and defined the client's terms (paper, shipment, bundle, purchase order, form, model). After a break he cloned the repo live, switched to the Step 0 branch and ran make setup and make check. The rest was the demo data: the 51 papers, shipment PO 4002 with its price mismatch and debit note, the answer key, eight things that can go wrong, and the four stretches of the plan. About 80 minutes of questions on teams, evals, cost, OCR, ERP and setup closed the class.

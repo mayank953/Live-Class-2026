@@ -6,6 +6,20 @@
 
 > **Note:** About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook.
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/mcp-warmup/` | [open](../modules/04-mcp/mcp-warmup) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/04-mcp/slides/` | [open](../modules/04-mcp/slides) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | Warm-up MCP server (greet and add tools) (`server.py`) | [open](../modules/04-mcp/mcp-warmup/server.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/mcp-warmup/server.py) |
+| Site | Claude & AI interactive series | [ai-automation-with-mayank.netlify.app](https://ai-automation-with-mayank.netlify.app/#home) |  |
+| Site | Official MCP documentation | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |  |
+| Transcript | `2026-08-23.vtt` | [open](../transcripts/2026-08-23.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-23.vtt) |
+| Notes | `2026-08-23-mcp-introduction.md` | [open](../notes/2026-08-23-mcp-introduction.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-23-mcp-introduction.md) |
+
 ## What was taught
 
 After a short revision of state versus context in LangChain runtime, the instructor told the story behind MCP: ChatGPT as a black-box LLM, context, function calling, and why maintaining many wrapped tools does not scale. He then introduced MCP as an open protocol where the provider runs a server of tools (plus resources and prompts), showed the Claude connectors page, named host, client and server, and the two transports (STDIO and Streamable HTTP), and compared before and after MCP. The audio from about 01:32:00 to 03:05:00 is break noise and garbled text, so the primitives teaching and the build of the small warm-up server are missing from the transcript. The rest of the class is a long Q&A in which he adds the local server to VS Code over STDIO, shows the LangChain docs MCP server, explains how the tool list reaches the model, clarifies host versus client with a SIM-card analogy, and shows a role-based tool-listing example.

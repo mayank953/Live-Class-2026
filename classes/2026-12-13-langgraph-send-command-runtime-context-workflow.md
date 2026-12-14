@@ -4,6 +4,25 @@
 
 **Module:** [LangGraph](../modules/08-langgraph) · **Transcript:** [2026-12-13.vtt](../transcripts/2026-12-13.vtt) · **Recording:** 4 h 00 min · **Full notes:** [2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md](../notes/2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Send command and Workflows | [Colab](https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-13-send-command-and-workflows.ipynb) · [view on GitHub](../colab/2026-12-13-send-command-and-workflows.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-13-send-command-and-workflows.ipynb) |
+| Colab notebook | Project | [Colab](https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve) (private) |  |
+| Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Slides | Module 2 control flow slides (updated PDF) (`Module-2-Control-Flow-Slides.pdf`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf) |
+| Notebook | Send and Command notebook (Colab) (`2.2_send_and_command.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.2_send_and_command.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.2_send_and_command.ipynb) |
+| Notebook | Runtime context notebook (`2.3_runtime_context.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.3_runtime_context.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.3_runtime_context.ipynb) |
+| Notebook | Workflow patterns notebook (`2.4_workflow_patterns.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.4_workflow_patterns.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.4_workflow_patterns.ipynb) |
+| Notebook | Complaint desk project notebook (`2.5_project_complaint_desk.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.5_project_complaint_desk.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.5_project_complaint_desk.ipynb) |
+| Code | Complaint desk graph module (`complaint_desk.py`) | [open](../modules/08-langgraph/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py) |
+| Repo | Live-Class-2026 course repo | [github.com](https://github.com/mayank953/Live-Class-2026) |  |
+| Transcript | `2026-12-13.vtt` | [open](../transcripts/2026-12-13.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-12-13.vtt) |
+| Notes | `2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md` | [open](../notes/2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-12-13-langgraph-send-command-runtime-context-workflow-patterns.md) |
+
 ## What was taught
 
 The class recapped parallel branches, super-steps, reducers and the three ways to join branches. It then taught Send as MapReduce (one worker node per input, decided at run time), and Command to update state and choose the next node in one step. After that came runtime context (a read-only table card passed next to state), including the error you get when no context is passed and a safe-default helper. The second half covered five workflow patterns (prompt chaining, parallelization, routing, orchestrator-worker, evaluator-optimizer) and ended with a complaint-desk mini-project in VS Code that combined parallel checks, Send, Command, reducers, Overwrite and runtime context. The last 25 minutes were open questions on interviews, hosting and MapReduce.

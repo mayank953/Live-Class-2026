@@ -4,6 +4,24 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-05.vtt](../transcripts/2026-09-05.vtt) · **Recording:** 3 h 47 min · **Full notes:** [2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md](../notes/2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md) · **Earlier recap:** [2026-09-05-mcp-primitives-architecture-wiretap.md](../notes/recaps/2026-09-05-mcp-primitives-architecture-wiretap.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/mcp_wiretap.py/` | [open](../modules/04-mcp/mcp_wiretap.py) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/04-mcp/v4a_primitives_notebook.ipynb/` | [open](../modules/04-mcp/v4a_primitives_notebook.ipynb) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/04-mcp/slides/` | [open](../modules/04-mcp/slides) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | Warm-up server with tool, resource and prompt (`mcp_server_with_primitives.py`) | [open](../modules/04-mcp/mcp-warmup/mcp_server_with_primitives.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/mcp-warmup/mcp_server_with_primitives.py) |
+| Doc | MCP lifecycle PDF (`MCP-Lifecycle.pdf`) | [open](../modules/04-mcp/slides/MCP-Lifecycle.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/slides/MCP-Lifecycle.pdf) |
+| Site | Official MCP documentation, architecture page | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |  |
+| Site | MCP Lifecycle guide | [mcp-lifecycle.netlify.app](https://mcp-lifecycle.netlify.app/) |  |
+| Repo | Gmail MCP server on GitHub | [github.com](https://github.com/theposch/gmail-mcp) |  |
+| Site | MCP lifecycle simulator | [mcp-lifecycle-simulator.netlify.app](https://mcp-lifecycle-simulator.netlify.app/) |  |
+| Transcript | `2026-09-05.vtt` | [open](../transcripts/2026-09-05.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-05.vtt) |
+| Notes | `2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md` | [open](../notes/2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-05-mcp-deep-dive-primitives-lifecycle-json-rpc.md) |
+
 ## What was taught
 
 The class opened with a long recap of why MCP exists and the host, client and server architecture, including why each client has a one-to-one link with a server. It then covered the three primitives (tools, resources, prompts) and their list/call/read/get functions, using the official travel example and a notebook with a small FastMCP server. After a break, the lifecycle (initialization, operation, shutdown) was shown using real Claude Desktop MCP logs and a lifecycle simulator, followed by JSON-RPC 2.0 and why it was chosen over REST. The class ended with the three-step initialization handshake and version negotiation; capability negotiation, operation, shutdown and transports were pushed to the next class. A long student Q&A closed the session.

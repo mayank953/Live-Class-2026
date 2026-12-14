@@ -4,6 +4,30 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-22.vtt](../transcripts/2026-11-22.vtt) · **Recording:** 4 h 16 min · **Full notes:** [2026-11-22-cross-exam-queues-approval-and-observability.md](../notes/2026-11-22-cross-exam-queues-approval-and-observability.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Code | Docker Compose with Redis and workers | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/docker-compose.yml) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/docker-compose.yml) |
+| Code | Celery app configuration | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/ladder/step5/celery_app.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/ladder/step5/celery_app.py) |
+| Code | Step 5 API (create batch) | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/ladder/step5/api.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/ladder/step5/api.py) |
+| Code | Step 5 tasks (read one, finalize batch) | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/ladder/step5/tasks.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/ladder/step5/tasks.py) |
+| Code | Settings with Redis URL | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/app/config.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/app/config.py) |
+| Doc | Per-step walkthrough file | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-5-queue/STEP.md) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-5-queue/STEP.md) |
+| Tool | Makefile targets (up, demo, kill-reader, reset, logs) | [github.com](https://github.com/mayank953/crossexam-project/tree/build/step-5-queue/Makefile) |  |
+| Code | Step 6 API with decide route | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-6-agents-approval/ladder/step6/api.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-6-agents-approval/ladder/step6/api.py) |
+| Code | Step 6 supervisor (stricter route) | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-6-agents-approval/ladder/step6/supervisor.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-6-agents-approval/ladder/step6/supervisor.py) |
+| Code | LLM provider selection | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-6-agents-approval/app/agents/llm.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-6-agents-approval/app/agents/llm.py) |
+| Code | Step 7 tasks with logging and metrics | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-7-see-inside/ladder/step7/tasks.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-7-see-inside/ladder/step7/tasks.py) |
+| Code | Metrics definitions | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-7-see-inside/app/observability/metrics.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-7-see-inside/app/observability/metrics.py) |
+| Tool | Prometheus and Grafana configuration | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-7-see-inside/monitoring/prometheus.yml) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-7-see-inside/monitoring/prometheus.yml) |
+| Transcript | `2026-11-22.vtt` | [open](../transcripts/2026-11-22.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-22.vtt) |
+| Notes | `2026-11-22-cross-exam-queues-approval-and-observability.md` | [open](../notes/2026-11-22-cross-exam-queues-approval-and-observability.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-22-cross-exam-queues-approval-and-observability.md) |
+
 ## What was taught
 
 The class opened with a quick look at the project already running on GKE, then moved to Step 5. Mayank explained why one slow upload request is fragile, what Redis and Celery each do, and showed the reader and agent worker pools, with a worker killed mid-batch to prove no file is lost. After a break he showed a home-made architecture monitor, then Step 6: an agent that explains findings in plain words and a role-and-amount gate that returns 403 for a junior role. Step 7 added structured logs, metrics, Flower, Prometheus and Grafana, with LangSmith shown only as traces from an earlier run. The last hour was open questions from students on monitoring tools, git branches, the main architecture, GCP billing and Redis recovery.

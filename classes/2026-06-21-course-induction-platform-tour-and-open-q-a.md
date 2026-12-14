@@ -4,6 +4,16 @@
 
 **Module:** [Orientation](../modules/00-orientation) · **Transcript:** [2026-06-21.vtt](../transcripts/2026-06-21.vtt) · **Recording:** 4 h 54 min · **Full notes:** [2026-06-21-course-induction-roadmap.md](../notes/2026-06-21-course-induction-roadmap.md) · **Earlier recap:** [2026-06-21-course-induction-roadmap.md](../notes/recaps/2026-06-21-course-induction-roadmap.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/00-orientation/` | [open](../modules/00-orientation) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Transcript | `2026-06-21.vtt` | [open](../transcripts/2026-06-21.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-06-21.vtt) |
+| Notes | `2026-06-21-course-induction-roadmap.md` | [open](../notes/2026-06-21-course-induction-roadmap.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-06-21-course-induction-roadmap.md) |
+
 ## What was taught
 
 The founder opened with the three learning paths (traditional, modern, advanced), placed Agentic AI 3.0 between modern and advanced, and spoke about schedule, 2-year access, community rules and building a public profile. The mentor then walked through the course overview page and curriculum stages (foundations, frameworks and protocols, cloud and VPS projects, coding agents, extended frameworks, production projects) and demoed two real projects: a document-intelligence RAG app and a multi-agent procurement app on Google Cloud Run. After that he toured the dashboard (feed, workshops, courses, messages) and answered FAQs on 2.0 versus 3.0, tool costs, laptops, prerequisites and the nine projects. After a 10-minute break, an open Q&A ran until about 04:53 with questions on careers, interviews, system design, observability, RAG choices, certifications and what is and is not in the syllabus. No code or notebook was used.

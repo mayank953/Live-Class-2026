@@ -4,6 +4,30 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-18.vtt](../transcripts/2026-10-18.vtt) · **Recording:** 4 h 48 min · **Full notes:** [2026-10-18-meridian-ai-agents-and-fastapi.md](../notes/2026-10-18-meridian-ai-agents-and-fastapi.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Slides | Meridian course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Code | try_agent.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_agent.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_agent.py) |
+| Code | Agent tools file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/tools.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/tools.py) |
+| Code | try_tools.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_tools.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_tools.py) |
+| Code | Agent prompts file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/prompts.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/prompts.py) |
+| Code | Agent middleware file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/middleware.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/middleware.py) |
+| Code | try_middleware.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_middleware.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_middleware.py) |
+| Code | Audit team agents file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/agents.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/agents.py) |
+| Code | try_hello.py FastAPI demo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_hello.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_hello.py) |
+| Code | LLM factory (rag/llm.py) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/llm.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/llm.py) |
+| Code | CI/CD workflow and Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.github/workflows/deploy.yml) |
+| Code | try_store.py and Chroma SQLite file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_store.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_store.py) |
+| Code | API upload endpoint | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/endpoints.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/endpoints.py) |
+| Transcript | `2026-10-18.vtt` | [open](../transcripts/2026-10-18.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-18.vtt) |
+| Notes | `2026-10-18-meridian-ai-agents-and-fastapi.md` | [open](../notes/2026-10-18-meridian-ai-agents-and-fastapi.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-18-meridian-ai-agents-and-fastapi.md) |
+
 ## What was taught
 
 The class began with a LangChain refresher and the difference between a chain and an agent, then built a one-tool agent in try_agent.py. It walked through the five Meridian tools (including the live Frankfurter FX check), the prompts file and the middleware stack (PII, call limits, retries, a custom tool log). After a break it showed how the three specialist agents and a CFO memo are assembled in agents.py, and set a lab to run the audit. The last teaching block covered why an API is needed, FastAPI, Uvicorn, Starlette, Pydantic and Swagger, with a small try_hello.py server run live. A long open Q&A followed on cloud keys, embeddings, Docling, a Chroma store demo, a voice-agent client project and more.

@@ -4,6 +4,26 @@
 
 **Module:** [MCP in LangChain and multi-agent patterns](../modules/05-langchain-mcp-and-multi-agent) · **Transcript:** [2026-10-04.vtt](../transcripts/2026-10-04.vtt) · **Recording:** 4 h 07 min · **Full notes:** [2026-10-04-multi-agent-patterns-in-langchain.md](../notes/2026-10-04-multi-agent-patterns-in-langchain.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/` | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | Multi-agent overview notebook (cinema booking, skills) (`00_Multi_Agent_Overview.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/00_Multi_Agent_Overview.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/00_Multi_Agent_Overview.ipynb) |
+| Notebook | Customer support handoff notebook (`02_Handoffs_Customer_Support.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/02_Handoffs_Customer_Support.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/02_Handoffs_Customer_Support.ipynb) |
+| Notebook | Router knowledge base notebook (`03_Router_Knowledge_Base.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/03_Router_Knowledge_Base.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/03_Router_Knowledge_Base.ipynb) |
+| Slides | Meridian AI course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Repo | Meridian AI repository | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Code | GitHub Actions deploy workflow | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.github/workflows/deploy.yml) |
+| Code | Meridian backend API endpoints | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/endpoints.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/endpoints.py) |
+| Code | Audit agent prompts and tools | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/prompts.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/prompts.py) |
+| Code | Pydantic schemas | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/schemas.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/schemas.py) |
+| Transcript | `2026-10-04.vtt` | [open](../transcripts/2026-10-04.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-04.vtt) |
+| Notes | `2026-10-04-multi-agent-patterns-in-langchain.md` | [open](../notes/2026-10-04-multi-agent-patterns-in-langchain.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-04-multi-agent-patterns-in-langchain.md) |
+
 ## What was taught
 
 The class opened with why one agent stops being enough and named the five LangChain patterns: subagents, handoffs, skills, router and custom workflow. It compared them on distributed development, parallelism, multi-hop work and direct user contact, then on call count with a buy-coffee example. Each pattern was then run or read in code: a cinema booking supervisor with two specialist subagents, a three-step warranty customer-support handoff built on state, middleware and a checkpointer, a refund-policy skill loaded by a tool and then by middleware, and the docs GitHub/Notion/Slack router built on LangGraph. The last part introduced the Meridian AI project (problem, architecture, code tour, GCP free tier), and the rest of the session was open Q&A on career, projects and course scope.

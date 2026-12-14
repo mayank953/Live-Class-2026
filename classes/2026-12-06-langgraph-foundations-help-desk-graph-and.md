@@ -4,6 +4,23 @@
 
 **Module:** [LangGraph](../modules/08-langgraph) · **Transcript:** [2026-12-06.vtt](../transcripts/2026-12-06.vtt) · **Recording:** 3 h 47 min · **Full notes:** [2026-12-06-langgraph-foundations.md](../notes/2026-12-06-langgraph-foundations.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Langgraph (state and nodes) | [Colab](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-06-langgraph-state-and-nodes.ipynb) · [view on GitHub](../colab/2026-12-06-langgraph-state-and-nodes.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-06-langgraph-state-and-nodes.ipynb) |
+| Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Colab | Calculator agent Colab notebook (`1.3_agent_from_raw_parts.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.3_agent_from_raw_parts.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.3_agent_from_raw_parts.ipynb) |
+| Notebook | Help desk project notebook (`1.4_project_help_desk.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.4_project_help_desk.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.4_project_help_desk.ipynb) |
+| Code | Help desk graph code (`help_desk.py`) | [open](../modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/help_desk.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/help_desk.py) |
+| Code | Environment example file (`.env.example`) | [open](../modules/08-langgraph/LangGraph-Notebooks/.env.example) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/.env.example) |
+| Code | Studio project config (`langgraph.json`) | [open](../modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/langgraph.json) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/projects/help_desk/langgraph.json) |
+| Site | Agent Chat UI hosted app | [agentchat.vercel.app](https://agentchat.vercel.app) |  |
+| Transcript | `2026-12-06.vtt` | [open](../transcripts/2026-12-06.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-12-06.vtt) |
+| Notes | `2026-12-06-langgraph-foundations.md` | [open](../notes/2026-12-06-langgraph-foundations.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-12-06-langgraph-foundations.md) |
+
 ## What was taught
 
 The class began by rebuilding the agent loop (model node, tool node, conditional edge, fixed edge back) in Colab and showing that create_agent returns the same graph. Middleware was then drawn with show_graph to show it only adds nodes and edges. After that, a FoodieDesk help desk was built in VS Code: an LLM router with structured output, a tracking agent with tools, a rules-in-code refund node and a plain LLM reply, wired with conditional edges. The rest covered LangSmith tracing and latency percentiles, running the graph locally with langgraph dev in Studio, and chatting with it in Agent Chat UI. The local trace view did not work by the end of class.

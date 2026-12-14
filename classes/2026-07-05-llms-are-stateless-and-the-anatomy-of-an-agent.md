@@ -4,6 +4,22 @@
 
 **Module:** [Agents in pure Python](../modules/02-agents-in-pure-python) · **Transcript:** [2026-07-05.vtt](../transcripts/2026-07-05.vtt) · **Recording:** 4 h 46 min · **Full notes:** [2026-07-05-anatomy-of-an-agent.md](../notes/2026-07-05-anatomy-of-an-agent.md) · **Earlier recap:** [2026-07-05-anatomy-of-an-agent.md](../notes/recaps/2026-07-05-anatomy-of-an-agent.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Pydantic From Scratch | [Colab](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-04-pydantic-from-scratch.ipynb) · [view on GitHub](../colab/2026-07-04-pydantic-from-scratch.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-04-pydantic-from-scratch.ipynb) |
+| Code folder | `modules/02-agents-in-pure-python/project-0/` | [open](../modules/02-agents-in-pure-python/project-0) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Repo | Course GitHub repo, new Project 0 code (`README.md`) | [open](../modules/02-agents-in-pure-python/project-0/README.md) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/README.md) |
+| Site | Pydantic revision site | [pydantic-with-mayank.netlify.app](https://pydantic-with-mayank.netlify.app/) |  |
+| Site | AI terms site | [ai-terms-with-mayank.netlify.app](https://ai-terms-with-mayank.netlify.app/) |  |
+| Tool | OpenAI tokenizer | [platform.openai.com](https://platform.openai.com/tokenizer) |  |
+| Site | Context window toy tool | [context-with-mayank.netlify.app](https://context-with-mayank.netlify.app/) |  |
+| Transcript | `2026-07-05.vtt` | [open](../transcripts/2026-07-05.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-05.vtt) |
+| Notes | `2026-07-05-anatomy-of-an-agent.md` | [open](../notes/2026-07-05-anatomy-of-an-agent.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-05-anatomy-of-an-agent.md) |
+
 ## What was taught
 
 The class opened with a quick Pydantic recap and then covered the AI terms: next-token prediction, tokens and pricing, vectors and embeddings, context window and parameters. The core lesson was that every LLM call is stateless: the whole chat history is resent each time, shown in Claude, ChatGPT, a 40-token context toy tool, OpenRouter and a direct OpenAI API call in Colab. After a break, web apps (a controlled buffet) were compared with APIs (pay per token). The last teaching block defined an agent as brain plus memory plus tools and demonstrated it step by step in a visual workflow tool (n8n), with no framework code. About an hour and three quarters of open Q&A followed.

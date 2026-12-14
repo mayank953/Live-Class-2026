@@ -4,6 +4,26 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-19.vtt](../transcripts/2026-09-19.vtt) · **Recording:** 4 h 59 min · **Full notes:** [2026-09-19-mcp-deployment.md](../notes/2026-09-19-mcp-deployment.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/timetrack-project/timetrack-server/` | [open](../modules/04-mcp/timetrack-project/timetrack-server) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | TimeTrack main.py (FastAPI app with MCP mounted at /mcp) (`main.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/main.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/main.py) |
+| Code | main_to_understand.py (`main_to_understand.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/main_to_understand.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/main_to_understand.py) |
+| Code | TimeTrack database.py (`database.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/database.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/database.py) |
+| Doc | curl commands for MCP over HTTP (`mcp_htttp_connection.txt`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/mcp_htttp_connection.txt) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/mcp_htttp_connection.txt) |
+| Doc | Steps to deploy a remote MCP server (`steps_to_remote_mcp.txt`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/steps_to_remote_mcp.txt) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/steps_to_remote_mcp.txt) |
+| Code | dummy.py calculator MCP server (`dummy.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/dummy.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/dummy.py) |
+| Code | MCP client examples (mcp-client-and-advanced) (`04_agent_loop.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) |
+| Site | Prefect Horizon | [horizon.prefect.io](https://horizon.prefect.io) |  |
+| Site | Vercel | [vercel.com](https://vercel.com) |  |
+| Site | MCP legacy vs modern | [mcp-legacy-vs-modern.netlify.app](https://mcp-legacy-vs-modern.netlify.app/) |  |
+| Transcript | `2026-09-19.vtt` | [open](../transcripts/2026-09-19.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-19.vtt) |
+| Notes | `2026-09-19-mcp-deployment.md` | [open](../notes/2026-09-19-mcp-deployment.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-19-mcp-deployment.md) |
+
 ## What was taught
 
 After a short interview-experience talk from a student, the class compared local STDIO and remote HTTP servers and ran the TimeTrack app locally with uvicorn, with the MCP endpoint mounted at /mcp. The instructor called the endpoint by hand with curl (initialize, then tools/list using the session ID). The code was pushed to a new GitHub repo and deployed on Prefect Horizon, along with a small calculator server with no API. Horizon forced a sign-in that can only be removed on a paid plan, so the app was redeployed on Vercel with deployment protection turned off, and anyone in class could connect it to Claude and log entries. The last teaching block explained why an MCP client is needed, how the agent loop works, and the two homework improvements (real database, async). The rest of the session was open questions.

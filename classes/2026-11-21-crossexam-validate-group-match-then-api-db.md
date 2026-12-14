@@ -4,6 +4,34 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-21.vtt](../transcripts/2026-11-21.vtt) · **Recording:** 3 h 44 min · **Full notes:** [2026-11-21-crossexam-validate-group-match-api.md](../notes/2026-11-21-crossexam-validate-group-match-api.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Slides | CrossExam course presentation | [crossexam-course.netlify.app](https://crossexam-course.netlify.app/) |  |
+| Code | Step 3C check script | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/ladder/step3/c_check.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/ladder/step3/c_check.py) |
+| Code | run.sh | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/run.sh) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/run.sh) |
+| Code | Rules: validation.py | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/app/rules/validation.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/app/rules/validation.py) |
+| Code | Step 3D group script | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/ladder/step3/d_group.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/ladder/step3/d_group.py) |
+| Code | Grouping service with union-find | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/app/services/grouping.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/app/services/grouping.py) |
+| Code | Step 3E match script | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/ladder/step3/e_match.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/ladder/step3/e_match.py) |
+| Code | Master data file | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/demo-data/master.json) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/demo-data/master.json) |
+| Code | Match engine | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-3-plain-code/app/rules/match_engine.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-3-plain-code/app/rules/match_engine.py) |
+| Code | DB models (same as main) | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/app/db/models.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/app/db/models.py) |
+| Code | Step 4 API routes | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/ladder/step4/api.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/ladder/step4/api.py) |
+| Code | Step 4 screen page | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/ladder/step4/web.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/ladder/step4/web.py) |
+| Code | Step 4 pipeline and orchestrate | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/ladder/step4/pipeline.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/ladder/step4/pipeline.py) |
+| Code | Makefile | [github.com](https://github.com/mayank953/crossexam-project/tree/build/step-4-api-db-screen/Makefile) |  |
+| Code | Seed demo script | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/ladder/step4/seed_demo.py) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/ladder/step4/seed_demo.py) |
+| Doc | Four demo files for a small shipment | [github.com](https://github.com/mayank953/crossexam-project/blob/main/demo-data/files/0001_bundle_scan.pdf) | [download](https://github.com/mayank953/crossexam-project/raw/main/demo-data/files/0001_bundle_scan.pdf) |
+| Code | docker-compose.yml | [github.com](https://github.com/mayank953/crossexam-project/blob/build/step-4-api-db-screen/docker-compose.yml) | [download](https://github.com/mayank953/crossexam-project/raw/build/step-4-api-db-screen/docker-compose.yml) |
+| Transcript | `2026-11-21.vtt` | [open](../transcripts/2026-11-21.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-21.vtt) |
+| Notes | `2026-11-21-crossexam-validate-group-match-api.md` | [open](../notes/2026-11-21-crossexam-validate-group-match-api.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-21-crossexam-validate-group-match-api.md) |
+
 ## What was taught
 
 The instructor recapped why CrossExam is built step by step, then ran Step 3C, where plain code validates each filled form and a deliberate +1000 misread shows a total mismatch. Step 3D groups papers into shipments using strong and weak keys and a union-find, giving 11 papers in 2 shipments. Step 3E matches the invoice against master.json with a 2 percent price tolerance and finds a price mismatch on PO 4002. After a break and a long announcements stretch (Udemy coupons, course roadmap), Step 4 was shown: Postgres, three FastAPI routes, a plain HTML page, run with make up and make demo, a live four-file upload, and the tables viewed through a VS Code Postgres extension. Student questions at the end covered file storage, logs, Docker and what survives make down.

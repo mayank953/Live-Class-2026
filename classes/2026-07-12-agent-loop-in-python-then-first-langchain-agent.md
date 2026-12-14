@@ -4,6 +4,26 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-07-12.vtt](../transcripts/2026-07-12.vtt) · **Recording:** 5 h 37 min · **Full notes:** [2026-07-12-introduction-to-langchain.md](../notes/2026-07-12-introduction-to-langchain.md) · **Earlier recap:** [2026-07-12-introduction-to-langchain.md](../notes/recaps/2026-07-12-introduction-to-langchain.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Python & Agents | [Colab](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-11-python-and-agents.ipynb) · [view on GitHub](../colab/2026-07-11-python-and-agents.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-11-python-and-agents.ipynb) |
+| Colab notebook | verbose_tool_agent_colab | [Colab](https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-12-verbose-tool-agent.ipynb) · [view on GitHub](../colab/2026-07-12-verbose-tool-agent.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-12-verbose-tool-agent.ipynb) |
+| Code folder | `modules/02-agents-in-pure-python/project-0/` | [open](../modules/02-agents-in-pure-python/project-0) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/03-langchain/2026-07-12-intro-to-langchain/` | [open](../modules/03-langchain/2026-07-12-intro-to-langchain) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | Project 0 files 03 and 04 (Pydantic, tool) (`_03_structuring_with_pydantic.py`) | [open](../modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py) |
+| Code | Project 0 file 05: teaching it to choose (`_05_teaching_it_to_choose.py`) | [open](../modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py) |
+| Code | Project 0 file 06: agent loop (`_06_project_zero_agent.py`) | [open](../modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) |
+| Code | Project 0 file 07: Streamlit app (`_07_streamlit_app.py`) | [open](../modules/02-agents-in-pure-python/project-0/_07_streamlit_app.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_07_streamlit_app.py) |
+| Repo | Class 6 uv project folder (`pyproject.toml`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml) |
+| Code | langchain_agents.py (`langchain_agents.py`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py) |
+| Code | langchain_basics.py (`langchain_basics.py`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) |
+| Transcript | `2026-07-12.vtt` | [open](../transcripts/2026-07-12.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-12.vtt) |
+| Notes | `2026-07-12-introduction-to-langchain.md` | [open](../notes/2026-07-12-introduction-to-langchain.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-12-introduction-to-langchain.md) |
+
 ## What was taught
 
 The class starts with a revision of files 01 to 05 (OpenAI-compatible APIs, Pydantic output, tool schemas). Mayank then walks through the full agent loop in project file 06 (message list, tool calls run by Python, tool_call_id, max_turns), replays it step by step in a Colab notebook, and shows file 07, a Streamlit chatbot with weather, calculator and a live Frankfurter currency tool. After a break he explains why frameworks exist, the Deep Agents / LangChain / LangGraph analogy and LangChain v1 versus Classic. He then sets up a uv project, runs the quickstart create_agent() weather example with GPT-5.5, prints the message trail and reads the quickstart steps (system prompt, tool, model, memory, run). The class ends at about 03:10 with a recording that continues as a long open Q&A until 05:36.

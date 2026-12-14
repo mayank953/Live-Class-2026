@@ -4,6 +4,25 @@
 
 **Module:** [MCP in LangChain and multi-agent patterns](../modules/05-langchain-mcp-and-multi-agent) · **Transcript:** [2026-10-03.vtt](../transcripts/2026-10-03.vtt) · **Recording:** 4 h 03 min · **Full notes:** [2026-10-03-mcp-in-langchain-practical.md](../notes/2026-10-03-mcp-in-langchain-practical.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/` | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | MCP in LangChain notebook (`MCP_in_Langchain.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_in_Langchain.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_in_Langchain.ipynb) |
+| Code | pyproject.toml for the MCP in LangChain project (`pyproject.toml`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/pyproject.toml) |
+| Code | CineBot MCP server (FastMCP, STDIO) (`cinebot_mcp_server.py`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_mcp_server.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_mcp_server.py) |
+| Code | CineBot error server (`cinebot_error_server.py`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_error_server.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_error_server.py) |
+| Code | CineBot elicitation server (`cinebot_elicit_server.py`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_elicit_server.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/cinebot_elicit_server.py) |
+| Notebook | Multi-server live demo notebook (`MCP_MultiServer_Live_Demo.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_MultiServer_Live_Demo.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-03-mcp-in-langchain/MCP_MultiServer_Live_Demo.ipynb) |
+| Notebook | Multi-agent patterns notebook (CineBot) (`LangChain_MultiAgent_Patterns_VSCode.ipynb`) | [open](../modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/LangChain_MultiAgent_Patterns_VSCode.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/05-langchain-mcp-and-multi-agent/2026-10-04-multi-agent-patterns/LangChain_MultiAgent_Patterns_VSCode.ipynb) |
+| Repo | Meridian AI learner project repo and docs | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Tool | Agent Flow VS Code extension | [github.com](https://github.com/patoles/agent-flow) |  |
+| Transcript | `2026-10-03.vtt` | [open](../transcripts/2026-10-03.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-03.vtt) |
+| Notes | `2026-10-03-mcp-in-langchain-practical.md` | [open](../notes/2026-10-03-mcp-in-langchain-practical.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-03-mcp-in-langchain-practical.md) |
+
 ## What was taught
 
 The class moved from Colab to VS Code and built a LangChain agent on the new beta langchain.mcp adapter, using the local CineBot STDIO server. It covered listing tools, calling them directly and through an agent, how results become ToolMessages, content versus artifact, and the two kinds of errors. It then used tool annotations (destructive hint) to drive human-in-the-loop, showed that server-side elicitation fails on the new protocol, and compared an MCP config with a client group for several servers. After a break and a Udemy and job announcement, it covered authentication (bearer token, OAuth, per-server, per-user), a one-agent three-server demo with Context7 and TimeTrack, and a short tour of multi-agent patterns. About 50 minutes of open Q&A followed.

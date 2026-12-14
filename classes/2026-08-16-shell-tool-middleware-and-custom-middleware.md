@@ -4,6 +4,22 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-08-16.vtt](../transcripts/2026-08-16.vtt) · **Recording:** 5 h 17 min · **Full notes:** [2026-08-16-langchain-shell-tools-custom-middleware.md](../notes/2026-08-16-langchain-shell-tools-custom-middleware.md) · **Earlier recap:** [2026-08-16-shell-tools-custom-middleware.md](../notes/recaps/2026-08-16-shell-tools-custom-middleware.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Custom Middleware | [Colab](https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-16-custom-middleware.ipynb) · [view on GitHub](../colab/2026-08-16-custom-middleware.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-08-16-custom-middleware.ipynb) |
+| Code folder | `modules/03-langchain/2026-08-16-custom-middleware/` | [open](../modules/03-langchain/2026-08-16-custom-middleware) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | Middleware notebook (pre-built middleware) (`Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) |
+| Notebook | Assignment 2: Agents and Prebuilt Middleware (`Assignment_2_Agents_and_Prebuilt_Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-01-agents-memory-middleware/Assignment%20&%20Questions/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-01-agents-memory-middleware/Assignment%20%26%20Questions/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb) |
+| Code | agent.ipynb (shell agent cell) (`agent.ipynb`) | [open](../modules/03-langchain/2026-08-16-custom-middleware/agent.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-16-custom-middleware/agent.ipynb) |
+| Diagram | Request, model call, tool call flow diagram (`Agent-Middleware-Architecture.png`) | [open](../modules/03-langchain/2026-08-08-middleware/Agent-Middleware-Architecture.png) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Agent-Middleware-Architecture.png) |
+| Code | PII middleware source / extended model response example (`PII_middleware.py`) | [open](../modules/03-langchain/2026-08-16-custom-middleware/PII_middleware.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-16-custom-middleware/PII_middleware.py) |
+| Transcript | `2026-08-16.vtt` | [open](../transcripts/2026-08-16.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-16.vtt) |
+| Notes | `2026-08-16-langchain-shell-tools-custom-middleware.md` | [open](../notes/2026-08-16-langchain-shell-tools-custom-middleware.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-16-langchain-shell-tools-custom-middleware.md) |
+
 ## What was taught
 
 The class opened with a short recap of the built-in middleware and then covered the last one, ShellToolMiddleware. The instructor built a CineBot shell agent in Colab and had it create folders, write files and scripts, and run them, to show how Claude Code style tools work. After a break he explained why custom middleware is needed, the six hooks (before_agent, before_model, wrap_model_call, after_model, wrap_tool_call, after_agent), and agent state and runtime. He then built live examples: a logging before_model hook, a before_agent/after_agent pair, dynamic model selection with wrap_model_call, and a class-based call counter. He closed with execution order across several middleware (before and wrap in declared order, after in reverse), best practices, and about two hours of student questions.

@@ -4,6 +4,20 @@
 
 **Module:** [LangGraph](../modules/08-langgraph) · **Transcript:** [2026-12-12.vtt](../transcripts/2026-12-12.vtt) · **Recording:** 3 h 55 min · **Full notes:** [2026-12-12-langgraph-control-flow.md](../notes/2026-12-12-langgraph-control-flow.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Langgraph (state and nodes) | [Colab](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-06-langgraph-state-and-nodes.ipynb) · [view on GitHub](../colab/2026-12-06-langgraph-state-and-nodes.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-06-langgraph-state-and-nodes.ipynb) |
+| Colab notebook | Langgraph - Control Flow | [Colab](https://colab.research.google.com/drive/1JHlyP7yUPXpBouRWbcrGKQ7WiwgHRVQQ) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-12-langgraph-control-flow.ipynb) · [view on GitHub](../colab/2026-12-12-langgraph-control-flow.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-12-langgraph-control-flow.ipynb) |
+| Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Slides | Module 2 control flow slide PDF (`Module-2-Control-Flow-Slides.pdf`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/Module-2-Control-Flow-Slides.pdf) |
+| Notebook | Control flow notebook (`2.1_parallel_branches.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.1_parallel_branches.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/02-control-flow/2.1_parallel_branches.ipynb) |
+| Transcript | `2026-12-12.vtt` | [open](../transcripts/2026-12-12.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-12-12.vtt) |
+| Notes | `2026-12-12-langgraph-control-flow.md` | [open](../notes/2026-12-12-langgraph-control-flow.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-12-12-langgraph-control-flow.md) |
+
 ## What was taught
 
 The class started the control flow part of LangGraph with a quick refresher of a sequential graph, then explained super-steps using the Graph API docs. In a live Colab notebook the instructor built an A, B, C, D graph and showed that parallel nodes see the same state and that a slow node holds up the whole round. He then showed that two parallel writes to one key raise an InvalidUpdateError unless the key has a reducer, and that separate keys also avoid it. Next he compared three ways to join uneven branches (separate edges, one list edge, and defer=True), then covered conditional edges that return one node or several, and mentioned max_concurrency from the docs. Send and Command were only previewed for the next class. About 1 hour 10 minutes of the recording is open doubts and career talk.

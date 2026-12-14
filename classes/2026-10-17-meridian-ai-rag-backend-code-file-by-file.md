@@ -4,6 +4,34 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-17.vtt](../transcripts/2026-10-17.vtt) · **Recording:** 3 h 38 min · **Full notes:** [2026-10-17-meridian-ai-rag-backend.md](../notes/2026-10-17-meridian-ai-rag-backend.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Slides | Meridian AI course slides (Netlify) | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Repo | Meridian AI learner repo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Code | llm.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/llm.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/llm.py) |
+| Code | Similarity demo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/docs/examples/05_similarity_demo.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/docs/examples/05_similarity_demo.py) |
+| Code | embeddings.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/embeddings.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/embeddings.py) |
+| Code | settings.py and .env | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/config/settings.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/config/settings.py) |
+| Code | try_embeddings.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_embeddings.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_embeddings.py) |
+| Code | vector_store.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/vector_store.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/vector_store.py) |
+| Code | try_store.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_store.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_store.py) |
+| Code | document_store.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/document_store.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/document_store.py) |
+| Code | try_documents.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_documents.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_documents.py) |
+| Code | data_ingestion.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/data_ingestion.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/data_ingestion.py) |
+| Code | Chunking demo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/docs/examples/03_chunking_demo.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/docs/examples/03_chunking_demo.py) |
+| Code | try_ingest.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_ingest.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_ingest.py) |
+| Code | Sample PDFs | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/sample_docs/aldermoor_procurement_policy.pdf) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/sample_docs/aldermoor_procurement_policy.pdf) |
+| Code | retrieval.py and prompts.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/rag/retrieval.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/rag/retrieval.py) |
+| Code | try_models.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/try_models.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/try_models.py) |
+| Transcript | `2026-10-17.vtt` | [open](../transcripts/2026-10-17.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-17.vtt) |
+| Notes | `2026-10-17-meridian-ai-rag-backend.md` | [open](../notes/2026-10-17-meridian-ai-rag-backend.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-17-meridian-ai-rag-backend.md) |
+
 ## What was taught
 
 The class opened with a learner sharing how one in-depth project helped him get a fresher job. It then went through the course slides on the eight RAG steps and how to choose tools, with Meridian's local and cloud choices. The rest was live code in the Meridian backend, one file at a time, each with a small try_ script: llm.py, embeddings.py, the Chroma vector store, the document store, chunking and stable chunk IDs, ingestion, and retrieval with similarity, multi-query and contextual strategies. The class ended with a self-check lab, homework on RAG variants, and a long open Q&A.

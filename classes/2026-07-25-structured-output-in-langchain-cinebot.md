@@ -4,6 +4,21 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-07-25.vtt](../transcripts/2026-07-25.vtt) · **Recording:** 5 h 19 min · **Full notes:** [2026-07-25-langchain-structured-output-mastery.md](../notes/2026-07-25-langchain-structured-output-mastery.md) · **Earlier recap:** [2026-07-25-structured-output-mastery.md](../notes/recaps/2026-07-25-structured-output-mastery.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Revision_Parts_1-4 | [Colab](https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-revision-parts-1-4.ipynb) · [view on GitHub](../colab/2026-07-25-revision-parts-1-4.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-25-revision-parts-1-4.ipynb) |
+| Colab notebook | Langchain_Continue (CineBot) | [Colab](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) · [view on GitHub](../colab/2026-07-25-langchain-continue-cinebot.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) |
+| Code folder | `modules/03-langchain/2026-07-25-structured-output-and-tools/` | [open](../modules/03-langchain/2026-07-25-structured-output-and-tools) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | Revision notebook for Parts 1-4 (`Revision_Parts_1-4.ipynb`) | [open](../modules/03-langchain/2026-07-18-model-layer/Notebook%20For%20Reference/Revision_Parts_1-4.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-18-model-layer/Notebook%20For%20Reference/Revision_Parts_1-4.ipynb) |
+| Colab | CineBot Colab notebook (`Langchain_Structured_OUTPUT_COLAB.ipynb`) | [open](../modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain_Structured_OUTPUT_COLAB.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain_Structured_OUTPUT_COLAB.ipynb) |
+| Doc | LangChain structured output docs | [docs.langchain.com](https://docs.langchain.com/oss/python/langchain/structured-output#error-handling-strategies) |  |
+| Transcript | `2026-07-25.vtt` | [open](../transcripts/2026-07-25.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-25.vtt) |
+| Notes | `2026-07-25-langchain-structured-output-mastery.md` | [open](../notes/2026-07-25-langchain-structured-output-mastery.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-25-langchain-structured-output-mastery.md) |
+
 ## What was taught
 
 The class opened with a quick revision of the LangChain family, environment setup, models, messages and tool calling. Then it moved to CineBot, a movie ticket assistant, to show that free-text model replies have no fixed shape. The fix was a Pydantic schema with with_structured_output. The class then covered provider strategy versus tool strategy, why a bare model cannot loop over tools, multiple schemas with Union, and how ToolStrategy sends validation errors back to the model for a retry. Teaching ended at about 2h56m, and the rest was open Q&A on error handling, interviews, careers and project design.

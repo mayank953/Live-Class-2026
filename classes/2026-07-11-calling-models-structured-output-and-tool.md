@@ -4,6 +4,24 @@
 
 **Module:** [Agents in pure Python](../modules/02-agents-in-pure-python) · **Transcript:** [2026-07-11.vtt](../transcripts/2026-07-11.vtt) · **Recording:** 5 h 56 min · **Full notes:** [2026-07-11-the-agentic-loop-pure-python.md](../notes/2026-07-11-the-agentic-loop-pure-python.md) · **Earlier recap:** [2026-07-11-the-agentic-loop.md](../notes/recaps/2026-07-11-the-agentic-loop.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Python & Agents | [Colab](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-11-python-and-agents.ipynb) · [view on GitHub](../colab/2026-07-11-python-and-agents.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-11-python-and-agents.ipynb) |
+| Code folder | `modules/02-agents-in-pure-python/project-0/` | [open](../modules/02-agents-in-pure-python/project-0) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | _01 AI model vs chatbot vs agent (`_01_ai_model_vs_chatbot_vs_agent.py`) | [open](../modules/02-agents-in-pure-python/project-0/_01_ai_model_vs_chatbot_vs_agent.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_01_ai_model_vs_chatbot_vs_agent.py) |
+| Code | _02 Calling the AI, paid and free (`_02_calling_the_ai_paid_and_free.py`) | [open](../modules/02-agents-in-pure-python/project-0/_02_calling_the_ai_paid_and_free.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_02_calling_the_ai_paid_and_free.py) |
+| Code | _03 Structuring with Pydantic (`_03_structuring_with_pydantic.py`) | [open](../modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py) |
+| Code | _04 Giving it a tool (`_04_giving_it_a_tool.py`) | [open](../modules/02-agents-in-pure-python/project-0/_04_giving_it_a_tool.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_04_giving_it_a_tool.py) |
+| Code | _05 Teaching it to choose (`_05_teaching_it_to_choose.py`) | [open](../modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py) |
+| Code | _06 Project Zero agent (`_06_project_zero_agent.py`) | [open](../modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) |
+| Site | Learning platform messages group | [learn.krishnaikacademy.com](https://learn.krishnaikacademy.com/messages) |  |
+| Transcript | `2026-07-11.vtt` | [open](../transcripts/2026-07-11.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-11.vtt) |
+| Notes | `2026-07-11-the-agentic-loop-pure-python.md` | [open](../notes/2026-07-11-the-agentic-loop-pure-python.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-11-the-agentic-loop-pure-python.md) |
+
 ## What was taught
 
 The class opened with a quick revision of model vs chatbot vs agent (system, user and assistant messages, stateless models, knowledge cutoff) using Project 0 file _01. It then replaced the mock with real calls to OpenAI and Groq (files _02), showed the raw response and token usage, and used Pydantic plus a JSON instruction to get structured output (_03). Files _04 and _05 added a mocked weather tool and then tool schemas, so the model returns a tool name and arguments but never runs the tool. The agentic loop in _06 was explained at a high level near the 3 hour mark but not run, and the instructor said the loop would be run next class. The last 2 hours 40 minutes were open Q&A on tool descriptions, context cost, max tokens, temperature, enterprise use cases and careers.

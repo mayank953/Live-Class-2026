@@ -4,6 +4,26 @@
 
 **Module:** [Python and Pydantic](../modules/01-python-and-pydantic) · **Transcript:** [2026-06-27.vtt](../transcripts/2026-06-27.vtt) · **Recording:** 5 h 21 min · **Full notes:** [2026-06-27-python-setup-api-basics.md](../notes/2026-06-27-python-setup-api-basics.md) · **Earlier recap:** [2026-06-27-python-setup-api-basics.md](../notes/recaps/2026-06-27-python-setup-api-basics.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/` | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | my-first-project (uv init project) (`pyproject.toml`) | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/my-first-project/pyproject.toml) |
+| Code | Python_foundamentals.py (`Python_foundamentals.py`) | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/Python_foundamentals.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/Python_foundamentals.py) |
+| Code | functions or tools.py (`functions or tools.py`) | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/functions%20or%20tools.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/functions%20or%20tools.py) |
+| Code | currency.py (`currency.py`) | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/currency.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/currency.py) |
+| Code | OOPS.py (`OOPS.py`) | [open](../modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/OOPS.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-27-python-setup-and-api-basics/OOPS.py) |
+| Doc | AI industry handbook (`AI_Industry_Handbook_2026.pdf`) | [open](../modules/00-orientation/AI_Industry_Handbook_2026.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/00-orientation/AI_Industry_Handbook_2026.pdf) |
+| Tool | VS Code | [code.visualstudio.com](https://code.visualstudio.com/) |  |
+| Tool | Windows Terminal and Git for Windows | [apps.microsoft.com](https://apps.microsoft.com/detail/9n0dx20hk701 ; https://gitforwindows.org/) |  |
+| Site | Instructor's YouTube videos on Python and uv | [youtube.com](https://www.youtube.com/watch?v=FL10d0k3GAo ; https://www.youtube.com/watch?v=LMbGZOU-dtA) |  |
+| Tool | uv | [docs.astral.sh](https://docs.astral.sh/uv/) |  |
+| Transcript | `2026-06-27.vtt` | [open](../transcripts/2026-06-27.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-06-27.vtt) |
+| Notes | `2026-06-27-python-setup-api-basics.md` | [open](../notes/2026-06-27-python-setup-api-basics.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-06-27-python-setup-api-basics.md) |
+
 ## What was taught
 
 The class opened with ground rules, how the shared notes page and repo will be used, and why Git Bash or Windows Terminal is needed on Windows. The instructor then explained Python versions, why VS Code is used instead of notebooks, and virtual environments using a room analogy, with a live uv venv demo and a break. After the break he repeated the white-terminal versus black-terminal idea, ran uv init, showed pyproject.toml, uv.lock and uv add, and then wrote basic Python (variables, print, f-strings, if, a docstring function). He explained APIs with a travel-agent analogy, showed a fake weather lookup, listed OOP topics without teaching them, and built currency.py against the Frankfurter API. From about 03:02 to the end (05:20) the class was an open question-and-answer session, mostly about careers, uv, and course scope.

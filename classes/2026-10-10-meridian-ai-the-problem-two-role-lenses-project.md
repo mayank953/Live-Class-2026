@@ -4,6 +4,26 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-10.vtt](../transcripts/2026-10-10.vtt) · **Recording:** 4 h 01 min · **Full notes:** [2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md](../notes/2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Slides | Meridian AI course slides (web app) | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Doc | Sample policy PDFs | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/sample_docs/aldermoor_procurement_policy.pdf) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/sample_docs/aldermoor_procurement_policy.pdf) |
+| Doc | commands.txt (class command list) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/commands.txt) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/commands.txt) |
+| Doc | .env and .env.example | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.env.example) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.env.example) |
+| Doc | requirements.txt and requirements-dev.txt | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/requirements.txt) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/requirements.txt) |
+| Code | backend/api/main.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/main.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/main.py) |
+| Code | API endpoints file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/endpoints.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/endpoints.py) |
+| Code | Agent tools file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/agent/tools.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/agent/tools.py) |
+| Code | Front-end package file | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/frontend/package.json) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/frontend/package.json) |
+| Transcript | `2026-10-10.vtt` | [open](../transcripts/2026-10-10.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-10.vtt) |
+| Notes | `2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md` | [open](../notes/2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-10-meridian-ai-understanding-the-problem-setting-up-the-project.md) |
+
 ## What was taught
 
 The class opened with a slide deck on a fictional German machine builder, its four-department purchase checks, and why a plain chatbot or reminder emails do not fix it. It then showed the two features of Meridian AI (a document Q&A helper and a procurement audit helper), what the system does not do, and the stack. Two long sections followed on how an AI engineer and a forward deployed engineer would each approach the same project. After a break, the instructor set up a project from an empty folder: Git basics, uv, requirements files, pinned versions, .env and .gitignore, pyproject.toml and uv.lock, and a one-file-one-job backend skeleton with a first commit. The last hour was open student questions on interviews, versions, OCR, tables, and architecture choices.

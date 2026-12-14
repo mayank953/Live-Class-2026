@@ -4,6 +4,28 @@
 
 **Module:** [Python and Pydantic](../modules/01-python-and-pydantic) · **Transcript:** [2026-06-28.vtt](../transcripts/2026-06-28.vtt) · **Recording:** 5 h 01 min · **Full notes:** [2026-06-28-python-refresher.md](../notes/2026-06-28-python-refresher.md) · **Earlier recap:** [2026-06-28-python-refresher.md](../notes/recaps/2026-06-28-python-refresher.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Python Refresher & Pydantic | [Colab](https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-06-28-python-refresher-and-pydantic.ipynb) · [view on GitHub](../colab/2026-06-28-python-refresher-and-pydantic.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-06-28-python-refresher-and-pydantic.ipynb) |
+| Code folder | `modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/` | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | Python_run.ipynb (`Python_run.ipynb`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/Python_run.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/Python_run.ipynb) |
+| Code | Basics refresher (variables, f-strings, control flow) (`_0_basics_refresher.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_0_basics_refresher.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_0_basics_refresher.py) |
+| Code | Data structures: lists, tuples, dicts (`_1_data_structures.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_1_data_structures.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_1_data_structures.py) |
+| Code | OOP classes: BankAccount (`_2_oop_classes.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_2_oop_classes.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_2_oop_classes.py) |
+| Code | Error handling (`_3_error_handling.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_3_error_handling.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_3_error_handling.py) |
+| Code | Decorators (`_4_decorators.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_4_decorators.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_4_decorators.py) |
+| Code | Calling a real API (Frankfurter) (`_5_calling_a_real_api.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_5_calling_a_real_api.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_5_calling_a_real_api.py) |
+| Code | Fake AI call (`_6_fake_ai_call.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_6_fake_ai_call.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/_6_fake_ai_call.py) |
+| Tool | Mayank GPT doubt solver | [chatgpt.com](https://chatgpt.com/g/g-6a3ee4fd88108191924fbdc79d6deaf3-mayank-doubt-solver-agents) |  |
+| Site | Hello Python playlist (indexing and slicing in depth) | [youtube.com](https://www.youtube.com/watch?v=zFtseTB05AM&list=PLI2v4rh7YVhdzMPIrK0az-tfd0wSDbjhp) |  |
+| Doc | Python arrays article (GeeksforGeeks) | [geeksforgeeks.org](https://www.geeksforgeeks.org/python/python-arrays/) |  |
+| Transcript | `2026-06-28.vtt` | [open](../transcripts/2026-06-28.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-06-28.vtt) |
+| Notes | `2026-06-28-python-refresher.md` | [open](../notes/2026-06-28-python-refresher.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-06-28-python-refresher.md) |
+
 ## What was taught
 
 The class opened with the recordings site and the Mayank doubt-solver GPT, then a live Windows demo on a fresh Windows 11 machine: install VS Code and Git for Windows, use Git Bash instead of PowerShell, and run uv. Next came a quick refresher using the repo files: variables and f-strings, lists and indexing, JSON and dictionaries, a BankAccount class, @dataclass, try/except/finally and decorators. A real API call (currency) and a fake AI call with user and assistant roles were shown briefly. The last teaching block showed that Python does not enforce types and introduced Pydantic BaseModel, with type checking only (data validation was left for the next class). About 1h35m of open Q&A on careers, tokens, frameworks, deployment and hardware closed the session.

@@ -4,6 +4,31 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-20.vtt](../transcripts/2026-09-20.vtt) · **Recording:** 4 h 21 min · **Full notes:** [2026-09-20-legacy-vs-modern-mcp.md](../notes/2026-09-20-legacy-vs-modern-mcp.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/timetrack-project/mcp-client/` | [open](../modules/04-mcp/timetrack-project/mcp-client) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Repo | Live-Class-2026 repo, Complete MCP folder (`README.md`) | [open](../modules/04-mcp/timetrack-project/mcp-client/README.md) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/README.md) |
+| Code | TimeTrack server main.py run over HTTP (`main.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/main.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/main.py) |
+| Code | TimeTrack database module (`database.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/database.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/database.py) |
+| Code | Raw SDK client (`01_raw_client.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/01_raw_client.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/01_raw_client.py) |
+| Code | FastMCP client, manual vs async with (`02_fastmcp_client_explained.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/02_fastmcp_client_explained.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/02_fastmcp_client_explained.py) |
+| Code | FastMCP client over HTTP (`03_fastmcp_client_http.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/03_fastmcp_client_http.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/03_fastmcp_client_http.py) |
+| Code | Agent loop with Anthropic (`04_agent_loop.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/04_agent_loop.py) |
+| Code | Sampling demo (`05_sampling_demo.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/05_sampling_demo.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/05_sampling_demo.py) |
+| Code | Elicitation demo (`06_elicitation_demo.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/06_elicitation_demo.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/06_elicitation_demo.py) |
+| Code | Ping and error demo (`07_ping_and_errors.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/07_ping_and_errors.py) |
+| Code | Timeout and cancellation demo (`08_timeout_and_cancellation.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/08_timeout_and_cancellation.py) |
+| Code | Progress notifications demo (`09_progress_notifications.py`) | [open](../modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/mcp-client/client/09_progress_notifications.py) |
+| Site | Official MCP docs (versions and changes) | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |  |
+| Site | MCP legacy vs modern explainer | [mcp-legacy-vs-modern.netlify.app](https://mcp-legacy-vs-modern.netlify.app/) |  |
+| Doc | FastMCP docs (sampling handler, client) | [gofastmcp.com](https://gofastmcp.com/getting-started/whats-new) |  |
+| Transcript | `2026-09-20.vtt` | [open](../transcripts/2026-09-20.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-20.vtt) |
+| Notes | `2026-09-20-legacy-vs-modern-mcp.md` | [open](../notes/2026-09-20-legacy-vs-modern-mcp.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-20-legacy-vs-modern-mcp.md) |
+
 ## What was taught
 
 The class opened with homework fixes (a hard-coded database path on Vercel, async calls, a hosted database) and the roadmap. The first half explained the legacy MCP model (handshake and session ID) against the modern stateless model, with analogies, using the course's legacy-vs-modern site and the spec pages. The second half built clients on the TimeTrack server: a raw SDK client, FastMCP clients over stdio and HTTP, and an Anthropic agent loop drawn on a whiteboard. It then ran demos of sampling (now removed in current FastMCP), elicitation in legacy mode, ping, errors, timeout and progress, and showed how LangChain and other frameworks wrap the same client. About an hour of open Q&A followed.

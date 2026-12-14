@@ -4,6 +4,19 @@
 
 **Module:** [LangGraph](../modules/08-langgraph) · **Transcript:** [2026-12-05.vtt](../transcripts/2026-12-05.vtt) · **Recording:** 3 h 37 min · **Full notes:** [2026-12-05-langgraph-building-blocks.md](../notes/2026-12-05-langgraph-building-blocks.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | Notebook 1.2: state, nodes, edges (`1.2_state_nodes_edges.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.2_state_nodes_edges.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.2_state_nodes_edges.ipynb) |
+| Notebook | Notebook 1.1: why LangGraph (`1.1_why_langgraph.ipynb`) | [open](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb) |
+| Code | pyproject.toml and uv environment (`pyproject.toml`) | [open](../modules/08-langgraph/LangGraph-Notebooks/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/08-langgraph/LangGraph-Notebooks/pyproject.toml) |
+| Transcript | `2026-12-05.vtt` | [open](../transcripts/2026-12-05.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-12-05.vtt) |
+| Notes | `2026-12-05-langgraph-building-blocks.md` | [open](../notes/2026-12-05-langgraph-building-blocks.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-12-05-langgraph-building-blocks.md) |
+
 ## What was taught
 
 The class opened with housekeeping and a course roadmap, then a short recap of where LangGraph sits next to LangChain and Deep Agents. Mayank then worked through notebook 1.2 step by step: the state schema, nodes as plain functions, StateGraph, START and END, add_sequence, compile, invoke and stream (including stream version v1 versus v2), reducers, conditional edges, loops with the recursion limit, and config and runtime context passed to nodes. He closed the teaching with the edge types summary, path maps, conditional entry points, a mock LLM graph and graph drawing, followed by about 45 minutes of open questions.

@@ -4,6 +4,26 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-13.vtt](../transcripts/2026-09-13.vtt) · **Recording:** 4 h 57 min · **Full notes:** [2026-09-13-mcp-the-time-tracker-project.md](../notes/2026-09-13-mcp-the-time-tracker-project.md) · **Earlier recap:** [2026-09-12-building-deploying-mcp-servers.md](../notes/recaps/2026-09-12-building-deploying-mcp-servers.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/timetrack-project/` | [open](../modules/04-mcp/timetrack-project) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | Recipe box FastMCP server (`recipebox_fastmcp.py`) | [open](../modules/04-mcp/first-mcp-server/recipebox_fastmcp.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/first-mcp-server/recipebox_fastmcp.py) |
+| Tool | fastmcp install claude-desktop command (`Commands.txt`) | [open](../modules/04-mcp/Commands.txt) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/Commands.txt) |
+| Doc | claude_desktop_config.json (`claude_desktop_config.example.json`) | [open](../modules/04-mcp/claude_desktop_config.example.json) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/claude_desktop_config.example.json) |
+| Notebook | Time Tracker notebook (`timetrack_notebook.ipynb`) | [open](../modules/04-mcp/timetrack-project/timetrack_notebook.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack_notebook.ipynb) |
+| Code | database.py (SQLite layer) (`database.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/database.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/database.py) |
+| Code | Front end: index.html, style.css, app.js (`app.js`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/static/app.js) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/static/app.js) |
+| Doc | Time Tracker README (`README.md`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/README.md) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/README.md) |
+| Code | main_to_understand.py (`main_to_understand.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/main_to_understand.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/main_to_understand.py) |
+| Code | main.py (full app with MCP mounted) (`main.py`) | [open](../modules/04-mcp/timetrack-project/timetrack-server/main.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/timetrack-project/timetrack-server/main.py) |
+| Repo | Gmail MCP server | [github.com](https://github.com/theposch/gmail-mcp) |  |
+| Transcript | `2026-09-13.vtt` | [open](../transcripts/2026-09-13.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-13.vtt) |
+| Notes | `2026-09-13-mcp-the-time-tracker-project.md` | [open](../notes/2026-09-13-mcp-the-time-tracker-project.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-13-mcp-the-time-tracker-project.md) |
+
 ## What was taught
 
 The class first revised how an MCP server is added to a host: connectors for hosted servers, and the config file (Claude Desktop, VS Code mcp.json) for local ones, including the full-path fix for uv. It then showed that third-party servers such as Gmail and Tavily can run locally through npx or Docker. After a break, it walked through the Time Tracker project (database.py, a FastAPI backend with Swagger, an HTML front end) and explained why MCP is added on top of an existing API. Finally it built an MCP server for it by hand (tools and a prompt), tested it in MCP Inspector, and showed the four-line FastMCP.from_fastapi shortcut. Hosting on FastMCP Cloud (Horizon) was only introduced; the last two hours were open Q&A.

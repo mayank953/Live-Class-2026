@@ -4,6 +4,22 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-31.vtt](../transcripts/2026-10-31.vtt) · **Recording:** 4 h 24 min · **Full notes:** [2026-10-31-meridian-ai-deployment-to-gcp.md](../notes/2026-10-31-meridian-ai-deployment-to-gcp.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Slides | Meridian AI course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Doc | Project README (service account steps) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Code | GitHub Actions workflow deploy.yml | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.github/workflows/deploy.yml) |
+| Code | generate_json.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/generate_json.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/generate_json.py) |
+| Code | Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/Dockerfile) |  |
+| Transcript | `2026-10-31.vtt` | [open](../transcripts/2026-10-31.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-31.vtt) |
+| Notes | `2026-10-31-meridian-ai-deployment-to-gcp.md` | [open](../notes/2026-10-31-meridian-ai-deployment-to-gcp.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-31-meridian-ai-deployment-to-gcp.md) |
+
 ## What was taught
 
 The recording starts at 00:11:46 with a preview of the next project (CrossExam, a shipment-document checker) and a plan for the next weeks. The class then prepared GCP (billing, budget alert, Gemini key, project ID), explained infrastructure as code, and created a GitHub deployer service account with a JSON key. The key, project ID and Gemini key went into GitHub Actions secrets, a README edit triggered the first run, and deploy.yml was read step by step while it ran. After the first run failed once on a resource error and a second run succeeded, the live Cloud Run app was toured (Cloud Run scaling, registry, Cloud Build, logging, Vertex AI), then cleanup commands were generated. About two hours of open Q&A followed.

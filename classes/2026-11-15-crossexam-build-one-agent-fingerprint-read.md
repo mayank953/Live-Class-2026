@@ -4,6 +4,23 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-15.vtt](../transcripts/2026-11-15.vtt) · **Recording:** 3 h 55 min · **Full notes:** [2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md](../notes/2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Site | CrossExam course slides | [crossexam-course.netlify.app](https://crossexam-course.netlify.app/) |  |
+| Code | Step 1 one-agent script | [github.com](https://github.com/mayank953/crossexam-project/blob/main/ladder/step1_one_agent.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/ladder/step1_one_agent.py) |
+| Code | Schemas on main | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/schemas.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/schemas.py) |
+| Code | Step 2 three-fixes script | [github.com](https://github.com/mayank953/crossexam-project/blob/main/ladder/step2_three_small_fixes.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/ladder/step2_three_small_fixes.py) |
+| Code | Format detection and readers | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/ingestion/readers.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/ingestion/readers.py) |
+| Doc | README quick start on main | [github.com](https://github.com/mayank953/crossexam-project/blob/main/README.md) | [download](https://github.com/mayank953/crossexam-project/raw/main/README.md) |
+| Transcript | `2026-11-15.vtt` | [open](../transcripts/2026-11-15.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-15.vtt) |
+| Notes | `2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md` | [open](../notes/2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-15-crossexam-steps-1-to-3b-agent-fingerprint-split.md) |
+
 ## What was taught
 
 The class starts with a short recap, the live slide site and the eight-step build plan, then builds Step 1: one LangChain agent that fills a Pydantic invoice form, reading text when a PDF has text and a picture when it does not. The run shows that every paper is forced into the invoice form and that a second run repeats all the work. Step 2 adds a paper kind, a SHA-256 fingerprint of the file bytes, and results saved one line per paper in a JSONL file; the class runs it twice to see 'skipped'. Step 3 is introduced through new client problems (price check, a reason for each failed check). Step 3A picks the cheapest reader per file with plain rules and a 40-character-per-page test, and 3B uses a vision model only to copy a scanned bundle into text and then splits it by page title. The rest of the class is live doubts, setup trouble (git, run.sh, Git Bash, Docker) and a side discussion on reading Telugu documents.

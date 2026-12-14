@@ -4,6 +4,19 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-06.vtt](../transcripts/2026-09-06.vtt) · **Recording:** 4 h 19 min · **Full notes:** [2026-09-06-mcp-capability-negotiation.md](../notes/2026-09-06-mcp-capability-negotiation.md) · **Earlier recap:** [2026-09-05-mcp-primitives-architecture-wiretap.md](../notes/recaps/2026-09-05-mcp-primitives-architecture-wiretap.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/slides/` | [open](../modules/04-mcp/slides) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Repo | Complete MCP folder on GitHub (`Why MCP Had to Exist.txt`) | [open](../modules/04-mcp/Why%20MCP%20Had%20to%20Exist.txt) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/Why%20MCP%20Had%20to%20Exist.txt) |
+| Site | Class resource links on the course page | [ai-automation-with-mayank.netlify.app](https://ai-automation-with-mayank.netlify.app/#mcp) |  |
+| Site | MCP lifecycle guide | [mcp-lifecycle.netlify.app](https://mcp-lifecycle.netlify.app/) |  |
+| Transcript | `2026-09-06.vtt` | [open](../transcripts/2026-09-06.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-06.vtt) |
+| Notes | `2026-09-06-mcp-capability-negotiation.md` | [open](../notes/2026-09-06-mcp-capability-negotiation.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-06-mcp-capability-negotiation.md) |
+
 ## What was taught
 
 After a late start caused by a Zoom update, the instructor recapped the lifecycle and finished capability negotiation: what client and server each declare, and elicitation as a server asking the user through the client. He showed discovery happening live in VS Code (Context7) and in Claude Desktop (Apple Notes), then taught the operation phase as two steps, tools/list and tools/call, with a real list_notes call, errors, and a data-privacy discussion. After a break he used MCPJam to show the full JSON-RPC trace (initialize, tools/list, tools/call) for a two-tool time server, including a legacy-version fallback. The rest was a no-code AI news updater built from Claude connectors (Tavily, Gmail, Google Calendar, Apple Notes, then Alpha Vantage for stock data and a scheduled run), followed by about an hour of one-to-one questions. The shutdown phase was not reached.

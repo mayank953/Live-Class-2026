@@ -4,6 +4,22 @@
 
 **Module:** [Python and Pydantic](../modules/01-python-and-pydantic) · **Transcript:** [2026-07-04.vtt](../transcripts/2026-07-04.vtt) · **Recording:** 4 h 52 min · **Full notes:** [2026-07-04-pydantic-deep-dive.md](../notes/2026-07-04-pydantic-deep-dive.md) · **Earlier recap:** [2026-07-04-pydantic-deep-dive.md](../notes/recaps/2026-07-04-pydantic-deep-dive.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Pydantic From Scratch | [Colab](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-04-pydantic-from-scratch.ipynb) · [view on GitHub](../colab/2026-07-04-pydantic-from-scratch.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-04-pydantic-from-scratch.ipynb) |
+| Code folder | `modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/` | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | 8_Pydantic project folder (`pyproject.toml`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/pyproject.toml) |
+| Code | Type hint demo (lists, dicts) (`1. Why Pydantic.py`) | [open](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/1.%20Why%20Pydantic.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic/8_Pydantic/1.%20Why%20Pydantic.py) |
+| Site | Pydantic with Mayank | [pydantic-with-mayank.netlify.app](https://pydantic-with-mayank.netlify.app/) |  |
+| Site | AI terms visual pages | [ai-terms-with-mayank.netlify.app](https://ai-terms-with-mayank.netlify.app/) |  |
+| Tool | OpenAI tokenizer | [platform.openai.com](https://platform.openai.com/tokenizer) |  |
+| Transcript | `2026-07-04.vtt` | [open](../transcripts/2026-07-04.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-04.vtt) |
+| Notes | `2026-07-04-pydantic-deep-dive.md` | [open](../notes/2026-07-04-pydantic-deep-dive.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-04-pydantic-deep-dive.md) |
+
 ## What was taught
 
 After a short update and a tour of the shared resource page, the class explained why Python needs Pydantic, using a sign-up form and a job-application form as the running examples. It compared a plain class, a dataclass and a Pydantic BaseModel, then covered optional fields and defaults, type coercion, model_dump, Field constraints, EmailStr, SecretStr, field_validator, model_validator, computed_field and nested models. After a break and a revision, it gave a conceptual overview of five AI terms: LLM, tokens, vector embeddings, context window and parameters. The last 1h50m was open Q&A on Pydantic, embeddings, cost, careers and the course.

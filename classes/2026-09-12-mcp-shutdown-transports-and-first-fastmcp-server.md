@@ -4,6 +4,25 @@
 
 **Module:** [Model Context Protocol (MCP)](../modules/04-mcp) · **Transcript:** [2026-09-12.vtt](../transcripts/2026-09-12.vtt) · **Recording:** 5 h 27 min · **Full notes:** [2026-09-12-mcp-shutdown-transport-layer.md](../notes/2026-09-12-mcp-shutdown-transport-layer.md) · **Earlier recap:** [2026-09-12-building-deploying-mcp-servers.md](../notes/recaps/2026-09-12-building-deploying-mcp-servers.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/04-mcp/first-mcp-server/` | [open](../modules/04-mcp/first-mcp-server) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/04-mcp/MCP-Precoded/` | [open](../modules/04-mcp/MCP-Precoded) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/04-mcp/mcp-warmup/` | [open](../modules/04-mcp/mcp-warmup) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code | recipebox_lowlevel.py (`recipebox_lowlevel.py`) | [open](../modules/04-mcp/MCP-Precoded/recipebox_lowlevel.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/MCP-Precoded/recipebox_lowlevel.py) |
+| Code | recipebox_fastmcp.py (`recipebox_fastmcp.py`) | [open](../modules/04-mcp/first-mcp-server/recipebox_fastmcp.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/04-mcp/first-mcp-server/recipebox_fastmcp.py) |
+| Site | MCP lifecycle guide (transport layer section) | [mcp-lifecycle.netlify.app](https://mcp-lifecycle.netlify.app/) |  |
+| Doc | Official MCP documentation (STDIO transport) | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |  |
+| Tool | MCP Jam | [mcpjam.com](https://www.mcpjam.com/) |  |
+| Site | Interactive MCP lifecycle page | [mcp-lifecycle-simulator.netlify.app](https://mcp-lifecycle-simulator.netlify.app/) |  |
+| Repo | Live-Class-2026 repo and the shared links page | [github.com](https://github.com/mayank953/Live-Class-2026) |  |
+| Transcript | `2026-09-12.vtt` | [open](../transcripts/2026-09-12.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-09-12.vtt) |
+| Notes | `2026-09-12-mcp-shutdown-transport-layer.md` | [open](../notes/2026-09-12-mcp-shutdown-transport-layer.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-09-12-mcp-shutdown-transport-layer.md) |
+
 ## What was taught
 
 The class opened with a recap and moved into the shutdown phase, which needed the transport layer explained first. The instructor showed STDIO with a small Python input/print demo, then used MCP Jam to show a STDIO filesystem server and an HTTP Excalidraw server, and covered how each one shuts down. After a break he walked through the interactive lifecycle page and the reasons for JSON-RPC, then moved to practical work. He showed the old low-level recipe server, explained the MCP SDK and FastMCP history, wrote a FastMCP RecipeBox server with three tools, tested it in MCP Inspector (after fixing a port clash), and added a resource and a prompt. The last two hours after the lesson were open student questions.

@@ -4,6 +4,20 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-08-22.vtt](../transcripts/2026-08-22.vtt) · **Recording:** 4 h 40 min · **Full notes:** [2026-08-22-langchain-runtime-human-in-loop.md](../notes/2026-08-22-langchain-runtime-human-in-loop.md) · **Earlier recap:** [2026-08-22-runtime-human-in-the-loop.md](../notes/recaps/2026-08-22-runtime-human-in-the-loop.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Runtime and HITL | [Colab](https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-22-runtime-and-hitl.ipynb) · [view on GitHub](../colab/2026-08-22-runtime-and-hitl.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-08-22-runtime-and-hitl.ipynb) |
+| Code folder | `modules/03-langchain/2026-08-22-runtime-and-hitl/` | [open](../modules/03-langchain/2026-08-22-runtime-and-hitl) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Colab | Class Colab notebook (`Runtime_and_HITL.ipynb`) | [open](../modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime_and_HITL.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime_and_HITL.ipynb) |
+| Diagram | Runtime and HITL Excalidraw board (`Runtime-HITL.excalidraw`) | [open](../modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.excalidraw) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.excalidraw) |
+| Slides | Runtime-HITL PDF export (`Runtime-HITL.pdf`) | [open](../modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-22-runtime-and-hitl/Runtime-HITL.pdf) |
+| Transcript | `2026-08-22.vtt` | [open](../transcripts/2026-08-22.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-22.vtt) |
+| Notes | `2026-08-22-langchain-runtime-human-in-loop.md` | [open](../notes/2026-08-22-langchain-runtime-human-in-loop.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-22-langchain-runtime-human-in-loop.md) |
+
 ## What was taught
 
 The class opened with the plan for the coming weeks (MCP in depth, then a GCP project, multi-agent, LangGraph). It then revised agent state and explained runtime, its five parts, and how context, the store and ToolRuntime reach tools, node-style hooks and wrap-style hooks, ending with a dynamic prompt and an auth-gate example. After a break it covered HumanInTheLoopMiddleware: an unguarded versus guarded cancel-booking agent, resuming with Command, the four decisions, a conditional interrupt based on refund amount, and an interactive approve/edit/reject loop. The last hour and a half was open student Q&A on assignments, state versus context, middleware order, memory, careers and setup errors.

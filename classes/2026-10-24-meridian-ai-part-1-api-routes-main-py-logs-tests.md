@@ -4,6 +4,28 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-24.vtt](../transcripts/2026-10-24.vtt) · **Recording:** 4 h 08 min · **Full notes:** [2026-10-24-meridian-ai.md](../notes/2026-10-24-meridian-ai.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Site | Meridian AI course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Code | API schemas | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/schemas.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/schemas.py) |
+| Code | API endpoints (routers) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/endpoints.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/endpoints.py) |
+| Code | API main entry point | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/api/main.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/api/main.py) |
+| Code | Sample documents | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/sample_docs/aldermoor_procurement_policy.pdf) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/sample_docs/aldermoor_procurement_policy.pdf) |
+| Code | Custom logger | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/logger/custom_logger.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/logger/custom_logger.py) |
+| Code | Test files | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/tests/test_api.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/tests/test_api.py) |
+| Code | Modes and middleware tests | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/tests/test_modes_and_middleware.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/tests/test_modes_and_middleware.py) |
+| Code | Frontend app (React, Vite) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/frontend/package.json) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/frontend/package.json) |
+| Code | Frontend API client | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/frontend/src/lib/api.ts) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/frontend/src/lib/api.ts) |
+| Code | Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/Dockerfile) |  |
+| Transcript | `2026-10-24.vtt` | [open](../transcripts/2026-10-24.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-24.vtt) |
+| Notes | `2026-10-24-meridian-ai.md` | [open](../notes/2026-10-24-meridian-ai.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-24-meridian-ai.md) |
+
 ## What was taught
 
 The class recapped the project so far, then built the API layer: Pydantic request shapes (checked with a try file), the four routers, health vs status, a cached supervisor and a thread pool for slow PDF ingestion. It then assembled main.py (lifespan, CORS, error handlers), started the server with uv/uvicorn and tested it with curl and the /docs page. After a break it covered structured JSON logs (levels, console vs file, tail and grep) and the 17 pytest tests that mock the model, including a live failure fix. The last part copied in the React frontend, ran it on port 3000 and on one server at 8080, listed what Part 1 does not do, and previewed the Dockerfile for Part 2. A long Q&A followed.

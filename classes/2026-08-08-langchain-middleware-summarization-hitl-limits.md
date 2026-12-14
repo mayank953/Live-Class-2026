@@ -4,6 +4,21 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-08-08.vtt](../transcripts/2026-08-08.vtt) · **Recording:** 5 h 05 min · **Full notes:** [2026-08-08-langchain-mastering-middleware.md](../notes/2026-08-08-langchain-mastering-middleware.md) · **Earlier recap:** [2026-08-08-mastering-middleware.md](../notes/recaps/2026-08-08-mastering-middleware.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | MIddleware | [Colab](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-08-middleware.ipynb) · [view on GitHub](../colab/2026-08-08-middleware.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-08-08-middleware.ipynb) |
+| Code folder | `modules/03-langchain/2026-08-08-middleware/` | [open](../modules/03-langchain/2026-08-08-middleware) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Code folder | `modules/03-langchain/2026-08-01-agents-memory-middleware/` | [open](../modules/03-langchain/2026-08-01-agents-memory-middleware) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Diagram | Agent middleware architecture whiteboard (`Agent-Middleware-Architecture.excalidraw`) | [open](../modules/03-langchain/2026-08-01-agents-memory-middleware/Agent-Middleware-Architecture.excalidraw) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-01-agents-memory-middleware/Agent-Middleware-Architecture.excalidraw) |
+| Slides | Previous class presentation (TripMate) (`Langchain-2-Updated.pdf`) | [open](../modules/03-langchain/2026-08-01-agents-memory-middleware/Langchain-2-Updated.pdf) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-01-agents-memory-middleware/Langchain-2-Updated.pdf) |
+| Colab | Class Colab notebook (`Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) |
+| Transcript | `2026-08-08.vtt` | [open](../transcripts/2026-08-08.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-08.vtt) |
+| Notes | `2026-08-08-langchain-mastering-middleware.md` | [open](../notes/2026-08-08-langchain-mastering-middleware.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-08-langchain-mastering-middleware.md) |
+
 ## What was taught
 
 The class opened with why developers need more control over an agent and where middleware hooks in (before and after the agent, the model and a tool). It then went through the built-in middlewares as concepts using the LangChain docs: summarization, human-in-the-loop (HITL), model call limit, tool call limit, model fallback and PII detection (redact, mask, custom regex types). After a break, the CineBot tools were defined in a Colab notebook and summarization, HITL (approve and reject, with get_state and Command resume), model call limit (run limit and thread limit) and model fallback were run live. Tool call limit was explained with code but not run. PII was explained but not run. The last two hours were student questions on memory, LangGraph, guardrails, limits in production, RAG and deployment.

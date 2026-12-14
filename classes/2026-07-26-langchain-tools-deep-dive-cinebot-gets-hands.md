@@ -4,6 +4,18 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-07-26.vtt](../transcripts/2026-07-26.vtt) · **Recording:** 5 h 18 min · **Full notes:** [2026-07-26-langchain-tools-deep-dive.md](../notes/2026-07-26-langchain-tools-deep-dive.md) · **Earlier recap:** [2026-07-26-tools-deep-dive.md](../notes/recaps/2026-07-26-tools-deep-dive.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Langchain_Continue (CineBot) | [Colab](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) · [view on GitHub](../colab/2026-07-25-langchain-continue-cinebot.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-25-langchain-continue-cinebot.ipynb) |
+| Code folder | `modules/03-langchain/2026-07-25-structured-output-and-tools/` | [open](../modules/03-langchain/2026-07-25-structured-output-and-tools) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Diagram | Binding versus execution diagram (Langchain Tools notebook) (`Langchain-Tools.ipynb`) | [open](../modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain-Tools.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-25-structured-output-and-tools/Langchain-Tools.ipynb) |
+| Transcript | `2026-07-26.vtt` | [open](../transcripts/2026-07-26.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-26.vtt) |
+| Notes | `2026-07-26-langchain-tools-deep-dive.md` | [open](../notes/2026-07-26-langchain-tools-deep-dive.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-26-langchain-tools-deep-dive.md) |
+
 ## What was taught
 
 The class started from the CineBot movie assistant, which could format answers but could not check live showtimes, and introduced tools as plain Python functions wrapped with @tool. It covered tool name and description overrides, the prebuilt Tavily tool, Pydantic args_schema, the reserved argument names config and runtime, and the point that binding tools to a model only produces a tool-call request. After a break it covered tool types (own, LangChain built-in, provider server-side, JSON schema), ToolRuntime (state, context, store, stream writer, execution info) with a save and recall favourite-genre demo using InMemoryStore, and return_direct with an airline chatbot example. It ended with the problem of dynamic tool loading (many tools, VIP versus normal users, tools found at runtime), left for middleware in the next class, followed by about two hours of student questions.

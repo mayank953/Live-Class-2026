@@ -4,6 +4,25 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-11.vtt](../transcripts/2026-10-11.vtt) · **Recording:** 3 h 54 min · **Full notes:** [2026-10-11-meridian-ai-settings-logging-rag.md](../notes/2026-10-11-meridian-ai-settings-logging-rag.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/06-meridian-ai/` | [open](../modules/06-meridian-ai) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `meridian-ai-learner` | [GitHub](https://github.com/mayank953/meridian-ai-learner) | [ZIP](https://github.com/mayank953/meridian-ai-learner/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/meridian-ai-learner.git` |
+| Repo | Meridian AI learner repo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/README.md) |
+| Code | .env.example | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.env.example) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/.env.example) |
+| Code | Settings class | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/config/settings.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/config/settings.py) |
+| Doc | commands.txt | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/commands.txt) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/commands.txt) |
+| Code | Custom exceptions | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/exceptions/__init__.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/exceptions/__init__.py) |
+| Code | Custom logger | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/logger/custom_logger.py) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/backend/logger/custom_logger.py) |
+| Slides | Meridian course slides web app | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) |  |
+| Code | Sample documents | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/sample_docs/aldermoor_procurement_policy.pdf) | [download](https://github.com/mayank953/meridian-ai-learner/raw/main/sample_docs/aldermoor_procurement_policy.pdf) |
+| Transcript | `2026-10-11.vtt` | [open](../transcripts/2026-10-11.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-10-11.vtt) |
+| Notes | `2026-10-11-meridian-ai-settings-logging-rag.md` | [open](../notes/2026-10-11-meridian-ai-settings-logging-rag.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-10-11-meridian-ai-settings-logging-rag.md) |
+
 ## What was taught
 
 The class starts with why config lives outside code: .env, .env.example, app mode (local or cloud) and how to get a Gemini key from Google AI Studio. It then walks through backend/config/settings.py, tests it live, and makes a real Gemini call from settings. Next it copies in the exceptions and logger files and explains custom errors with HTTP codes and structured JSON logs. After a break the rest is RAG: the index and ask stages, chunking, embeddings, keyword vs meaning search, a vector visualisation site, the prompt, common failures, and a long tour of RAG variants (multi-query, HyDE, re-ranking, MMR, corrective, agentic, graph, multimodal). The last hour is student questions on chunk size, metadata, vector DBs, namespaces and updating documents.

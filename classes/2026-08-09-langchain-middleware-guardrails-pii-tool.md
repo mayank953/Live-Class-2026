@@ -4,6 +4,18 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-08-09.vtt](../transcripts/2026-08-09.vtt) · **Recording:** 3 h 39 min · **Full notes:** [2026-08-09-langchain-middlware-tools.md](../notes/2026-08-09-langchain-middlware-tools.md) · **Earlier recap:** [2026-08-09-guardrails-todo-lists-tool-resilience.md](../notes/recaps/2026-08-09-guardrails-todo-lists-tool-resilience.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | MIddleware | [Colab](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-08-middleware.ipynb) · [view on GitHub](../colab/2026-08-08-middleware.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-08-08-middleware.ipynb) |
+| Code folder | `modules/03-langchain/2026-08-08-middleware/` | [open](../modules/03-langchain/2026-08-08-middleware) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Notebook | MIddleware notebook (9th August cells) (`Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) |
+| Transcript | `2026-08-09.vtt` | [open](../transcripts/2026-08-09.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-09.vtt) |
+| Notes | `2026-08-09-langchain-middlware-tools.md` | [open](../notes/2026-08-09-langchain-middlware-tools.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-09-langchain-middlware-tools.md) |
+
 ## What was taught
 
 The class finished Tool Call Limit (run limit versus thread limit, global versus per-tool) using the CineBot agent in the MIddleware notebook. It then explained guardrails as a concept and showed PIIMiddleware with redact, mask and hash, plus a custom regex detector for booking codes. After a break it covered TodoListMiddleware, LLMToolSelectorMiddleware (proved with a custom show_tools middleware), ToolErrorMiddleware, ToolRetryMiddleware with exponential backoff, and LLMToolEmulator. It ended with a short mention of shell and file tools (Deep Agents), the plan for the next class, and a long live doubt session.

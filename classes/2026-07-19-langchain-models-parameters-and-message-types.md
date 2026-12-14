@@ -6,6 +6,17 @@
 
 > **Note:** The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked.
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Colab notebook | Langchain Collab | [Colab](https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-07-18-langchain-collab.ipynb) · [view on GitHub](../colab/2026-07-18-langchain-collab.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-07-18-langchain-collab.ipynb) |
+| Code folder | `modules/03-langchain/2026-07-18-model-layer/` | [open](../modules/03-langchain/2026-07-18-model-layer) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Transcript | `2026-07-19.vtt` | [open](../transcripts/2026-07-19.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-19.vtt) |
+| Notes | `2026-07-19-langchain-inside-the-model.md` | [open](../notes/2026-07-19-langchain-inside-the-model.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-19-langchain-inside-the-model.md) |
+
 ## What was taught
 
 The class opened with file and diagram sharing, then a revision of the LangChain family (LangGraph, LangChain, Deep Agents, LangSmith) and the idea that an agent is a model plus a harness. The instructor recreated an API key in the Colab notebook and re-ran the OpenRouter example, then revisited free and paid models, OpenRouter limits and Groq. He then walked through the basic model parameters (model, api_key, temperature, max_tokens, timeout, max_retries) and the three message types, with a few-shot prompting story, dictionary-style messages and a system message demo in the Claude app. The transcript stops at 00:42:40, while the instructor is starting to explain the metadata on a model response.

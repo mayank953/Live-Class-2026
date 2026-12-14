@@ -4,6 +4,28 @@
 
 **Module:** [Project 2: CrossExam](../modules/07-crossexam) · **Transcript:** [2026-11-28.vtt](../transcripts/2026-11-28.vtt) · **Recording:** 4 h 23 min · **Full notes:** [2026-11-28-crossexam-deployment.md](../notes/2026-11-28-crossexam-deployment.md)
 
+## Class material
+
+Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
+
+| Type | Item | Open | Download |
+|---|---|---|---|
+| Code folder | `modules/07-crossexam/` | [open](../modules/07-crossexam) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
+| Project repo | `crossexam-project` | [GitHub](https://github.com/mayank953/crossexam-project) | [ZIP](https://github.com/mayank953/crossexam-project/archive/refs/heads/main.zip) · `git clone https://github.com/mayank953/crossexam-project.git` |
+| Site | CrossExam course slides (Netlify) | [crossexam-course.netlify.app](https://crossexam-course.netlify.app/) |  |
+| Slides | Cloud deploy deck on Vercel | [crossexam-course.vercel.app](https://crossexam-course.vercel.app/part-3-cloud-deploy) |  |
+| Repo | CrossExam repository, main branch | [github.com](https://github.com/mayank953/crossexam-project/blob/main/README.md) | [download](https://github.com/mayank953/crossexam-project/raw/main/README.md) |
+| Code | .env.example | [github.com](https://github.com/mayank953/crossexam-project/blob/main/.env.example) | [download](https://github.com/mayank953/crossexam-project/raw/main/.env.example) |
+| Code | Makefile (make reset, up, demo) | [github.com](https://github.com/mayank953/crossexam-project/tree/main/Makefile) |  |
+| Code | terraform.tfvars.example | [github.com](https://github.com/mayank953/crossexam-project/blob/main/infra/terraform/terraform.tfvars.example) | [download](https://github.com/mayank953/crossexam-project/raw/main/infra/terraform/terraform.tfvars.example) |
+| Code | Kubernetes worker settings | [github.com](https://github.com/mayank953/crossexam-project/blob/main/infra/k8s/app/workers.yaml) | [download](https://github.com/mayank953/crossexam-project/raw/main/infra/k8s/app/workers.yaml) |
+| Code | Terraform configuration | [github.com](https://github.com/mayank953/crossexam-project/blob/main/infra/terraform/main.tf) | [download](https://github.com/mayank953/crossexam-project/raw/main/infra/terraform/main.tf) |
+| Code | Agent middleware (custom and stack) | [github.com](https://github.com/mayank953/crossexam-project/blob/main/app/agents/middleware/custom.py) | [download](https://github.com/mayank953/crossexam-project/raw/main/app/agents/middleware/custom.py) |
+| Code | data.tf | [github.com](https://github.com/mayank953/crossexam-project/blob/main/infra/terraform/data.tf) | [download](https://github.com/mayank953/crossexam-project/raw/main/infra/terraform/data.tf) |
+| Code | deploy.yml workflow | [github.com](https://github.com/mayank953/crossexam-project/blob/main/.github/workflows/deploy.yml) | [download](https://github.com/mayank953/crossexam-project/raw/main/.github/workflows/deploy.yml) |
+| Transcript | `2026-11-28.vtt` | [open](../transcripts/2026-11-28.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-11-28.vtt) |
+| Notes | `2026-11-28-crossexam-deployment.md` | [open](../notes/2026-11-28-crossexam-deployment.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-11-28-crossexam-deployment.md) |
+
 ## What was taught
 
 The class opened with a recap of Step 7 monitoring (logs, Prometheus and Grafana, Flower) and then added LangSmith tracing, shown on a local run of the demo. The main part was Step 8, done on the main branch: what Terraform and Kubernetes are, creating a GCP project, gcloud login and application default credentials, a Terraform state bucket, terraform init and apply, and what the apply created. After that the instructor stored the Gemini key in Secret Manager, set four GitHub variables and ran the deploy workflow, which failed once on a stray newline and then passed. He then reached the cluster with get-credentials, kubectl and port forwarding, uploaded 51 demo files to watch autoscaling, Flower and Cloud Trace, and gave a cost warning. About an hour of student questions followed.
