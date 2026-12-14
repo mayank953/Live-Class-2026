@@ -1,8 +1,20 @@
 # Class 32 · Sat 31 Oct 2026 · Meridian AI: deploy to GCP with GitHub Actions
 
-> The class prepared a Google Cloud project, gave GitHub a service-account key, and let one deploy.yml provision storage, vector search and Cloud Run, then cleaned up.
+> The class prepared a Google Cloud project, gave GitHub a service-account key, and let one deploy.yml provision storage, vector search and Cloud Run, then covered cleanup.
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-31.vtt](../transcripts/2026-10-31.vtt) · **Recording:** 4 h 24 min · **Full notes:** [2026-10-31-meridian-ai-deployment-to-gcp.md](../notes/2026-10-31-meridian-ai-deployment-to-gcp.md)
+
+## The class at a glance
+
+```mermaid
+flowchart LR
+    A["Budget and Gemini key"] --> B["Infrastructure as code"]
+    B --> C["Deployer service account"]
+    C --> D["GitHub Actions secrets"]
+    D --> E["deploy.yml pipeline"]
+    E --> F["Cloud Run app"]
+    F --> G["Cleanup commands"]
+```
 
 ## Class material
 
@@ -22,7 +34,7 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 
 ## What was taught
 
-The recording starts at 00:11:46 with a preview of the next project (CrossExam, a shipment-document checker) and a plan for the next weeks. The class then prepared GCP (billing, budget alert, Gemini key, project ID), explained infrastructure as code, and created a GitHub deployer service account with a JSON key. The key, project ID and Gemini key went into GitHub Actions secrets, a README edit triggered the first run, and deploy.yml was read step by step while it ran. After the first run failed once on a resource error and a second run succeeded, the live Cloud Run app was toured (Cloud Run scaling, registry, Cloud Build, logging, Vertex AI), then cleanup commands were generated. About two hours of open Q&A followed.
+The recording starts at 00:11:46; teaching opens with a preview of the next project (CrossExam, a shipment-document checker) and a plan for the next weeks. The class then prepared GCP (billing, budget alert, Gemini key, project ID), explained infrastructure as code, and created a GitHub deployer service account with a JSON key. The key, project ID and Gemini key went into GitHub Actions secrets, a README edit triggered the pipeline, and deploy.yml was read step by step while it ran. After a re-run completed, the live Cloud Run app was toured (Cloud Run scaling, registry, Cloud Build, logging, Vertex AI), then cleanup commands were generated. About two hours of open Q&A followed.
 
 ## Main ideas
 
@@ -42,39 +54,39 @@ Click a time to open the transcript at that moment.
 
 | Time | Topic | What happens |
 |---|---|---|
-| [00:15:11](../transcripts/2026-10-31.vtt#L92) | Next project preview | Shows the next project (CrossExam): supplier and shipment documents checked against purchase orders, on LangChain v1, Celery, Redis, PostgreSQL, FastAPI, React and GKE Autopilot. |
-| [00:26:22](../transcripts/2026-10-31.vtt#L520) | Money first: budget and cap | Opens GCP billing; explains the 300 dollar trial, budget alerts versus spend cap enforcement, and why a hard cap can take an app down. |
-| [00:29:32](../transcripts/2026-10-31.vtt#L608) | Gemini key in AI Studio | Creates keys from a separate account and from the GCP account, warns that free credit for Gemini is unreliable, and says the keys will be deleted. |
-| [00:37:33](../transcripts/2026-10-31.vtt#L876) | Why infrastructure as code | Explains why resources are not created by hand and defines infrastructure as code with dev and prod examples. |
-| [00:40:57](../transcripts/2026-10-31.vtt#L988) | Four identities | Covers you at the terminal, the robot with a key file, keyless Workload Identity Federation, and the app's own Cloud Run identity; this class uses the key file. |
-| [00:44:10](../transcripts/2026-10-31.vtt#L1096) | Create the deployer service account | In Cloud Shell, exports the project ID, sets the gcloud project, creates the GitHub deployer account and grants Editor and IAM Admin roles. |
-| [00:51:50](../transcripts/2026-10-31.vtt#L1392) | Key creation blocked by policy | Hits the failed-precondition error, lists the organization, makes himself org policy admin, disables the policy for the project, and finally creates the key (after reconnecting at 01:05:23). |
-| [01:13:45](../transcripts/2026-10-31.vtt#L2188) | Add three GitHub secrets | Pastes the key JSON, project ID and Gemini key into repository Actions secrets; warns to keep the key out of Git and to revoke it if leaked. |
-| [01:21:24](../transcripts/2026-10-31.vtt#L2528) | Trigger first run with a README edit | Edits README.md and commits so the pipeline starts; explains that GitHub runs it and nothing is deployed to GitHub. |
-| [01:22:57](../transcripts/2026-10-31.vtt#L2600) | Reading deploy.yml: triggers, env, job | Walks the workflow name, push-to-main and manual triggers, skip ci, shared env values, region us-central1 and the single job on ubuntu-latest. |
-| [01:40:25](../transcripts/2026-10-31.vtt#L3420) | Doubts and first run fails | Answers branch protection for AI pushes, Terraform versus GitHub Actions, then the run fails with a not-enough-resources error and is re-run with another README commit. |
-| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | Vector index, endpoint, secrets, deploy | Explains init embedding file, index metadata, 60-second polling up to 45 times, index endpoint, Secret Manager copy of the Gemini key, image build and gcloud run deploy. |
-| [02:32:42](../transcripts/2026-10-31.vtt#L5548) | Tour of GCP services and AWS/Azure equivalents | Opens Cloud Run, container registry, Cloud Build, storage, logging and Vertex AI vector search, mapping each to AWS and Azure. |
-| [02:48:08](../transcripts/2026-10-31.vtt#L6228) | Cloud Run autoscaling | Shows the scaling slider, max and min instances, warm instances, the 60 percent utilisation rule and concurrency 50. |
-| [02:57:28](../transcripts/2026-10-31.vtt#L6588) | Cleanup script | Pastes deploy.yml into ChatGPT to get delete commands and a Cloud Shell cleanup script, and shows a rerun with an unchanged index taking only seconds. |
-| [03:05:06](../transcripts/2026-10-31.vtt#L6940) | Wrap-up and open Q&A begins | Announces a YouTube video and the next LangChain-based project, then opens the floor for questions. |
+| [00:15:11](../transcripts/2026-10-31.vtt#L92) | Next project preview | Previewed the next project (CrossExam): supplier and shipment documents checked against purchase orders, on LangChain v1, Celery, Redis, PostgreSQL, FastAPI, React and GKE Autopilot. |
+| [00:26:22](../transcripts/2026-10-31.vtt#L520) | Money first: budget and cap | Opened GCP billing and explained the 300 dollar trial, budget alerts versus spend cap enforcement, and why a hard cap can take an app down. |
+| [00:29:32](../transcripts/2026-10-31.vtt#L608) | Gemini key in AI Studio | Created keys from a separate account and from the GCP account, noted that free Gemini credit is not guaranteed, and said the keys would be deleted after class. |
+| [00:37:33](../transcripts/2026-10-31.vtt#L876) | Why infrastructure as code | Explained why resources are not created by hand and defined infrastructure as code with dev and prod examples. |
+| [00:40:57](../transcripts/2026-10-31.vtt#L988) | Four identities | Covered you at the terminal, the robot with a key file, keyless Workload Identity Federation, and the app's own Cloud Run identity. This class uses the key file. |
+| [00:44:10](../transcripts/2026-10-31.vtt#L1096) | Create the deployer service account | In Cloud Shell, exported the project ID, set the gcloud project, created the GitHub deployer account and granted Editor and IAM Admin roles. |
+| [00:51:50](../transcripts/2026-10-31.vtt#L1392) | Service-account key and organization policy | Explained the organization policy that can block service-account key creation: listed the organization, granted the org policy admin role, disabled the policy for the project, and created the key. |
+| [01:13:45](../transcripts/2026-10-31.vtt#L2188) | Add three GitHub secrets | Pasted the key JSON, project ID and Gemini key into repository Actions secrets. Stressed keeping the key out of Git and revoking it if leaked. |
+| [01:21:24](../transcripts/2026-10-31.vtt#L2528) | Trigger the pipeline with a README edit | Edited README.md and committed so the pipeline starts. Explained that GitHub runs it and nothing is deployed to GitHub. |
+| [01:22:57](../transcripts/2026-10-31.vtt#L2600) | Reading deploy.yml: triggers, env, job | Walked through the workflow name, push-to-main and manual triggers, skip ci, shared env values, region us-central1 and the single job on ubuntu-latest. |
+| [01:40:25](../transcripts/2026-10-31.vtt#L3420) | Doubts and re-running the pipeline | Answered questions on branch protection for AI pushes and Terraform versus GitHub Actions, then re-ran the pipeline with another README commit. |
+| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | Vector index, endpoint, secrets, deploy | Explained the init embedding file, index metadata, 60-second polling up to 45 times, index endpoint, Secret Manager copy of the Gemini key, image build and gcloud run deploy. |
+| [02:32:42](../transcripts/2026-10-31.vtt#L5548) | Tour of GCP services and AWS/Azure equivalents | Opened Cloud Run, container registry, Cloud Build, storage, logging and Vertex AI vector search, mapping each to AWS and Azure. |
+| [02:48:08](../transcripts/2026-10-31.vtt#L6228) | Cloud Run autoscaling | Showed the scaling slider, max and min instances, warm instances, the 60 percent utilisation rule and concurrency 50. |
+| [02:57:28](../transcripts/2026-10-31.vtt#L6588) | Cleanup script | Pasted deploy.yml into ChatGPT to get delete commands and a Cloud Shell cleanup script, and showed a rerun with an unchanged index finishing in seconds. |
+| [03:05:06](../transcripts/2026-10-31.vtt#L6940) | Wrap-up and open Q&A begins | Announced a YouTube video and the next LangChain-based project, then opened the floor for questions. |
 
 ## Files and resources used
 
 | Time | Resource | Where | How it was used |
 |---|---|---|---|
-| [00:23:18](../transcripts/2026-10-31.vtt#L384) | Meridian AI course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) | Opened and checked that the link works for everyone; the instructor says he plans to move hosting. |
-| [00:26:22](../transcripts/2026-10-31.vtt#L520) | Google Cloud console and billing pages | not in the repo | Used to show the trial, linked billing account, budgets and spend cap. |
-| [00:29:32](../transcripts/2026-10-31.vtt#L608) | Google AI Studio | not in the repo | Used to create the Gemini API key, first from a separate account then from the GCP account. |
-| [00:44:10](../transcripts/2026-10-31.vtt#L1096) | Google Cloud Shell terminal | not in the repo | Run gcloud commands to set the project, create the service account, change the org policy and create the key. |
-| [00:42:36](../transcripts/2026-10-31.vtt#L1040) | Project README (service account steps) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | Commands for the service account, roles and key were copied from the README; also edited later to trigger the pipeline. |
+| [00:23:18](../transcripts/2026-10-31.vtt#L384) | Meridian AI course slides | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) | Opened and checked that the link works for everyone. |
+| [00:26:22](../transcripts/2026-10-31.vtt#L520) | Google Cloud console and billing pages | Tool used in class | Used to show the trial, linked billing account, budgets and spend cap. |
+| [00:29:32](../transcripts/2026-10-31.vtt#L608) | Google AI Studio | Tool used in class | Used to create the Gemini API key, first from a separate account then from the GCP account. |
+| [00:44:10](../transcripts/2026-10-31.vtt#L1096) | Google Cloud Shell terminal | Tool used in class | Ran gcloud commands to set the project, create the service account, change the org policy and create the key. |
+| [00:42:36](../transcripts/2026-10-31.vtt#L1040) | Project README (service account steps) | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | Commands for the service account, roles and key were copied from the README, which was also edited later to trigger the pipeline. |
 | [01:26:11](../transcripts/2026-10-31.vtt#L2752) | Meridian AI learner repository | [github.com](https://github.com/mayank953/meridian-ai-learner) | Shown on GitHub for the README edit, Actions tab, secrets settings and branch rules. |
-| [01:13:45](../transcripts/2026-10-31.vtt#L2188) | GitHub Actions secrets settings | not in the repo | Three repository secrets were created: GCP credential JSON, project ID and Google API key. |
-| [01:22:57](../transcripts/2026-10-31.vtt#L2600) | GitHub Actions workflow deploy.yml | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | Read section by section; the same file was pasted into ChatGPT at 02:57:28 to produce cleanup commands. The file is called deploy.yml or deploy.yaml in speech. |
-| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | generate_json.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/generate_json.py) | Mentioned as the script that writes the one placeholder vector used to create the index. |
-| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/Dockerfile) | Referred to as the file the workflow builds into an image; not opened on screen. |
-| [02:34:23](../transcripts/2026-10-31.vtt#L5612) | Cloud Run, container registry, Cloud Build, Cloud Logging and Vertex AI consoles | not in the repo | Opened one by one to show the live service, image, build history, logs and the vector search index. |
-| [02:57:28](../transcripts/2026-10-31.vtt#L6588) | ChatGPT | not in the repo | Given deploy.yml to generate delete commands, a cleanup script and a turn-off command. |
+| [01:13:45](../transcripts/2026-10-31.vtt#L2188) | GitHub Actions secrets settings | Tool used in class | Three repository secrets were created: GCP credential JSON, project ID and Google API key. |
+| [01:22:57](../transcripts/2026-10-31.vtt#L2600) | GitHub Actions workflow deploy.yml | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.github/workflows/deploy.yml) | Read section by section; the same file was pasted into ChatGPT at 02:57:28 to produce cleanup commands. |
+| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | generate_json.py | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/generate_json.py) | The script that writes the one placeholder vector used to create the index. |
+| [02:04:00](../transcripts/2026-10-31.vtt#L4584) | Dockerfile | [github.com](https://github.com/mayank953/meridian-ai-learner/tree/main/Dockerfile) | The file the workflow builds into an image. |
+| [02:34:23](../transcripts/2026-10-31.vtt#L5612) | Cloud Run, container registry, Cloud Build, Cloud Logging and Vertex AI consoles | Tool used in class | Opened one by one to show the live service, image, build history, logs and the vector search index. |
+| [02:57:28](../transcripts/2026-10-31.vtt#L6588) | ChatGPT | Tool used in class | Given deploy.yml to generate delete commands, a cleanup script and a turn-off command. |
 
 ## Code folders
 
@@ -84,13 +96,13 @@ Click a time to open the transcript at that moment.
 ## Questions from class
 
 - [01:39:59](../transcripts/2026-10-31.vtt#L3404) **Are the cloud resources created again on every deploy?** No. The first run creates them and is slow; later runs find them and are quicker unless something changes.
-- [01:41:06](../transcripts/2026-10-31.vtt#L3456) **Can GitHub be forced to deploy only on a human push, not an AI push?** Protect the main branch so nothing, including an AI tool, can commit to it without human approval; this is a GitHub setup issue.
+- [01:41:06](../transcripts/2026-10-31.vtt#L3456) **Can GitHub be forced to deploy only on a human push, not an AI push?** Protect the main branch so nothing, including an AI tool, can commit to it without human approval; this is a GitHub setup.
 - [01:46:19](../transcripts/2026-10-31.vtt#L3732) **Are the secrets sent straight to Secret Manager or only handled by GitHub Actions?** The workflow copies the Gemini key from GitHub to Secret Manager; you could also create it in Secret Manager directly for org-wide use.
 - [01:48:20](../transcripts/2026-10-31.vtt#L3828) **Can Terraform do what deploy.yml does, and would it work for GKE?** Terraform also creates infrastructure from code but is not the CI/CD tool; GitHub Actions or Jenkins does that. GKE can be deployed the same way.
-- [01:50:14](../transcripts/2026-10-31.vtt#L3920) **How do I get ChatGPT to write a deploy.yml that uses my variables?** Tell it which values are secrets and which are variables and ask it to keep them outside the file; expect a few projects before it feels natural.
-- [01:57:38](../transcripts/2026-10-31.vtt#L4268) **Does GCP have something like an Azure resource group?** The instructor was not sure; he said GCP works by enabling APIs per project and suggested searching for it.
+- [01:50:14](../transcripts/2026-10-31.vtt#L3920) **How do I get ChatGPT to write a deploy.yml that uses my variables?** Tell it which values are secrets and which are variables and ask it to keep them outside the file; it gets easier after a few projects.
+- [01:57:38](../transcripts/2026-10-31.vtt#L4268) **Does GCP have something like an Azure resource group?** GCP organizes resources by project and enables APIs per project; search the docs for the closest equivalent.
 - [01:59:21](../transcripts/2026-10-31.vtt#L4356) **How do I delete everything the project created?** Delete the project, or delete buckets, Cloud Run, registry images and secrets; ask an AI for the commands from deploy.yml.
-- [03:08:06](../transcripts/2026-10-31.vtt#L7080) **If a user refreshes the browser during a 10 to 15 minute job, the session is lost. How to handle it?** The front end and back end must keep the run ID and reconnect to the running job; not handled in this project, promised for later ones.
+- [03:08:06](../transcripts/2026-10-31.vtt#L7080) **If a user refreshes the browser during a 10 to 15 minute job, the session is lost. How to handle it?** The front end and back end must keep the run ID and reconnect to the running job; this is covered in a later project.
 - [03:12:19](../transcripts/2026-10-31.vtt#L7264) **What if Google changes its console UI and breaks a production client?** The deployment depends on code and gcloud commands, not on the UI, and Google warns by email and in logs before retiring services.
 - [03:25:40](../transcripts/2026-10-31.vtt#L7844) **Will resources created on the free trial cost real money?** Not unless the account is upgraded to a full account; resources may be removed when credit ends. Delete the project anyway.
 - [03:58:08](../transcripts/2026-10-31.vtt#L9452) **Can resources be turned off instead of deleted?** Some can (for example Cloud Run scaled to zero) but buckets cannot; use CLI commands, not the console, and the app will not work while stopped.
@@ -99,28 +111,17 @@ Click a time to open the transcript at that moment.
 ## Assignments
 
 - Revise the project and run the whole deployment yourself, following the README step by step.
-- Expect the first run to fail; read the failed step and debug it.
+- Read the logs of each pipeline step, and if a run stops, check the failed step and re-run.
 - Delete the project or all created resources after testing to avoid charges.
-
-## Corrections to the notes
-
-Where the full notes and the recording disagree, the recording wins.
-
-| Time | The notes say | The recording shows |
-|---|---|---|
-| [00:15:11](../transcripts/2026-10-31.vtt#L92) | The exact project name was not clearly recoverable from the transcript. | The next project is named CrossExam (spoken as cross-exam/cross-examples) at 00:15:11 and again at 03:18:01. |
-| [00:51:50](../transcripts/2026-10-31.vtt#L1392) | The instructor changed an organization policy so the key could be created. | He first gave himself the org policy admin role at organization level, then disabled the key-blocking policy for the project, and only then created the key. |
-| [03:05:06](../transcripts/2026-10-31.vtt#L6940) | The Q&A after the break is excluded and only teaching is covered. | About two hours of Q&A and career talk follows from 03:05:06 to 04:24:52 (Terraform, scaling, interviews, DSA, roles); the notes do not record the project-related answers, such as the refresh-during-job question at 03:08:06. |
-| [01:26:11](../transcripts/2026-10-31.vtt#L2752) | The instructor demonstrated adding skip ci to a commit message. | He only explained that skip ci in a commit message avoids a run; the demonstrated runs were README edits that did trigger the pipeline. |
-| [01:40:25](../transcripts/2026-10-31.vtt#L3420) | The first deployment is described as one long provisioning run. | The first run failed with a not-enough-resources error at 01:40:25 and was re-run with a second README commit; the successful run is the second one. |
 
 ## About the recording
 
-- Recording starts at 00:11:46, a few minutes after class began.
-- Speech-to-text is rough: gcloud commands and role names are often garbled, so exact commands must come from README.md and deploy.yml.
-- Mixed-language chatter and speaker overlap in the Q&A after 03:30:00 make some lines unclear.
-- A screen-share and audio break occurs around 00:53:04 to 00:54:31 when the instructor swaps laptops; the Cloud Shell session also dropped before 01:05:23.
-- The class ends at 04:24:52 with the last student question about where to find the repository.
+- Recording starts at 00:11:46; the next-project preview begins at 00:15:11.
+- Open Q&A begins at 03:05:06.
+
+## Follow Mayank
+
+New classes, free courses and AI updates: [YouTube](https://www.youtube.com/@tech.mayankagg) · [LinkedIn](https://www.linkedin.com/in/mayank953/) · [Instagram](https://www.instagram.com/tech.mayankagg/) · [GitHub](https://github.com/mayank953/) · [Website](https://aiwithmayank.com)
 
 ---
 

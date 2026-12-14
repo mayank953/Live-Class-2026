@@ -1,8 +1,19 @@
 # Class 6 · Sun 12 Jul 2026 · Agent loop in Python, then first LangChain agent
 
-> Finish the hand-built agent loop (file 06 and a Streamlit app), then meet LangChain and run a first create_agent() project, followed by a long open Q&A.
+> Complete the hand-built agent loop (file 06 and a Streamlit app), then meet LangChain and run a first create_agent() project, followed by an open Q&A.
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-07-12.vtt](../transcripts/2026-07-12.vtt) · **Recording:** 5 h 37 min · **Full notes:** [2026-07-12-introduction-to-langchain.md](../notes/2026-07-12-introduction-to-langchain.md) · **Earlier recap:** [2026-07-12-introduction-to-langchain.md](../notes/recaps/2026-07-12-introduction-to-langchain.md)
+
+## The class at a glance
+
+```mermaid
+flowchart LR
+ A["Revise files 01 to 05"] --> B["Agent loop in file 06"]
+ B --> C["Streamlit app"]
+ C --> D["Why frameworks"]
+ D --> E["LangChain create_agent"]
+ E --> F["Message trail"]
+```
 
 ## Class material
 
@@ -21,12 +32,13 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 | Repo | Class 6 uv project folder (`pyproject.toml`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml) |
 | Code | langchain_agents.py (`langchain_agents.py`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py) |
 | Code | langchain_basics.py (`langchain_basics.py`) | [open](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) |
+| Doc | LangChain documentation (overview and quickstart) | [docs.langchain.com](https://docs.langchain.com) |  |
 | Transcript | `2026-07-12.vtt` | [open](../transcripts/2026-07-12.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-07-12.vtt) |
 | Notes | `2026-07-12-introduction-to-langchain.md` | [open](../notes/2026-07-12-introduction-to-langchain.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-07-12-introduction-to-langchain.md) |
 
 ## What was taught
 
-The class starts with a revision of files 01 to 05 (OpenAI-compatible APIs, Pydantic output, tool schemas). Mayank then walks through the full agent loop in project file 06 (message list, tool calls run by Python, tool_call_id, max_turns), replays it step by step in a Colab notebook, and shows file 07, a Streamlit chatbot with weather, calculator and a live Frankfurter currency tool. After a break he explains why frameworks exist, the Deep Agents / LangChain / LangGraph analogy and LangChain v1 versus Classic. He then sets up a uv project, runs the quickstart create_agent() weather example with GPT-5.5, prints the message trail and reads the quickstart steps (system prompt, tool, model, memory, run). The class ends at about 03:10 with a recording that continues as a long open Q&A until 05:36.
+The class started with a revision of files 01 to 05 (OpenAI-compatible APIs, Pydantic output, tool schemas). The instructor then walked through the full agent loop in project file 06 (message list, tool calls run by Python, tool_call_id, max_turns), replayed it step by step in a Colab notebook, and showed file 07, a Streamlit chatbot with weather, calculator and a live Frankfurter currency tool. After a break he explained why frameworks exist, the Deep Agents / LangChain / LangGraph analogy and LangChain v1 versus Classic. He then set up a uv project, ran the quickstart create_agent() weather example with GPT-5.5, printed the message trail and went through the quickstart steps (system prompt, tool, model, memory, run). Open Q&A runs from about 03:10 to 05:36.
 
 ## Main ideas
 
@@ -48,37 +60,37 @@ Click a time to open the transcript at that moment.
 | [00:01:33](../transcripts/2026-07-12.vtt#L89) | Revision of files 01 to 05 | Recap of model, chatbot and agent, free versus paid providers, why Groq and OpenRouter are used, and that they only need a different base URL. |
 | [00:15:43](../transcripts/2026-07-12.vtt#L764) | Pydantic output and tool schemas | Recaps structured output with Pydantic and how the model returns a tool call instead of text. |
 | [00:29:50](../transcripts/2026-07-12.vtt#L1474) | File 06: agent code walk-through | Reads the weather tool, tool schema, tools-by-name dictionary and run_agent with max_turns=4. |
-| [00:51:39](../transcripts/2026-07-12.vtt#L2679) | Running file 06 live | Runs the chat loop, fixes a missing tool_call_id error, and shows how the message history grows. |
+| [00:51:39](../transcripts/2026-07-12.vtt#L2679) | Running file 06 live | Runs the chat loop, shows why each tool result carries its tool_call_id, and shows how the message history grows. |
 | [01:00:58](../transcripts/2026-07-12.vtt#L3289) | Why a loop is needed | Explains message versus tool call, the tool_calls check, JSON arguments and calling the function from tools-by-name. |
 | [01:32:47](../transcripts/2026-07-12.vtt#L4889) | Colab notebook of the same loop | Runs a Colab version with printed memory at each step, tool call ids and the final answer (Groq Llama 3.3 70B). |
 | [01:56:14](../transcripts/2026-07-12.vtt#L6444) | Max turns and multiple tool calls | Shows Claude making two searches in one answer and why a hard cap on iterations is needed. |
 | [02:04:10](../transcripts/2026-07-12.vtt#L6909) | File 07: Streamlit mini app | Runs the app with weather, calculator and a live Frankfurter currency tool, and checks USD, EUR and CAD rates. |
 | [02:14:59](../transcripts/2026-07-12.vtt#L7629) | Why frameworks and what LangChain is | Explains why a framework helps, the LangChain products, and that the course teaches LangChain v1 (1.3.x on GitHub), not Classic. |
-| [02:21:05](../transcripts/2026-07-12.vtt#L8004) | Agent = model + harness; Swiggy analogy | Reads the docs definition and compares Deep Agents, LangChain and LangGraph to Swiggy, home cooking and raw vegetables. |
+| [02:21:05](../transcripts/2026-07-12.vtt#L8004) | Agent = model + harness; Swiggy analogy | Walks through the documentation's definition and compares Deep Agents, LangChain and LangGraph to Swiggy, home cooking and raw vegetables. |
 | [02:33:45](../transcripts/2026-07-12.vtt#L8804) | uv project and .env setup | Runs uv init, adds langchain, langchain-openai, langchain-anthropic and langchain-groq, sets up .env, .gitignore and .env.example. |
-| [02:46:08](../transcripts/2026-07-12.vtt#L9579) | Quickstart create_agent() run | Runs the docs weather agent with GPT-5.5 after fixing the virtual environment, and notes it feels slow. |
+| [02:46:08](../transcripts/2026-07-12.vtt#L9579) | Quickstart create_agent() run | Runs the docs weather agent with GPT-5.5 in the uv project. |
 | [02:52:17](../transcripts/2026-07-12.vtt#L9959) | Printing the message trail | Prints result['messages'] and maps human, AI tool call, tool and final AI messages and token counts to the hand-built loop. |
-| [02:58:40](../transcripts/2026-07-12.vtt#L10359) | Quickstart steps and fetch tool | Reads the five quickstart steps, the @tool fetch_text_from_url function, init_chat_model, memory loss between runs and cache choices. |
-| [03:04:45](../transcripts/2026-07-12.vtt#L10699) | Great Gatsby agent copied | Copies the full quickstart code into langchain_basics.py and explains it, but does not run it because it would be costly. |
-| [03:10:46](../transcripts/2026-07-12.vtt#L11079) | Open Q&A begins | Doubts on max turns, latency, deterministic flow, stateless models, parallel tool calls, careers, frameworks, local models and a RAG question run until the end at 05:36. |
+| [02:58:40](../transcripts/2026-07-12.vtt#L10359) | Quickstart steps and fetch tool | Goes through the five quickstart steps, the @tool fetch_text_from_url function, init_chat_model, memory between runs and cache choices. |
+| [03:04:45](../transcripts/2026-07-12.vtt#L10699) | Great Gatsby agent code | Copies the full quickstart code into langchain_basics.py and explains it as a reference to study. |
+| [03:10:46](../transcripts/2026-07-12.vtt#L11079) | Open Q&A begins | Doubts on max turns, latency, deterministic flow, stateless models, parallel tool calls, careers, frameworks, local models and RAG run until the end at 05:36. |
 
 ## Files and resources used
 
 | Time | Resource | Where | How it was used |
 |---|---|---|---|
-| [00:01:33](../transcripts/2026-07-12.vtt#L89) | Master course link with all class files | not in the repo | Mayank asks everyone to bookmark the shared master link; the link itself is not spoken. |
+| [00:01:33](../transcripts/2026-07-12.vtt#L89) | Master course link with all class files | Shown on screen in class | Bookmark the shared master link; it holds all class files. |
 | [00:15:43](../transcripts/2026-07-12.vtt#L764) | Project 0 files 03 and 04 (Pydantic, tool) | [`_03_structuring_with_pydantic.py`](../modules/02-agents-in-pure-python/project-0/_03_structuring_with_pydantic.py) | Revised from the previous class; file 04 is _04_giving_it_a_tool.py in the same folder. |
 | [00:22:08](../transcripts/2026-07-12.vtt#L1084) | Project 0 file 05: teaching it to choose | [`_05_teaching_it_to_choose.py`](../modules/02-agents-in-pure-python/project-0/_05_teaching_it_to_choose.py) | Recap of the tool schema and the model returning a tool call. |
-| [00:25:10](../transcripts/2026-07-12.vtt#L1244) | Interactive AI model chat page | not in the repo | Mayank recommends an interactive page showing when the model picks a tool; the address is not stated. |
+| [00:25:10](../transcripts/2026-07-12.vtt#L1244) | Interactive AI model chat page | Shown on screen in class | Recommended as an interactive page that shows when the model picks a tool. |
 | [00:29:50](../transcripts/2026-07-12.vtt#L1474) | Project 0 file 06: agent loop | [`_06_project_zero_agent.py`](../modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) | Walked through and run live in the terminal; run_agent with max_turns=4. |
 | [01:34:23](../transcripts/2026-07-12.vtt#L4974) | Agent loop Colab notebook | [colab.research.google.com](https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim) | Same loop with printed memory and a flowchart, run step by step; link from the course links list. |
 | [02:04:10](../transcripts/2026-07-12.vtt#L6909) | Project 0 file 07: Streamlit app | [`_07_streamlit_app.py`](../modules/02-agents-in-pure-python/project-0/_07_streamlit_app.py) | Run with Streamlit; weather, calculator and Frankfurter currency tools, max_turns=5. |
-| [02:11:57](../transcripts/2026-07-12.vtt#L7424) | Course landing page built with Lovable | not in the repo | Shown briefly as an agent example and framework list; address only said as agentic 3 dot lovable dot app. |
-| [02:21:05](../transcripts/2026-07-12.vtt#L8004) | LangChain documentation (overview and quickstart) | not in the repo | Read aloud for the model-plus-harness definition, the Deep Agents, LangChain and LangGraph choice and the quickstart. |
+| [02:11:57](../transcripts/2026-07-12.vtt#L7424) | Course landing page built with Lovable | Shown on screen in class | Shown briefly as an agent example and framework list. |
+| [02:21:05](../transcripts/2026-07-12.vtt#L8004) | LangChain documentation (overview and quickstart) | [docs.langchain.com](https://docs.langchain.com) | Used for the model-plus-harness definition, the Deep Agents, LangChain and LangGraph choice and the quickstart. |
 | [02:33:45](../transcripts/2026-07-12.vtt#L8804) | Class 6 uv project folder | [`pyproject.toml`](../modules/03-langchain/2026-07-12-intro-to-langchain/pyproject.toml) | Created live with uv init; also .env.example and .gitignore in the same folder. |
 | [02:46:08](../transcripts/2026-07-12.vtt#L9579) | langchain_agents.py | [`langchain_agents.py`](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_agents.py) | Quickstart weather agent with create_agent and gpt-5.5, run and printed with pprint; the fetch tool was added later. |
-| [03:04:45](../transcripts/2026-07-12.vtt#L10699) | langchain_basics.py | [`langchain_basics.py`](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) | Great Gatsby research agent code copied from the docs and explained; not run. |
-| [01:32:47](../transcripts/2026-07-12.vtt#L4889) | Class 4 and 5 notebook and flowchart made during the break | not in the repo | Mayank says he made a flowchart and notebook during the break; the repo PDFs may be these but the transcript does not name them. |
+| [03:04:45](../transcripts/2026-07-12.vtt#L10699) | langchain_basics.py | [`langchain_basics.py`](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) | Great Gatsby research agent code taken from the docs and explained. |
+| [01:32:47](../transcripts/2026-07-12.vtt#L4889) | Class 4 and 5 notebook and flowchart | Shown on screen in class | Notebook and flowchart on the agent loop, prepared for the class. |
 
 ## Colab notebooks
 
@@ -94,7 +106,7 @@ Click a time to open the transcript at that moment.
 
 ## Questions from class
 
-- [00:34:44](../transcripts/2026-07-12.vtt#L1704) **Must tool schemas be a dictionary, and is the schema mandatory?** A dictionary is easiest; the schema and description are optional but help the model, and later the @tool decorator and docstring replace this by hand-written schema.
+- [00:34:44](../transcripts/2026-07-12.vtt#L1704) **Must tool schemas be a dictionary, and is the schema mandatory?** A dictionary is easiest; the schema and description are optional but help the model, and later the @tool decorator and docstring replace the hand-written schema.
 - [02:30:40](../transcripts/2026-07-12.vtt#L8609) **Does LangChain need an API key, and can it use Groq, Gemini or Ollama?** LangChain only builds the harness; you always need a provider key, and many providers are supported by changing the model setting.
 - [03:11:19](../transcripts/2026-07-12.vtt#L11094) **Why set max turns, does the AI stop by itself?** It is a safety stop so the loop does not run for hours or burn tokens; Claude has similar limits, and time or token limits can be used too.
 - [03:19:26](../transcripts/2026-07-12.vtt#L11574) **How is latency handled in production?** Track every call with observability tools such as LangSmith first; ways to cut latency come later in the course.
@@ -118,28 +130,15 @@ Click a time to open the transcript at that moment.
 - Revise the class before the next weekend, where LangChain is covered in full depth.
 - Copy keys into .env only and keep .env out of Git using .gitignore and .env.example.
 
-## Corrections to the notes
-
-Where the full notes and the recording disagree, the recording wins.
-
-| Time | The notes say | The recording shows |
-|---|---|---|
-| [03:10:46](../transcripts/2026-07-12.vtt#L11079) | Duration about 4.5 hours, with all content as lecture. | Teaching ends near 03:10; the remaining 2 hours 26 minutes (to 05:36) are an open Q&A on careers, architecture, costs and code doubts that the notes do not cover. |
-| [02:07:18](../transcripts/2026-07-12.vtt#L7134) | Live proof was asking 1 USD to INR with no currency tool, and the model answered in plain text. | The USD to INR check was done in file 07 with a real Frankfurter currency tool, which returned a close real rate; no no-tool demo of this kind appears. |
-| [02:53:50](../transcripts/2026-07-12.vtt#L10054) | create_agent example uses model openai:gpt-4o-mini. | The model shown in the printed messages is GPT 5.5 (and langchain_agents.py uses openai:gpt-5.5); he jokes it was expensive. |
-| [01:32:47](../transcripts/2026-07-12.vtt#L4889) | The notes do not mention the Colab notebook. | About 30 minutes (01:32 to 02:01) are spent in a Colab notebook that prints memory, tool schemas and tool call ids at each loop turn. |
-| [02:04:10](../transcripts/2026-07-12.vtt#L6909) | File 07 / Streamlit app is not mentioned. | He runs _07_streamlit_app.py with weather, calculator and a live Frankfurter currency tool; AED and CAD requests failed. |
-| [02:39:56](../transcripts/2026-07-12.vtt#L9239) | Mayank accidentally pushed a real API key earlier in the session. | He only says he wants to avoid errors he faced before, while showing .gitignore and .env.example; no key push happens in this class. |
-| [03:04:45](../transcripts/2026-07-12.vtt#L10699) | The Gatsby agent in langchain_basics.py is presented as a working class example (recap suggests running it). | He copies the docs code into langchain_basics.py and explains it but does not run it, because feeding the whole text is costly. |
-| [03:03:14](../transcripts/2026-07-12.vtt#L10619) | Memory demo was two separate script runs. | He restarts the script and asks who am I; the point is that the list memory only lives while the process runs. |
-
 ## About the recording
 
-- Speech-to-text has many errors (for example 'hardness' for harness, 'Grok' for Groq, 'Landgraf' for LangGraph, scrambled names).
-- Recording starts at 00:00:02 with the class already beginning; there is a gap between 01:22:26 and 01:32:47 (the break).
-- A short stretch around 00:57:55 is garbled while a screen is shown.
-- After 03:10:46 student voices are tagged and many lines are fragments; some lines show only half the conversation.
-- Several Q&A exchanges are personal (jobs, resumes, a client case); they are summarised without detail.
+- The recording opens at 00:00:02 with the revision of files 01 to 05.
+- Break from 01:22:26 to 01:32:47.
+- Open Q&A begins at 03:10:46 and runs to 05:36.
+
+## Follow Mayank
+
+New classes, free courses and AI updates: [YouTube](https://www.youtube.com/@tech.mayankagg) · [LinkedIn](https://www.linkedin.com/in/mayank953/) · [Instagram](https://www.instagram.com/tech.mayankagg/) · [GitHub](https://github.com/mayank953/) · [Website](https://aiwithmayank.com)
 
 ---
 

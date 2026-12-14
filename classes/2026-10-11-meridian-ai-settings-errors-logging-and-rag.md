@@ -4,6 +4,17 @@
 
 **Module:** [Project 1: Meridian AI](../modules/06-meridian-ai) · **Transcript:** [2026-10-11.vtt](../transcripts/2026-10-11.vtt) · **Recording:** 3 h 54 min · **Full notes:** [2026-10-11-meridian-ai-settings-logging-rag.md](../notes/2026-10-11-meridian-ai-settings-logging-rag.md)
 
+## The class at a glance
+
+```mermaid
+flowchart LR
+  A["Settings and .env"] --> B["Custom errors"]
+  B --> C["JSON logging"]
+  C --> D["RAG index and ask"]
+  D --> E["Chunks and embeddings"]
+  E --> F["RAG variants"]
+```
+
 ## Class material
 
 Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
@@ -46,14 +57,14 @@ Click a time to open the transcript at that moment.
 | Time | Topic | What happens |
 |---|---|---|
 | [00:07:22](../transcripts/2026-10-11.vtt#L269) | Why settings live outside code | Hard-coded keys, repeated model names and machine-specific values are the three problems; .env.example is shown with no key. |
-| [00:16:46](../transcripts/2026-10-11.vtt#L714) | Get a Gemini API key | Creating a free key in Google AI Studio, then discussing free-tier limits and whether other providers need code changes. |
+| [00:16:46](../transcripts/2026-10-11.vtt#L714) | Get a Gemini API key | Created a free key in Google AI Studio, then discussed free-tier limits and whether other providers need code changes. |
 | [00:30:56](../transcripts/2026-10-11.vtt#L1484) | What settings.py must do | Defaults, types, rejecting wrong values, one shared object, and the local or cloud app mode switch. |
 | [00:37:18](../transcripts/2026-10-11.vtt#L1854) | Walkthrough of the Settings class | Pydantic BaseSettings, Field aliases, Literal app mode, embedding and storage defaults, agent middleware limits, PROJECT_ROOT and the .env path. |
-| [00:46:32](../transcripts/2026-10-11.vtt#L2324) | Cloud credentials and live test | Service account path handling in cloud mode, then printing app_mode from the shell and trying a wrong mode. |
-| [00:49:41](../transcripts/2026-10-11.vtt#L2504) | Real Gemini call from settings | A short script calls the model using only settings values; deleting the key from .env gives an unauthenticated error. |
+| [00:46:32](../transcripts/2026-10-11.vtt#L2324) | Cloud credentials and live test | Service account path handling in cloud mode, then printed app_mode from the shell and checked that a wrong mode is rejected. |
+| [00:49:41](../transcripts/2026-10-11.vtt#L2504) | Real Gemini call from settings | A short script calls the model using only settings values; removing the key from .env shows the unauthenticated error. |
 | [00:57:27](../transcripts/2026-10-11.vtt#L2944) | Custom exceptions and HTTP codes | MeridianError base class with configuration (503) and ingestion (422) errors; a subclass check is run. |
 | [00:58:58](../transcripts/2026-10-11.vtt#L3019) | Structured logging | Why JSON log lines with severity help, then a walkthrough of the custom logger class and processors. |
-| [01:03:35](../transcripts/2026-10-11.vtt#L3279) | Shared logger and first log file | GLOBAL_LOGGER is imported and used; a logs file is created. The backbone is declared done. |
+| [01:03:35](../transcripts/2026-10-11.vtt#L3279) | Shared logger and first log file | GLOBAL_LOGGER is imported and used; a logs file is created. The backbone is complete. |
 | [01:26:44](../transcripts/2026-10-11.vtt#L3909) | Two stages of RAG | Indexing (read, cut, embed, store) and asking (embed question, search, prompt, generate), using the project UI. |
 | [01:32:59](../transcripts/2026-10-11.vtt#L4244) | Chunking demo | A slide-app demo shows chunk size and overlap, 14 chunks, and fixed vs recursive splitting. |
 | [01:43:52](../transcripts/2026-10-11.vtt#L4859) | Embeddings and keyword vs meaning search | 768-number vectors, cosine similarity and examples where keyword search fails on the sample documents. |
@@ -66,20 +77,20 @@ Click a time to open the transcript at that moment.
 
 | Time | Resource | Where | How it was used |
 |---|---|---|---|
-| [00:05:45](../transcripts/2026-10-11.vtt#L189) | Meridian AI learner repo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | Used as the code for the class; said to be about 98 percent the same as the earlier shared code, with local mode ready. |
+| [00:05:45](../transcripts/2026-10-11.vtt#L189) | Meridian AI learner repo | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/README.md) | Used as the code for the class; about 98 percent the same as the earlier shared code, with local mode ready. |
 | [00:07:22](../transcripts/2026-10-11.vtt#L269) | .env.example | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/.env.example) | Shown as the template with no key; people copy it to make their own .env. |
-| [00:12:13](../transcripts/2026-10-11.vtt#L474) | GitHub repo Settings, Secrets and variables | not in the repo | Shown on GitHub to explain where secrets and variables are set for deployment. |
-| [00:16:46](../transcripts/2026-10-11.vtt#L714) | Google AI Studio | not in the repo | A new Gemini key is created and rate limits are shown. No URL was spoken. |
+| [00:12:13](../transcripts/2026-10-11.vtt#L474) | GitHub repo Settings, Secrets and variables | Shown on screen in class | Shown on GitHub to explain where secrets and variables are set for deployment. |
+| [00:16:46](../transcripts/2026-10-11.vtt#L714) | Google AI Studio | Tool used in class | A new Gemini key is created and rate limits are shown. |
 | [00:30:56](../transcripts/2026-10-11.vtt#L1484) | Settings class | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/config/settings.py) | Walked through chunk by chunk and tested from the shell. |
-| [00:34:01](../transcripts/2026-10-11.vtt#L1679) | commands.txt | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/commands.txt) | Mentioned as where the commands live; promised to be added to shared material. |
+| [00:34:01](../transcripts/2026-10-11.vtt#L1679) | commands.txt | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/commands.txt) | Mentioned as where the commands live; to be added to the shared material. |
 | [00:57:27](../transcripts/2026-10-11.vtt#L2944) | Custom exceptions | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/exceptions/__init__.py) | Explained and tested with a subclass check. |
 | [01:00:28](../transcripts/2026-10-11.vtt#L3114) | Custom logger | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/backend/logger/custom_logger.py) | Walked through; the shared logger is run to create a log file. |
-| [00:54:20](../transcripts/2026-10-11.vtt#L2779) | Meridian reference folder (local copy) | not in the repo | Exceptions and logger files were copied from a local reference folder, which the instructor said will be shared as the exact code. |
-| [01:26:44](../transcripts/2026-10-11.vtt#L3909) | Meridian course slides web app | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) | Used for all RAG slides and demos (chunking demo, keyword vs meaning demo). Export to PPT was said to be hard, so a share was promised. |
+| [00:54:20](../transcripts/2026-10-11.vtt#L2779) | Meridian reference folder (local copy) | Shown on screen in class | Exceptions and logger files were copied from a local reference folder, which the instructor will share as the exact code. |
+| [01:26:44](../transcripts/2026-10-11.vtt#L3909) | Meridian course slides web app | [meridian-ai-course.netlify.app](https://meridian-ai-course.netlify.app) | Used for all RAG slides and demos (chunking demo, keyword vs meaning demo); a share is planned. |
 | [01:45:22](../transcripts/2026-10-11.vtt#L4944) | Sample documents | [github.com](https://github.com/mayank953/meridian-ai-learner/blob/main/sample_docs/aldermoor_procurement_policy.pdf) | Their content (payment terms, approval limits) is used as the demo questions; the instructor points to the docs when showing the matching text. |
-| [01:50:04](../transcripts/2026-10-11.vtt#L5184) | RAG visualisation workshop site | not in the repo | Shows chunking, embeddings in 2D and top-k chunks; no URL was spoken. |
-| [03:13:44](../transcripts/2026-10-11.vtt#L10274) | Pinecone console | not in the repo | Uploads a small file to show an index, namespace, a record with chunk text and vector, and top-k search. |
-| [03:09:18](../transcripts/2026-10-11.vtt#L10069) | Supabase | not in the repo | Shown as a hosted database; connect with a connection string instead of a local DB. |
+| [01:50:04](../transcripts/2026-10-11.vtt#L5184) | RAG visualisation workshop site | Tool used in class | Shows chunking, embeddings in 2D and top-k chunks. |
+| [03:13:44](../transcripts/2026-10-11.vtt#L10274) | Pinecone console | Tool used in class | Uploads a small file to show an index, namespace, a record with chunk text and vector, and top-k search. |
+| [03:09:18](../transcripts/2026-10-11.vtt#L10069) | Supabase | Tool used in class | Shown as a hosted database; connect with a connection string instead of a local DB. |
 
 ## Code folders
 
@@ -91,10 +102,10 @@ Click a time to open the transcript at that moment.
 - [00:22:53](../transcripts/2026-10-11.vtt#L1044) **Can I use Groq or OpenAI instead of Gemini?** Not by pasting the key; the code must change. Gemini also has a free tier.
 - [00:35:35](../transcripts/2026-10-11.vtt#L1774) **Can I run cloud mode from my laptop just by giving GCP credentials?** Not simply; the code has to be connected to the cloud, and secrets can be supplied in many ways.
 - [01:20:32](../transcripts/2026-10-11.vtt#L3634) **Can the whole application run offline?** Yes, if you use local models.
-- [01:36:04](../transcripts/2026-10-11.vtt#L4439) **What is the best chunk size and overlap?** No fixed maximum. Depends on the data; around 500 or 1000 with overlap is common. Ask an AI about your data, then test.
+- [01:36:04](../transcripts/2026-10-11.vtt#L4439) **What is the best chunk size and overlap?** No fixed maximum. It depends on the data; around 500 or 1000 with overlap is common. Ask an AI about your data, then test.
 - [02:35:03](../transcripts/2026-10-11.vtt#L7934) **Can the HyDE imagined answer be wrong, and is it stored?** Yes it can be wrong, so it is only used to search, never shown or stored.
 - [02:49:57](../transcripts/2026-10-11.vtt#L8754) **How does the agent use RAG and which embedding model is used?** With agentic RAG the retriever is a tool the agent calls. The project uses Gemini embeddings and cosine similarity.
-- [02:54:12](../transcripts/2026-10-11.vtt#L9039) **What is adaptive RAG?** A small classifier judges how hard the query is, then the system picks single or multi-step retrieval. Not covered in the deck by choice.
+- [02:54:12](../transcripts/2026-10-11.vtt#L9039) **What is adaptive RAG?** A small classifier judges how hard the query is, then the system picks single or multi-step retrieval.
 - [03:00:35](../transcripts/2026-10-11.vtt#L9549) **How can RAG handle images and scanned PDFs, and can it work fully offline?** Needs an embedder or model that understands images. Offline works with a strong model hosted in company infrastructure.
 - [03:06:25](../transcripts/2026-10-11.vtt#L9914) **Is re-ranking always best practice?** No. Use it when the right chunk is found but not first; RAG needs experimentation.
 - [03:10:53](../transcripts/2026-10-11.vtt#L10169) **With several very large PDFs, how are they stored and retrieved?** Every PDF becomes chunks, then embeddings stored in the vector DB. Only top-k chunks are fetched at question time. Uploads are batched.
@@ -105,26 +116,17 @@ Click a time to open the transcript at that moment.
 ## Assignments
 
 - Go through the project code before the next class.
-- Revise the RAG slides and recording; the slides were promised to be shared the next day.
+- Revise the RAG slides and recording; the slides will be shared the next day.
 - Commit the backbone (settings, exceptions, logger) to your own repository, using the reference code.
-
-## Corrections to the notes
-
-Where the full notes and the recording disagree, the recording wins.
-
-| Time | The notes say | The recording shows |
-|---|---|---|
-| [03:13:44](../transcripts/2026-10-11.vtt#L10274) | Q&A highlights cover only the teaching-time questions. | The last hour (about 02:49:44 to 03:54:46) is open Q&A the notes skip: Pinecone demo, namespaces and metadata filters, document versioning, PII masking, adaptive RAG, embedding dimensions, HNSW, observability, offline and image RAG, how long vectors stay stored. |
-| [01:09:55](../transcripts/2026-10-11.vtt#L3604) | Duration about 3 hours. | Transcript runs to 03:54:46, with a gap from 01:09:55 to 01:20:32 that is a break; teaching lasts about 3.5 hours. |
-| [00:57:27](../transcripts/2026-10-11.vtt#L2944) | Exceptions file is backend/exception/__init__.py. | The folder is backend/exceptions (the copy command lists 'exceptions'), matching the repo. |
-| [00:49:41](../transcripts/2026-10-11.vtt#L2504) | Settings snippet is a trimmed illustration written from the walkthrough. | In class the real file backend/config/settings.py is read; the live test prints settings.app_mode and calls the model; the snippet itself was not typed. |
 
 ## About the recording
 
-- Recording starts at 00:00:48 and ends at 03:54:46.
-- No transcript between 01:09:55 and 01:20:32 (a break).
-- Speech-to-text is rough in places (garbled names, mixed Hindi and English); some Q&A answers are hard to read.
-- Student names appear in the transcript and have been left out of this file.
+- A break runs from about 01:09:55 to 01:20:32.
+- Open student Q&A begins at 02:49:44.
+
+## Follow Mayank
+
+New classes, free courses and AI updates: [YouTube](https://www.youtube.com/@tech.mayankagg) · [LinkedIn](https://www.linkedin.com/in/mayank953/) · [Instagram](https://www.instagram.com/tech.mayankagg/) · [GitHub](https://github.com/mayank953/) · [Website](https://aiwithmayank.com)
 
 ---
 

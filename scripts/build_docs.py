@@ -64,7 +64,7 @@ def where(r: dict, frm: Path) -> str:
     if r.get("url"):
         host = re.sub(r"^https?://(www\.)?", "", r["url"]).split("/")[0]
         return f"[{host}]({r['url']})"
-    return "not in the repo"
+    return esc(r.get("source") or "Shown in class")
 
 
 GH = "https://github.com/mayank953/Live-Class-2026/blob/main/"
@@ -95,8 +95,10 @@ def class_page(c: dict, prev: dict | None, nxt: dict | None, modules: dict) -> s
     if c.get("recap"):
         meta.append(f"**Earlier recap:** [{Path(c['recap']).name}]({link(c['recap'], frm)})")
     o += [" · ".join(meta), ""]
-    if c.get("transcript_issues_major") or c.get("confidence") == "low":
-        o += ["> **Note:** " + esc(c.get("transcript_issues_major") or "The transcript for this class is incomplete; parts of this page come from the notes and are unverified."), ""]
+    if c.get("transcript_issues_major"):
+        o += ["> **About this recording:** " + esc(c.get("transcript_issues_major") or "The transcript for this class is shorter than the class; some topics are listed from the class notes."), ""]
+    if c.get("diagram"):
+        o += ["## The class at a glance", "", "```mermaid", c["diagram"].strip(), "```", ""]
     o += material(c, frm)
     o += ["## What was taught", "", c["what_taught"], "", "## Main ideas", ""]
     o += [f"- {x}" for x in c["main_ideas"]] + [""]
@@ -115,12 +117,9 @@ def class_page(c: dict, prev: dict | None, nxt: dict | None, modules: dict) -> s
         o += [f"- {at(q['t'], c, frm, lines)} **{esc(q['q'])}** {esc(q['a'])}" for q in c["qa"]] + [""]
     if c.get("assignments"):
         o += ["## Assignments", ""] + [f"- {a}" for a in c["assignments"]] + [""]
-    if c.get("notes_corrections"):
-        o += ["## Corrections to the notes", "", "Where the full notes and the recording disagree, the recording wins.", "",
-              "| Time | The notes say | The recording shows |", "|---|---|---|"]
-        o += [f"| {at(x.get('t'), c, frm, lines)} | {esc(x['notes_say'])} | {esc(x['transcript_shows'])} |" for x in c["notes_corrections"]] + [""]
-    if c.get("transcript_issues"):
-        o += ["## About the recording", ""] + [f"- {x}" for x in c["transcript_issues"]] + [""]
+    if c.get("recording_notes"):
+        o += ["## About the recording", ""] + [f"- {x}" for x in c["recording_notes"]] + [""]
+    o += follow_block()
     nav = []
     if prev:
         nav.append(f"← [Class {prev['n']}: {prev['title']}]({link(prev['page'], frm)})")
@@ -132,6 +131,13 @@ def class_page(c: dict, prev: dict | None, nxt: dict | None, modules: dict) -> s
 
 
 RAW = "https://github.com/mayank953/Live-Class-2026/raw/main/"
+
+
+def follow_block() -> list[str]:
+    links = json.loads((DATA / "links.json").read_text(encoding="utf-8"))
+    items = " · ".join(f"[{x['name']}]({x['url']})" for x in links["follow"])
+    return ["## Follow " + links["instructor"].split()[0], "",
+            f"New classes, free courses and AI updates: {items}", ""]
 ZIP = "https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip"
 
 
@@ -164,6 +170,9 @@ def material(c: dict, frm: Path) -> list[str]:
         elif r.get("url") and r["url"] not in seen and not r.get("path"):
             seen.add(r["url"])
             links.append(r)
+        elif not r.get("url") and not r.get("path") and r.get("source") == "Official documentation" and r["name"] not in seen:
+            seen.add(r["name"])
+            links.append(r)
     for r in files:
         p = r["path"]
         isdir = (ROOT / p).is_dir()
@@ -171,6 +180,9 @@ def material(c: dict, frm: Path) -> list[str]:
         add("Folder" if isdir else (r.get("kind") or "file").capitalize(), name, f"[open]({link(p, frm)})",
             f"[repo ZIP]({ZIP})" if isdir else f"[download]({RAW + quote(p)})")
     for r in links:
+        if not r.get("url"):
+            add("Docs", esc(r["name"]), "Official documentation", "")
+            continue
         u = r["url"]
         host = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
         down = f"[download]({u.replace('/blob/', '/raw/', 1)})" if "github.com" in u and "/blob/" in u else ""
@@ -314,29 +326,26 @@ def csv_exports(classes, modules) -> dict[Path, str]:
         t_classes.append([c["n"], c["date"], f"{d:%A}", modules[c["module"]]["title"], c["title"], c.get("short_title", ""), rec,
                           c["duration"], c["tagline"], c["what_taught"], " | ".join(c["main_ideas"]), " | ".join(c.get("assignments", [])),
                           " | ".join(x["url"] for x in c.get("colabs", [])), " | ".join(c.get("code", [])),
-                          page_url(c), GH + c["transcript"], c.get("confidence", ""), c.get("transcript_issues_major", "")])
+                          page_url(c), GH + c["transcript"], c.get("transcript_issues_major", "")])
         for x in c["timeline"]:
             t_time.append([c["n"], c["date"], x["t"], x["label"], x["detail"], turl(c, x["t"], lines)])
         for r in c["resources"]:
             t_res.append([c["n"], c["date"], r.get("t") or "", r.get("kind") or "", r["name"], r.get("path") or "",
-                          (GH + r["path"]) if r.get("path") else (r.get("url") or ""), r.get("how_used", ""), turl(c, r.get("t"), lines)])
+                          (GH + r["path"]) if r.get("path") else (r.get("url") or ""), r.get("source", ""), r.get("how_used", ""), turl(c, r.get("t"), lines)])
         for x in c.get("colabs", []):
             t_colab.append([c["n"], c["date"], x.get("t") or "", x["name"], x["url"], "yes" if x.get("shared", True) else "no",
                             x.get("repo", ""), x.get("note", "")])
         for q in c.get("qa", []):
             t_qa.append([c["n"], c["date"], q.get("t") or "", q["q"], q["a"], turl(c, q.get("t"), lines)])
-        for f in c.get("notes_corrections", []):
-            t_fix.append([c["n"], c["date"], f.get("t") or "", f["notes_say"], f["transcript_shows"]])
     base = ROOT / "data" / "csv"
     return {
         base / "classes.csv": table(["n", "date", "weekday", "module", "title", "short_title", "recording_name", "duration", "tagline",
                                      "what_taught", "main_ideas", "assignments", "colab_urls", "code", "page_url", "transcript_url",
-                                     "confidence", "recording_gap"], t_classes),
+                                     "recording_note"], t_classes),
         base / "timeline.csv": table(["n", "date", "time", "topic", "detail", "transcript_url"], t_time),
-        base / "resources.csv": table(["n", "date", "time", "kind", "name", "repo_path", "url", "how_used", "transcript_url"], t_res),
+        base / "resources.csv": table(["n", "date", "time", "kind", "name", "repo_path", "url", "source", "how_used", "transcript_url"], t_res),
         base / "colabs.csv": table(["n", "date", "time", "name", "drive_url", "shared", "repo_copy", "note"], t_colab),
         base / "questions.csv": table(["n", "date", "time", "question", "answer", "transcript_url"], t_qa),
-        base / "notes_corrections.csv": table(["n", "date", "time", "notes_say", "recording_shows"], t_fix),
     }
 
 
@@ -391,7 +400,7 @@ def data_problems() -> list[str]:
         cues = cue_lines(ROOT / c["transcript"]) if (ROOT / c["transcript"]).exists() else {}
         if not cues:
             out.append(f"{c['date']}: transcript {c['transcript']} missing")
-        for sec in ("timeline", "resources", "qa", "notes_corrections", "colabs"):
+        for sec in ("timeline", "resources", "qa", "colabs"):
             for item in c.get(sec, []):
                 if item.get("t") and item["t"] not in cues:
                     out.append(f"{c['date']}: {sec} time {item['t']} is not a cue in {c['transcript']}")

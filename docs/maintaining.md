@@ -36,11 +36,12 @@ The layout has one rule: **a class is described once, in `data/classes.json`; ev
 | `duration` | Length of the recording |
 | `what_taught`, `main_ideas` | A short paragraph and 5–8 key points |
 | `timeline` | `{t, label, detail}` entries; each `t` links to that line of the transcript |
-| `resources` | `{t, kind, name, path, url, how_used}`: files, notebooks, slides and sites used in class |
+| `resources` | `{t, kind, name, path, url, source, how_used}`: files, notebooks, slides and sites used in class; `source` labels items without a link (for example "Official documentation") |
 | `code` | Folders (or project repo URLs) that hold the class code |
 | `qa`, `assignments` | Notable questions with answers, and homework |
-| `notes_corrections` | Where the long notes and the recording disagree |
-| `transcript_issues`, `confidence` | Gaps in the recording and how complete the page is |
+| `diagram` | A small Mermaid flowchart shown at the top of the class page |
+| `recording_notes` | Short neutral notes: when teaching starts, breaks, when the open Q&A begins |
+| `colabs` | Colab notebooks used, with Drive link, repo copy and time |
 
 ## Do not
 

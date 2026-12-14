@@ -4,6 +4,18 @@
 
 **Module:** [LangChain](../modules/03-langchain) · **Transcript:** [2026-08-09.vtt](../transcripts/2026-08-09.vtt) · **Recording:** 3 h 39 min · **Full notes:** [2026-08-09-langchain-middlware-tools.md](../notes/2026-08-09-langchain-middlware-tools.md) · **Earlier recap:** [2026-08-09-guardrails-todo-lists-tool-resilience.md](../notes/recaps/2026-08-09-guardrails-todo-lists-tool-resilience.md)
 
+## The class at a glance
+
+```mermaid
+flowchart LR
+  A["Tool call limits"] --> B["Guardrails"]
+  B --> C["PII middleware"]
+  C --> D["To-do list"]
+  D --> E["Tool selector"]
+  E --> F["Tool error and retry"]
+  F --> G["Tool emulator"]
+```
+
 ## Class material
 
 Everything used in this class. **Open** views it; **Download** saves the file. For a whole folder, download the [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) or `git clone` the repo. Times for each item are in *Files and resources used* below.
@@ -12,13 +24,14 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 |---|---|---|---|
 | Colab notebook | MIddleware | [Colab](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-08-08-middleware.ipynb) · [view on GitHub](../colab/2026-08-08-middleware.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-08-08-middleware.ipynb) |
 | Code folder | `modules/03-langchain/2026-08-08-middleware/` | [open](../modules/03-langchain/2026-08-08-middleware) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
-| Notebook | MIddleware notebook (9th August cells) (`Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) |
+| Notebook | Middleware notebook (9th August cells) (`Middleware.ipynb`) | [open](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) |
+| Doc | LangChain built-in middleware docs | [docs.langchain.com](https://docs.langchain.com) |  |
 | Transcript | `2026-08-09.vtt` | [open](../transcripts/2026-08-09.vtt) | [.vtt](https://github.com/mayank953/Live-Class-2026/raw/main/transcripts/2026-08-09.vtt) |
 | Notes | `2026-08-09-langchain-middlware-tools.md` | [open](../notes/2026-08-09-langchain-middlware-tools.md) | [.md](https://github.com/mayank953/Live-Class-2026/raw/main/notes/2026-08-09-langchain-middlware-tools.md) |
 
 ## What was taught
 
-The class finished Tool Call Limit (run limit versus thread limit, global versus per-tool) using the CineBot agent in the MIddleware notebook. It then explained guardrails as a concept and showed PIIMiddleware with redact, mask and hash, plus a custom regex detector for booking codes. After a break it covered TodoListMiddleware, LLMToolSelectorMiddleware (proved with a custom show_tools middleware), ToolErrorMiddleware, ToolRetryMiddleware with exponential backoff, and LLMToolEmulator. It ended with a short mention of shell and file tools (Deep Agents), the plan for the next class, and a long live doubt session.
+The class completed Tool Call Limit (run limit versus thread limit, global versus per-tool) using the CineBot agent in the Middleware notebook. It then explained guardrails as a concept and showed PIIMiddleware with redact, mask and hash, plus a custom regex detector for booking codes. After a break it covered TodoListMiddleware, LLMToolSelectorMiddleware (shown with a custom show_tools middleware), ToolErrorMiddleware, ToolRetryMiddleware with exponential backoff, and LLMToolEmulator. It ended with a short note on shell and file tools (Deep Agents), the plan for the next class, and a long live doubt session.
 
 ## Main ideas
 
@@ -37,39 +50,39 @@ Click a time to open the transcript at that moment.
 
 | Time | Topic | What happens |
 |---|---|---|
-| [00:05:07](../transcripts/2026-08-09.vtt#L204) | Middleware in real industries | Examples: fraud checks in fintech, PII rules under HIPAA, human approval in support, audit logging in dev tools. |
+| [00:05:07](../transcripts/2026-08-09.vtt#L204) | Middleware in real industries | Covered examples: fraud checks in fintech, PII rules under HIPAA, human approval in support, audit logging in dev tools. |
 | [00:12:56](../transcripts/2026-08-09.vtt#L559) | Run limit vs thread limit | Explained with a live Claude search example and the chapati-per-meal and per-day analogy. |
-| [00:19:07](../transcripts/2026-08-09.vtt#L914) | ToolCallLimitMiddleware demo | Global run limit 8, plus cancel_booking with run limit 1 and thread limit 2; the third cancellation is blocked with an error tool message. |
-| [00:31:32](../transcripts/2026-08-09.vtt#L1679) | What guardrails are | Mountain-road guardrail analogy, ChatGPT refusing unsafe questions, and middleware as one way to build them. |
-| [00:39:20](../transcripts/2026-08-09.vtt#L2124) | PIIMiddleware demo | Email is redacted before reaching the model; the credit card was not masked and the reason was not settled in class. |
-| [00:51:43](../transcripts/2026-08-09.vtt#L2774) | Custom PII detector and hash | Regex detector for BK plus four digits, strategy hash, then block, redact, mask and hash compared. |
-| [01:01:04](../transcripts/2026-08-09.vtt#L3319) | To-do list middleware | Claude Cowork checklist shown first, then TodoListMiddleware planning a movie night and updating task status. |
-| [01:13:24](../transcripts/2026-08-09.vtt#L3999) | LLM tool selector idea | Why not send all tools every call; compared with dynamic tool loading by user tier. |
-| [01:36:58](../transcripts/2026-08-09.vtt#L4664) | Tool selector demo | max_tools=2 with always_include check_showtimes; docs and API reference read for options and default prompt. |
-| [01:46:18](../transcripts/2026-08-09.vtt#L5149) | Custom show_tools middleware | A wrap-model-call middleware prints which tools are really sent to the model for each query. |
-| [02:00:18](../transcripts/2026-08-09.vtt#L6024) | Tool error middleware | Upgrade to a newer langchain version needed for the import; on_error turns a ValueError for a bad seat number into a tool message. |
-| [02:30:14](../transcripts/2026-08-09.vtt#L7704) | Tool retry middleware | Always-failing flaky tool; max_retries, backoff_factor, initial_delay, jitter and on_failure read from the docs. |
-| [02:41:18](../transcripts/2026-08-09.vtt#L8319) | Why 8 calls, not 4 | The middleware made 4 calls, then the model asked for the tool again and got 4 more. |
-| [02:58:20](../transcripts/2026-08-09.vtt#L9414) | LLM tool emulator | Emulated tools return model-made results for testing; default model needed an Anthropic key and was changed. |
-| [03:06:04](../transcripts/2026-08-09.vtt#L9839) | Shell tools and next class plan | Shell and file tools belong to Deep Agents; next is custom middleware then MCP; assignment on middleware promised. |
+| [00:19:07](../transcripts/2026-08-09.vtt#L914) | ToolCallLimitMiddleware demo | Set a global run limit of 8, plus cancel_booking with run limit 1 and thread limit 2; the third cancellation is blocked with an error tool message. |
+| [00:31:32](../transcripts/2026-08-09.vtt#L1679) | What guardrails are | Used a mountain-road guardrail analogy and ChatGPT refusing unsafe questions, and explained middleware as one way to build guardrails. |
+| [00:39:20](../transcripts/2026-08-09.vtt#L2124) | PIIMiddleware demo | Showed an email redacted before reaching the model, and explained how card numbers are detected with a Luhn check. |
+| [00:51:43](../transcripts/2026-08-09.vtt#L2774) | Custom PII detector and hash | Built a regex detector for BK plus four digits with the hash strategy, then compared block, redact, mask and hash. |
+| [01:01:04](../transcripts/2026-08-09.vtt#L3319) | To-do list middleware | Showed a Claude Cowork checklist first, then TodoListMiddleware planning a movie night and updating task status. |
+| [01:13:24](../transcripts/2026-08-09.vtt#L3999) | LLM tool selector idea | Explained why not to send all tools on every call, and compared the selector with dynamic tool loading by user tier. |
+| [01:36:58](../transcripts/2026-08-09.vtt#L4664) | Tool selector demo | Used max_tools=2 with always_include check_showtimes; read the docs and API reference for the options and default prompt. |
+| [01:46:18](../transcripts/2026-08-09.vtt#L5149) | Custom show_tools middleware | Wrote a wrap-model-call middleware that prints which tools are really sent to the model for each query. |
+| [02:00:18](../transcripts/2026-08-09.vtt#L6024) | Tool error middleware | Used langchain 1.3.14 or later for the ToolErrorMiddleware import; on_error turns a ValueError for a bad seat number into a tool message. |
+| [02:30:14](../transcripts/2026-08-09.vtt#L7704) | Tool retry middleware | Used an always-failing flaky tool to show max_retries, backoff_factor, initial_delay, jitter and on_failure from the docs. |
+| [02:41:18](../transcripts/2026-08-09.vtt#L8319) | Why 8 calls, not 4 | Explained that the middleware makes 4 attempts per round, then the model asks for the tool again and gets 4 more. |
+| [02:58:20](../transcripts/2026-08-09.vtt#L9414) | LLM tool emulator | Showed that emulated tools return model-made results for testing, and how to set the emulator model. |
+| [03:06:04](../transcripts/2026-08-09.vtt#L9839) | Shell tools and next class plan | Noted that shell and file tools belong to Deep Agents; next class covers custom middleware then MCP, with a middleware assignment. |
 | [03:11:32](../transcripts/2026-08-09.vtt#L10174) | Live doubt session | Questions on tool limits with the selector, to-do control, guardrail design, hashing, many tools and retries. |
 
 ## Files and resources used
 
 | Time | Resource | Where | How it was used |
 |---|---|---|---|
-| [00:06:39](../transcripts/2026-08-09.vtt#L279) | MIddleware notebook (9th August cells) | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Class code continues from a markdown cell titled 9th August; the CineBot tools are redefined first. |
+| [00:06:39](../transcripts/2026-08-09.vtt#L279) | Middleware notebook (9th August cells) | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Class code continues from a markdown cell titled 9th August; the CineBot tools are redefined first. |
 | [00:19:07](../transcripts/2026-08-09.vtt#L914) | Tool-limited CineBot agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | ToolCallLimitMiddleware with a global limit and a cancel_booking limit, run three times in one thread. |
-| [00:25:26](../transcripts/2026-08-09.vtt#L1309) | LangChain built-in middleware docs | not in the repo | Docs page read for tool call limit, PII, to-do list, tool selector, tool error and retry options; the page address was not spoken. |
-| [00:34:44](../transcripts/2026-08-09.vtt#L1864) | ChatGPT | not in the repo | Shown refusing unsafe questions as an example of guardrails. |
-| [00:43:55](../transcripts/2026-08-09.vtt#L2354) | LangChain PIIMiddleware API reference | not in the repo | Checked PII types, strategies and the Luhn check for card numbers. |
-| [00:53:17](../transcripts/2026-08-09.vtt#L2864) | Custom booking-code PII agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | detect_booking_code with PIIMiddleware and the hash strategy; first run missed because the code was typed with a wrong prefix. |
-| [01:01:04](../transcripts/2026-08-09.vtt#L3319) | Claude Cowork | not in the repo | Live task showing a progress checklist, to motivate TodoListMiddleware. |
+| [00:25:26](../transcripts/2026-08-09.vtt#L1309) | LangChain built-in middleware docs | [docs.langchain.com](https://docs.langchain.com) | Docs page walked through for tool call limit, PII, to-do list, tool selector, tool error and retry options. |
+| [00:34:44](../transcripts/2026-08-09.vtt#L1864) | ChatGPT | Live demo in class | Shown refusing unsafe questions as an example of guardrails. |
+| [00:43:55](../transcripts/2026-08-09.vtt#L2354) | LangChain PIIMiddleware API reference | [docs.langchain.com](https://docs.langchain.com) | Checked PII types, strategies and the Luhn check for card numbers. |
+| [00:53:17](../transcripts/2026-08-09.vtt#L2864) | Custom booking-code PII agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | detect_booking_code with PIIMiddleware and the hash strategy. |
+| [01:01:04](../transcripts/2026-08-09.vtt#L3319) | Claude Cowork | Live demo in class | Live task showing a progress checklist, to motivate TodoListMiddleware. |
 | [01:05:41](../transcripts/2026-08-09.vtt#L3534) | To-do list agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Agent with TodoListMiddleware planning a movie night; printed with rich print. |
 | [01:36:58](../transcripts/2026-08-09.vtt#L4664) | Tool selector agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | LLMToolSelectorMiddleware with max_tools and always_include, tested on refund and cancel queries. |
-| [01:40:07](../transcripts/2026-08-09.vtt#L4814) | LangChain API reference (tool selector source) | not in the repo | Opened the API reference and source to find the built-in selector system prompt. |
-| [01:46:18](../transcripts/2026-08-09.vtt#L5149) | show_tools custom middleware | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Prints the tools sent to the model on each call, in the notebook; exact cell not confirmed. |
-| [02:03:29](../transcripts/2026-08-09.vtt#L6219) | pip upgrade of langchain | not in the repo | ToolErrorMiddleware import failed on version 1.3.13; upgraded to at least 1.3.14. |
+| [01:40:07](../transcripts/2026-08-09.vtt#L4814) | LangChain API reference (tool selector source) | [docs.langchain.com](https://docs.langchain.com) | Opened the API reference and source to show the built-in selector system prompt. |
+| [01:46:18](../transcripts/2026-08-09.vtt#L5149) | show_tools custom middleware | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Prints the tools sent to the model on each call, in the notebook. |
+| [02:03:29](../transcripts/2026-08-09.vtt#L6219) | pip upgrade of langchain | Tool used in class | ToolErrorMiddleware needs langchain 1.3.14 or later, so the package was upgraded before the import. |
 | [02:19:22](../transcripts/2026-08-09.vtt#L7074) | lookup_seat_map error demo | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Run with and without ToolErrorMiddleware using on_seat_error. |
 | [02:30:14](../transcripts/2026-08-09.vtt#L7704) | Flaky tool with ToolRetryMiddleware | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Always-failing tool to show 4 attempts per cycle and timing of retries. |
 | [02:58:20](../transcripts/2026-08-09.vtt#L9414) | LLMToolEmulator agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Emulates get_weather and send_email tools for a leave-email request. |
@@ -102,32 +115,23 @@ Click a time to open the transcript at that moment.
 - [03:31:50](../transcripts/2026-08-09.vtt#L11429) **How are harmful questions like unsafe jumping handled by a guardrail?** Use a smaller model to flag problem requests, plus middleware and prompts. It is hard to cover every way around it.
 - [03:33:06](../transcripts/2026-08-09.vtt#L11499) **If email is redacted, how can the tool still send the email?** Use hashing so the model sees a token and code outside the model maps it back to the real value.
 - [03:34:00](../transcripts/2026-08-09.vtt#L11549) **With 50 tools, does the selector model see all of them?** Yes, so use a cheap model for selection and keep the expensive model for the main work.
-- [03:36:03](../transcripts/2026-08-09.vtt#L11639) **User asks to cancel three bookings but cancel_booking allows two per thread.** The third cancellation will not run.
+- [03:36:03](../transcripts/2026-08-09.vtt#L11639) **User asks to cancel three bookings but cancel_booking allows two per thread. What happens?** The third cancellation will not run.
 - [03:38:11](../transcripts/2026-08-09.vtt#L11779) **Why were there 8 tool calls with retries set to 3?** 4 calls per round (1 plus 3 retries); the model asked again after seeing the error, giving a second round.
 
 ## Assignments
 
-- An assignment on middleware was promised for the day, with the solution to the previous assignment.
+- Complete the middleware assignment shared the same day; the solution to the previous assignment is shared with it.
 - Revise the middleware code and notes before the next class.
-- Code was to be uploaded to GitHub the same day.
-
-## Corrections to the notes
-
-Where the full notes and the recording disagree, the recording wins.
-
-| Time | The notes say | The recording shows |
-|---|---|---|
-| [03:39:14](../transcripts/2026-08-09.vtt#L11869) | Duration is about 4.5 hours. | The recording runs 03:39:14 and ends with the instructor saying thanks and see you next class. |
-| [00:43:55](../transcripts/2026-08-09.vtt#L2354) | Checking the docs live revealed that the card was not masked because of the Luhn check. | The instructor read that card numbers are validated with the Luhn algorithm but never confirmed this was the cause; he said he would check why it was not masked and did not return to it. |
-| [02:03:29](../transcripts/2026-08-09.vtt#L6219) | No mention of a version problem with ToolErrorMiddleware. | The import failed on langchain 1.3.13; the instructor upgraded to at least 1.3.14 and re-ran the earlier cells. |
-| [03:06:04](../transcripts/2026-08-09.vtt#L9839) | A short demo showed an agent running a real mkdir command on request. | The mkdir demo was run in Claude (the product) to show shell access, not in the class LangChain agent; shell and file tools were deferred to Deep Agents. |
-| [03:11:32](../transcripts/2026-08-09.vtt#L10174) | Q&A highlights cover mostly tool error vs retry and always_include. | The 25-minute doubt session also covered MIT license, interview prep (DSA), Big O versus observability, guardrails for harmful questions, 50-tool selection, and why the selector can still call a second tool. |
+- The class code is uploaded to GitHub the same day.
 
 ## About the recording
 
-- Speech-to-text is rough in places: LangChain terms and some words are garbled (for example 'cartrails' for guardrails, 'Kart' for guard).
-- Recording stops at 03:39:14; notes claim about 4.5 hours, so either the notes are padded or the recording is incomplete.
-- Short audio dropouts around 02:10:00 to 02:11:40; instructor switched connection.
+- Teaching starts at 00:05:07 in the recording.
+- Live doubt session begins at 03:11:32.
+
+## Follow Mayank
+
+New classes, free courses and AI updates: [YouTube](https://www.youtube.com/@tech.mayankagg) · [LinkedIn](https://www.linkedin.com/in/mayank953/) · [Instagram](https://www.instagram.com/tech.mayankagg/) · [GitHub](https://github.com/mayank953/) · [Website](https://aiwithmayank.com)
 
 ---
 

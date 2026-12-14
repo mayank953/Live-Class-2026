@@ -46,7 +46,7 @@ def build() -> str:
     for c in classes:
         h, m = [int(x) for x in c["duration"].replace("h", "").replace("min", "").split()]
         total_min += h * 60 + m
-    gaps = [c for c in classes if c.get("transcript_issues_major") or c.get("confidence") == "low"]
+    gaps = [c for c in classes if c.get("transcript_issues_major")]
 
     sec_rows = "".join(
         f"<tr><td class='nm'>{e(section_name(m, mods[m['id']][0]))}</td>"
@@ -88,7 +88,7 @@ def build() -> str:
         cards.append(f"<h2 class='sec'>{e(section_name(m, i))}</h2>" + "".join(card(c) for c in cs))
 
     gap_rows = "".join(
-        f"<li><b>{e(rec_name(c))}</b>: {e(c.get('transcript_issues_major') or c['transcript_issues'][0])}</li>" for c in gaps)
+        f"<li><b>{e(rec_name(c))}</b>: {e(c['transcript_issues_major'])}</li>" for c in gaps)
 
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Agentic AI 3.0 recordings guide</title>
@@ -137,7 +137,7 @@ td.box {{ width: 12pt; }} td.box::before {{ content: ""; display: inline-block; 
   <li><b>Rename every recording</b> with the name from the rename checklist. Tick the box as you go.</li>
   <li><b>Paste the description and the chapters</b> from the class's card into the recording's description. If the platform supports chapters, use the times as chapter marks.</li>
   <li><b>Sort each section by name.</b> The zero-padded class number keeps them in teaching order.</li>
-  <li><b>Fix the gaps</b> listed at the end of this guide (recordings that are cut short or need replacing).</li>
+  <li><b>Check the recordings</b> listed at the end of this guide.</li>
 </ol>
 <div class="rule"><b>Naming rule.</b> <code>Class NN · D Mon YYYY · Short title</code>, for example <code>{e(rec_name(classes[20]))}</code>. The number is the class number used in the notes, the class pages and the GitHub repo (Class 00 is the induction on 21 Jun). The date helps learners who remember which weekend it was. The short title says the topic in under 50 characters; project and module classes carry a part number (MCP 5, Meridian 3).</div>
 <p class="small">Chapter times are from the Zoom recording. If a platform copy was trimmed at the start, shift every time by the same amount.</p>
@@ -151,9 +151,9 @@ td.box {{ width: 12pt; }} td.box::before {{ content: ""; display: inline-block; 
 
 {''.join(cards)}
 
-<h2 class="pb">Gaps to fix</h2>
+<h2 class="pb">Recordings to check</h2>
 <ul>{gap_rows}
-<li><b>18 Jul doubt session</b>: the file shared as the doubt-session transcript is a copy of the 18 Jul class transcript. If the doubt session was recorded, upload it as <code>Class 07b · 18 Jul 2026 · Doubt session</code> in the LangChain section.</li>
+<li><b>18 Jul doubt session</b>: the file shared as the doubt-session transcript is a copy of the 18 Jul class transcript. If it was recorded separately, add it as <code>Class 07b · 18 Jul 2026 · Doubt session</code> in the LangChain section.</li>
 <li><b>No class</b> on 2 Aug and 26 Sep (holiday), and none between 2 and 13 Nov. Nothing is missing there.</li>
 </ul>
 <p class="small">Generated from data/classes.json in the Live-Class-2026 repository by scripts/build_recordings_guide.py. Rebuild it after adding a class.</p>

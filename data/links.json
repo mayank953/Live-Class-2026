@@ -1,0 +1,10 @@
+{
+  "instructor": "Mayank Aggarwal",
+  "follow": [
+    { "name": "YouTube", "url": "https://www.youtube.com/@tech.mayankagg", "note": "Free courses and weekly AI updates" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mayank953/", "note": "Posts, jobs and announcements" },
+    { "name": "Instagram", "url": "https://www.instagram.com/tech.mayankagg/", "note": "Short AI explainers" },
+    { "name": "GitHub", "url": "https://github.com/mayank953/", "note": "Code for every course and project" },
+    { "name": "Website", "url": "https://aiwithmayank.com", "note": "All courses, notes and learning paths" }
+  ]
+}
