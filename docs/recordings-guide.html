@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Agentic AI 3.0 recordings guide</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 16mm; }
+* { box-sizing: border-box; }
+body { font: 10pt/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #141413; margin: 0; }
+h1 { font-size: 24pt; line-height: 1.1; margin: 0 0 6pt; }
+h2 { font-size: 15pt; margin: 18pt 0 8pt; }
+h2.sec { break-before: page; color: #B5573A; border-bottom: 2px solid #D97757; padding-bottom: 4pt; }
+h3 { font-size: 11.5pt; margin: 2pt 0 6pt; }
+h4 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .04em; color: #5E5D59; margin: 0 0 3pt; }
+.lede { font-size: 11.5pt; color: #3a3935; max-width: 160mm; }
+.figs { display: flex; gap: 10pt; margin: 12pt 0; }
+.figs div { border: 1px solid #E3E0D3; border-radius: 6pt; padding: 6pt 10pt; }
+.figs b { display: block; font-size: 16pt; }
+.steps { padding-left: 16pt; } .steps li { margin-bottom: 4pt; }
+code, .nm { font-family: "SF Mono", Menlo, monospace; font-size: 8.6pt; }
+.rule { background: #FBEBE3; border-radius: 6pt; padding: 8pt 10pt; margin: 8pt 0; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; }
+th, td { border-bottom: 1px solid #E3E0D3; padding: 4pt 5pt; text-align: left; vertical-align: top; }
+th { background: #F0EEE6; font-size: 8pt; }
+td.nw { white-space: nowrap; }
+tr { break-inside: avoid; }
+td.box { width: 12pt; } td.box::before { content: ""; display: inline-block; width: 9pt; height: 9pt; border: 1px solid #5E5D59; border-radius: 2pt; }
+.card { border: 1px solid #E3E0D3; border-radius: 6pt; padding: 8pt 10pt; margin: 0 0 8pt; break-inside: avoid; }
+.meta { color: #5E5D59; font-size: 8.5pt; margin: 0; }
+.two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12pt; }
+.desc { margin: 0 0 4pt; }
+.links { font-size: 7.5pt; color: #5E5D59; word-break: break-all; margin: 0; }
+.ch { list-style: none; padding: 0; margin: 0; font-size: 8.6pt; }
+.ch li { padding: 1pt 0; }
+.t { font-family: Menlo, monospace; font-size: 8pt; color: #B5573A; margin-right: 4pt; }
+.warn { background: #FBEBE3; border-left: 3px solid #D97757; padding: 4pt 8pt; margin: 0 0 6pt; font-size: 8.8pt; }
+.pb { break-before: page; }
+.small { font-size: 8.5pt; color: #5E5D59; }
+</style></head><body>
+
+<h1>Agentic AI 3.0: recordings guide</h1>
+<p class="lede">How to rename and arrange the 44 class recordings so learners can find any class by number, date or topic. Every name, description and chapter list below comes from the class transcripts.</p>
+<div class="figs"><div><b>44</b>recordings</div><div><b>194 h</b>of class time</div><div><b>9</b>sections</div><div><b>21 Jun – 13 Dec 2026</b>first to last class</div></div>
+
+<h2>What to do on the recordings platform</h2>
+<ol class="steps">
+  <li><b>Create one section per module</b> in the order of the table below, using the section names as written. A recording goes in exactly one section.</li>
+  <li><b>Rename every recording</b> with the name from the rename checklist. Tick the box as you go.</li>
+  <li><b>Paste the description and the chapters</b> from the class's card into the recording's description. If the platform supports chapters, use the times as chapter marks.</li>
+  <li><b>Sort each section by name.</b> The zero-padded class number keeps them in teaching order.</li>
+  <li><b>Fix the gaps</b> listed at the end of this guide (recordings that are cut short or need replacing).</li>
+</ol>
+<div class="rule"><b>Naming rule.</b> <code>Class NN · D Mon YYYY · Short title</code>, for example <code>Class 20 · 13 Sep 2026 · MCP 5: connecting hosts, Time Tracker project</code>. The number is the class number used in the notes, the class pages and the GitHub repo (Class 00 is the induction on 21 Jun). The date helps learners who remember which weekend it was. The short title says the topic in under 50 characters; project and module classes carry a part number (MCP 5, Meridian 3).</div>
+<p class="small">Chapter times are from the Zoom recording. If a platform copy was trimmed at the start, shift every time by the same amount.</p>
+
+<h2>Sections</h2>
+<table><thead><tr><th>Section name</th><th>Classes</th><th>What it covers</th></tr></thead><tbody><tr><td class='nm'>00 · Orientation</td><td>1</td><td>What the course covers, how classes run, and the tools and accounts you need.</td></tr><tr><td class='nm'>01 · Python and Pydantic</td><td>3</td><td>Python set-up with uv, the Python you need for agents, calling an AI API, and validating data with Pydantic.</td></tr><tr><td class='nm'>02 · Agents in pure Python</td><td>2</td><td>How an agent works with no framework: the model, memory, tools and the agentic loop, built as Project 0.</td></tr><tr><td class='nm'>03 · LangChain</td><td>10</td><td>Models, messages, structured output, tools, agents, memory, middleware, runtime and human-in-the-loop.</td></tr><tr><td class='nm'>04 · Model Context Protocol (MCP)</td><td>7</td><td>Why MCP exists, its architecture and primitives, the lifecycle and JSON-RPC, building, deploying and calling MCP servers.</td></tr><tr><td class='nm'>05 · MCP in LangChain and multi-agent patterns</td><td>3</td><td>Using MCP servers from LangChain agents, then the main multi-agent patterns: subagents, handoffs, routers and skills.</td></tr><tr><td class='nm'>06 · Project 1: Meridian AI</td><td>7</td><td>An end-to-end audit assistant: settings and logging, RAG, LangChain agents, FastAPI, a React screen, Docker and Google Cloud.</td></tr><tr><td class='nm'>07 · Project 2: CrossExam</td><td>6</td><td>A forward-deployed-engineer build from a client problem to a cloud deployment, one git branch per build step.</td></tr><tr><td class='nm'>08 · LangGraph</td><td>5</td><td>State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph.</td></tr></tbody></table>
+
+<h2>Rename checklist</h2>
+<p class="small">Length is the length of the class transcript. The 19 Jul transcript stops early, so that recording may be longer.</p>
+<table><thead><tr><th></th><th>#</th><th>Date</th><th>Length</th><th>New recording name</th><th>Section</th></tr></thead><tbody><tr><td class='box'></td><td>00</td><td class='nw'>Sun 21 Jun</td><td class='nw'>4 h 54 min</td><td class='nm'>Class 00 · 21 Jun 2026 · Course induction and roadmap</td><td>00 · Orientation</td></tr><tr><td class='box'></td><td>01</td><td class='nw'>Sat 27 Jun</td><td class='nw'>5 h 21 min</td><td class='nm'>Class 01 · 27 Jun 2026 · Python setup with uv and first API call</td><td>01 · Python and Pydantic</td></tr><tr><td class='box'></td><td>02</td><td class='nw'>Sun 28 Jun</td><td class='nw'>5 h 01 min</td><td class='nm'>Class 02 · 28 Jun 2026 · Python refresher and why Pydantic</td><td>01 · Python and Pydantic</td></tr><tr><td class='box'></td><td>03</td><td class='nw'>Sat 04 Jul</td><td class='nw'>4 h 52 min</td><td class='nm'>Class 03 · 4 Jul 2026 · Pydantic deep dive and core AI terms</td><td>01 · Python and Pydantic</td></tr><tr><td class='box'></td><td>04</td><td class='nw'>Sun 05 Jul</td><td class='nw'>4 h 46 min</td><td class='nm'>Class 04 · 5 Jul 2026 · Anatomy of an agent: brain, memory, tools</td><td>02 · Agents in pure Python</td></tr><tr><td class='box'></td><td>05</td><td class='nw'>Sat 11 Jul</td><td class='nw'>5 h 56 min</td><td class='nm'>Class 05 · 11 Jul 2026 · Python: model calls, structured output, tools</td><td>02 · Agents in pure Python</td></tr><tr><td class='box'></td><td>06</td><td class='nw'>Sun 12 Jul</td><td class='nw'>5 h 37 min</td><td class='nm'>Class 06 · 12 Jul 2026 · Agent loop in Python, first LangChain agent</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>07</td><td class='nw'>Sat 18 Jul</td><td class='nw'>5 h 19 min</td><td class='nm'>Class 07 · 18 Jul 2026 · LangChain family, harness and models</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>08</td><td class='nw'>Sun 19 Jul</td><td class='nw'>0 h 42 min</td><td class='nm'>Class 08 · 19 Jul 2026 · LangChain models: parameters and messages</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>09</td><td class='nw'>Sat 25 Jul</td><td class='nw'>5 h 19 min</td><td class='nm'>Class 09 · 25 Jul 2026 · LangChain structured output (CineBot)</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>10</td><td class='nw'>Sun 26 Jul</td><td class='nw'>5 h 18 min</td><td class='nm'>Class 10 · 26 Jul 2026 · LangChain tools (CineBot)</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>11</td><td class='nw'>Sat 01 Aug</td><td class='nw'>5 h 08 min</td><td class='nm'>Class 11 · 1 Aug 2026 · Agents, tool gating and memory (TripMate)</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>12</td><td class='nw'>Sat 08 Aug</td><td class='nw'>5 h 05 min</td><td class='nm'>Class 12 · 8 Aug 2026 · Middleware 1: summarization, HITL, limits</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>13</td><td class='nw'>Sun 09 Aug</td><td class='nw'>3 h 39 min</td><td class='nm'>Class 13 · 9 Aug 2026 · Middleware 2: guardrails, PII, tool retries</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>14</td><td class='nw'>Sun 16 Aug</td><td class='nw'>5 h 17 min</td><td class='nm'>Class 14 · 16 Aug 2026 · Shell tool and custom middleware</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>15</td><td class='nw'>Sat 22 Aug</td><td class='nw'>4 h 40 min</td><td class='nm'>Class 15 · 22 Aug 2026 · Runtime and human-in-the-loop</td><td>03 · LangChain</td></tr><tr><td class='box'></td><td>16</td><td class='nw'>Sun 23 Aug</td><td class='nw'>5 h 23 min</td><td class='nm'>Class 16 · 23 Aug 2026 · MCP 1: why MCP, host, client and server</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>17</td><td class='nw'>Sat 05 Sep</td><td class='nw'>3 h 47 min</td><td class='nm'>Class 17 · 5 Sep 2026 · MCP 2: primitives, lifecycle, JSON-RPC</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>18</td><td class='nw'>Sun 06 Sep</td><td class='nw'>4 h 19 min</td><td class='nm'>Class 18 · 6 Sep 2026 · MCP 3: capability negotiation, AI news project</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>19</td><td class='nw'>Sat 12 Sep</td><td class='nw'>5 h 27 min</td><td class='nm'>Class 19 · 12 Sep 2026 · MCP 4: shutdown, transports, first FastMCP server</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>20</td><td class='nw'>Sun 13 Sep</td><td class='nw'>4 h 57 min</td><td class='nm'>Class 20 · 13 Sep 2026 · MCP 5: connecting hosts, Time Tracker project</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>21</td><td class='nw'>Sat 19 Sep</td><td class='nw'>4 h 59 min</td><td class='nm'>Class 21 · 19 Sep 2026 · MCP 6: deploying the TimeTrack server</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>22</td><td class='nw'>Sun 20 Sep</td><td class='nw'>4 h 21 min</td><td class='nm'>Class 22 · 20 Sep 2026 · MCP 7: legacy vs modern spec, MCP clients</td><td>04 · Model Context Protocol (MCP)</td></tr><tr><td class='box'></td><td>23</td><td class='nw'>Sun 27 Sep</td><td class='nw'>2 h 53 min</td><td class='nm'>Class 23 · 27 Sep 2026 · MCP in LangChain 1: adapter, why multi-agent</td><td>05 · MCP in LangChain and multi-agent patterns</td></tr><tr><td class='box'></td><td>24</td><td class='nw'>Sat 03 Oct</td><td class='nw'>4 h 03 min</td><td class='nm'>Class 24 · 3 Oct 2026 · MCP in LangChain 2: servers, metadata, auth</td><td>05 · MCP in LangChain and multi-agent patterns</td></tr><tr><td class='box'></td><td>25</td><td class='nw'>Sun 04 Oct</td><td class='nw'>4 h 07 min</td><td class='nm'>Class 25 · 4 Oct 2026 · Multi-agent patterns, Meridian AI intro</td><td>05 · MCP in LangChain and multi-agent patterns</td></tr><tr><td class='box'></td><td>26</td><td class='nw'>Sat 10 Oct</td><td class='nw'>4 h 01 min</td><td class='nm'>Class 26 · 10 Oct 2026 · Meridian 1: the problem and project setup</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>27</td><td class='nw'>Sun 11 Oct</td><td class='nw'>3 h 54 min</td><td class='nm'>Class 27 · 11 Oct 2026 · Meridian 2: settings, logging, RAG theory</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>28</td><td class='nw'>Sat 17 Oct</td><td class='nw'>3 h 38 min</td><td class='nm'>Class 28 · 17 Oct 2026 · Meridian 3: RAG backend code</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>29</td><td class='nw'>Sun 18 Oct</td><td class='nw'>4 h 48 min</td><td class='nm'>Class 29 · 18 Oct 2026 · Meridian 4: agents, tools, FastAPI</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>30</td><td class='nw'>Sat 24 Oct</td><td class='nw'>4 h 08 min</td><td class='nm'>Class 30 · 24 Oct 2026 · Meridian 5: API routes, tests, frontend</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>31</td><td class='nw'>Sun 25 Oct</td><td class='nw'>3 h 52 min</td><td class='nm'>Class 31 · 25 Oct 2026 · Meridian 6: Docker and GCP preparation</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>32</td><td class='nw'>Sat 31 Oct</td><td class='nw'>4 h 24 min</td><td class='nm'>Class 32 · 31 Oct 2026 · Meridian 7: deploy to GCP with GitHub Actions</td><td>06 · Project 1: Meridian AI</td></tr><tr><td class='box'></td><td>33</td><td class='nw'>Sun 01 Nov</td><td class='nw'>4 h 11 min</td><td class='nm'>Class 33 · 1 Nov 2026 · CrossExam 1: kickoff and solution map</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>34</td><td class='nw'>Sat 14 Nov</td><td class='nw'>4 h 25 min</td><td class='nm'>Class 34 · 14 Nov 2026 · CrossExam 2: problem framing, Step 0 setup</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>35</td><td class='nw'>Sun 15 Nov</td><td class='nw'>3 h 55 min</td><td class='nm'>Class 35 · 15 Nov 2026 · CrossExam 3: one agent, fingerprint, split</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>36</td><td class='nw'>Sat 21 Nov</td><td class='nw'>3 h 44 min</td><td class='nm'>Class 36 · 21 Nov 2026 · CrossExam 4: validate, group, match, API</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>37</td><td class='nw'>Sun 22 Nov</td><td class='nw'>4 h 16 min</td><td class='nm'>Class 37 · 22 Nov 2026 · CrossExam 5: queues, approval, observability</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>38</td><td class='nw'>Sat 28 Nov</td><td class='nw'>4 h 23 min</td><td class='nm'>Class 38 · 28 Nov 2026 · CrossExam 6: LangSmith and GCP deployment</td><td>07 · Project 2: CrossExam</td></tr><tr><td class='box'></td><td>39</td><td class='nw'>Sun 29 Nov</td><td class='nw'>3 h 52 min</td><td class='nm'>Class 39 · 29 Nov 2026 · CrossExam wrap-up, LangGraph begins</td><td>08 · LangGraph</td></tr><tr><td class='box'></td><td>40</td><td class='nw'>Sat 05 Dec</td><td class='nw'>3 h 37 min</td><td class='nm'>Class 40 · 5 Dec 2026 · LangGraph 1: state, nodes and edges</td><td>08 · LangGraph</td></tr><tr><td class='box'></td><td>41</td><td class='nw'>Sun 06 Dec</td><td class='nw'>3 h 47 min</td><td class='nm'>Class 41 · 6 Dec 2026 · LangGraph 2: help desk graph and tracing</td><td>08 · LangGraph</td></tr><tr><td class='box'></td><td>42</td><td class='nw'>Sat 12 Dec</td><td class='nw'>3 h 55 min</td><td class='nm'>Class 42 · 12 Dec 2026 · LangGraph 3: control flow and reducers</td><td>08 · LangGraph</td></tr><tr><td class='box'></td><td>43</td><td class='nw'>Sun 13 Dec</td><td class='nw'>4 h 00 min</td><td class='nm'>Class 43 · 13 Dec 2026 · LangGraph 4: Send, Command, workflow patterns</td><td>08 · LangGraph</td></tr></tbody></table>
+
+<h2 class='sec'>00 · Orientation</h2>
+<section class="card">
+  <p class="meta">Class 00 · Sunday 21 June 2026 · 4 h 54 min · Section: 00 · Orientation</p>
+  <h3>Class 00 · 21 Jun 2026 · Course induction and roadmap</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A no-code induction session: where the course sits on the learning roadmap, what the curriculum and projects look like, how the platform works, and nearly four hours of student questions. The founder opened with the three learning paths (traditional, modern, advanced), placed Agentic AI 3.0 between modern and advanced, and spoke about schedule, 2-year access, community rules and building a public profile. The mentor then walked through the course overview page and curriculum stages (foundations, frameworks and protocols, cloud and VPS projects, coding agents, extended frameworks, production projects) and demoed two real projects: a document-intelligence RAG app and a multi-agent procurement app on Google Cloud Run. After that he toured the dashboard (feed, workshops, courses, messages) and answered FAQs on 2.0 versus 3.0, tool costs, laptops, prerequisites and the nine projects. After a 10-minute break, an open Q&amp;A ran until about 04:53 with questions on careers, interviews, system design, observability, RAG choices, certifications and what is and is not in the syllabus. No code or notebook was used.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-06-21-course-induction-platform-tour-and-open-q-a.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:10</span> Welcome and joining checks</li><li><span class='t'>00:04:12</span> Three learning paths</li><li><span class='t'>00:07:24</span> Schedule and class rules</li><li><span class='t'>00:13:52</span> Brand building and certificates</li><li><span class='t'>00:20:52</span> Mentor intro and course overview page</li><li><span class='t'>00:27:17</span> Curriculum stages</li><li><span class='t'>00:33:28</span> Project demo: document-intelligence RAG</li><li><span class='t'>00:38:06</span> Project demo: multi-agent system on Cloud Run</li><li><span class='t'>00:45:51</span> How classes and recordings work</li><li><span class='t'>00:52:19</span> Dashboard tour</li><li><span class='t'>01:12:29</span> FAQs: 2.0 vs 3.0, costs, laptop</li><li><span class='t'>01:20:17</span> Prerequisites and project plan</li><li><span class='t'>01:47:27</span> Open Q&amp;A begins</li><li><span class='t'>02:58:27</span> Careers, certifications and enterprise questions</li><li><span class='t'>04:19:23</span> Cost, hallucination, RAG and architecture choices</li><li><span class='t'>04:51:07</span> Post-production KPIs and closing</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>01 · Python and Pydantic</h2>
+<section class="card">
+  <p class="meta">Class 01 · Saturday 27 June 2026 · 5 h 21 min · Section: 01 · Python and Pydantic</p>
+  <h3>Class 01 · 27 Jun 2026 · Python setup with uv and first API call</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">First live class: class rules, a slow walk through installing tools, virtual environments and uv projects, a few Python basics, the idea of an API with a currency demo, then a long open Q&amp;A. The class opened with ground rules, how the shared notes page and repo will be used, and why Git Bash or Windows Terminal is needed on Windows. The instructor then explained Python versions, why VS Code is used instead of notebooks, and virtual environments using a room analogy, with a live uv venv demo and a break. After the break he repeated the white-terminal versus black-terminal idea, ran uv init, showed pyproject.toml, uv.lock and uv add, and then wrote basic Python (variables, print, f-strings, if, a docstring function). He explained APIs with a travel-agent analogy, showed a fake weather lookup, listed OOP topics without teaching them, and built currency.py against the Frankfurter API. From about 03:02 to the end (05:20) the class was an open question-and-answer session, mostly about careers, uv, and course scope.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-06-27-python-setup-uv-virtual-envs-first-api-call.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:05</span> Start and screen check</li><li><span class='t'>00:06:15</span> Class rules</li><li><span class='t'>00:09:22</span> Shared notes page and repo</li><li><span class='t'>00:32:58</span> Terminals and Windows</li><li><span class='t'>00:51:36</span> Packages and virtual environments</li><li><span class='t'>01:08:22</span> uv venv demo</li><li><span class='t'>01:25:12</span> Break</li><li><span class='t'>01:51:59</span> Black vs white terminal</li><li><span class='t'>02:01:06</span> uv init project</li><li><span class='t'>02:18:04</span> uv add, sync and lock</li><li><span class='t'>02:27:26</span> Python basics file</li><li><span class='t'>02:38:10</span> Function with docstring</li><li><span class='t'>02:41:18</span> What an API is</li><li><span class='t'>02:49:02</span> currency.py demo</li><li><span class='t'>02:55:07</span> Wrap-up and course approach</li><li><span class='t'>03:02:59</span> Open Q&amp;A begins</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 02 · Sunday 28 June 2026 · 5 h 01 min · Section: 01 · Python and Pydantic</p>
+  <h3>Class 02 · 28 Jun 2026 · Python refresher and why Pydantic</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A Windows setup demo with Git Bash and uv, a fast refresher of lists, JSON, classes, error handling and decorators, then why Pydantic is needed. The class opened with the recordings site and the Mayank doubt-solver GPT, then a live Windows demo on a fresh Windows 11 machine: install VS Code and Git for Windows, use Git Bash instead of PowerShell, and run uv. Next came a quick refresher using the repo files: variables and f-strings, lists and indexing, JSON and dictionaries, a BankAccount class, @dataclass, try/except/finally and decorators. A real API call (currency) and a fake AI call with user and assistant roles were shown briefly. The last teaching block showed that Python does not enforce types and introduced Pydantic BaseModel, with type checking only (data validation was left for the next class). About 1h35m of open Q&amp;A on careers, tokens, frameworks, deployment and hardware closed the session.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-06-28-windows-fix-up-python-refresher-and-first.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:20:06</span> Recordings site and Mayank GPT</li><li><span class='t'>00:27:48</span> Windows demo: fresh machine</li><li><span class='t'>00:44:39</span> Git Bash, uv and a Windows project</li><li><span class='t'>00:57:14</span> Refresher: variables and f-strings</li><li><span class='t'>01:00:15</span> Lists, indexing, array versus list</li><li><span class='t'>01:07:53</span> JSON, nested JSON and dictionaries</li><li><span class='t'>01:24:55</span> OOP and the BankAccount class</li><li><span class='t'>01:38:48</span> @dataclass and boilerplate</li><li><span class='t'>02:08:47</span> Error handling</li><li><span class='t'>02:18:18</span> Decorators</li><li><span class='t'>02:40:14</span> Real API call with requests</li><li><span class='t'>02:44:57</span> Fake AI call and roles</li><li><span class='t'>03:00:24</span> Why Python needs type safety</li><li><span class='t'>03:08:12</span> Pydantic BaseModel</li><li><span class='t'>03:20:32</span> Roadmap and wrap-up</li><li><span class='t'>03:23:47</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 03 · Saturday 04 July 2026 · 4 h 52 min · Section: 01 · Python and Pydantic</p>
+  <h3>Class 03 · 4 Jul 2026 · Pydantic deep dive and core AI terms</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A live, step-by-step Pydantic session (models, Field, validators, computed fields, nested models) followed by a first look at LLM, token, embedding, context window and parameter, then a long open Q&amp;A. After a short update and a tour of the shared resource page, the class explained why Python needs Pydantic, using a sign-up form and a job-application form as the running examples. It compared a plain class, a dataclass and a Pydantic BaseModel, then covered optional fields and defaults, type coercion, model_dump, Field constraints, EmailStr, SecretStr, field_validator, model_validator, computed_field and nested models. After a break and a revision, it gave a conceptual overview of five AI terms: LLM, tokens, vector embeddings, context window and parameters. The last 1h50m was open Q&amp;A on Pydantic, embeddings, cost, careers and the course.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-04-pydantic-deep-dive-and-five-ai-terms.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:04:52</span> Plan for the two days</li><li><span class='t'>00:11:07</span> Why Pydantic exists</li><li><span class='t'>00:17:16</span> Bad data breaks the system</li><li><span class='t'>00:35:44</span> Install with uv</li><li><span class='t'>00:38:50</span> Plain class vs dataclass vs BaseModel</li><li><span class='t'>00:43:41</span> Optional fields and defaults</li><li><span class='t'>00:51:27</span> Type coercion</li><li><span class='t'>01:00:36</span> Field constraints and Annotated</li><li><span class='t'>01:08:24</span> EmailStr and SecretStr</li><li><span class='t'>01:40:54</span> field_validator for business rules</li><li><span class='t'>01:58:00</span> Field validator limits, then model_validator</li><li><span class='t'>02:19:29</span> computed_field</li><li><span class='t'>02:25:37</span> Nested models</li><li><span class='t'>02:30:15</span> LLM and tokens</li><li><span class='t'>02:44:14</span> Embeddings, context window, parameters</li><li><span class='t'>03:00:55</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>02 · Agents in pure Python</h2>
+<section class="card">
+  <p class="meta">Class 04 · Sunday 05 July 2026 · 4 h 46 min · Section: 02 · Agents in pure Python</p>
+  <h3>Class 04 · 5 Jul 2026 · Anatomy of an agent: brain, memory, tools</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class showed, with chat tools, API calls and a no-code workflow, that an LLM remembers nothing and that an agent is just a brain plus memory plus tools. The class opened with a quick Pydantic recap and then covered the AI terms: next-token prediction, tokens and pricing, vectors and embeddings, context window and parameters. The core lesson was that every LLM call is stateless: the whole chat history is resent each time, shown in Claude, ChatGPT, a 40-token context toy tool, OpenRouter and a direct OpenAI API call in Colab. After a break, web apps (a controlled buffet) were compared with APIs (pay per token). The last teaching block defined an agent as brain plus memory plus tools and demonstrated it step by step in a visual workflow tool (n8n), with no framework code. About an hour and three quarters of open Q&amp;A followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-05-llms-are-stateless-and-the-anatomy-of-an-agent.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:03:26</span> Pydantic recap</li><li><span class='t'>00:14:45</span> Next-token prediction and the tokenizer</li><li><span class='t'>00:19:31</span> Token pricing</li><li><span class='t'>00:25:36</span> Vectors and embeddings</li><li><span class='t'>00:40:57</span> Stateless calls: the 3-message quiz</li><li><span class='t'>00:53:38</span> Claude system prompt and token growth</li><li><span class='t'>01:01:29</span> 40-token context window demo</li><li><span class='t'>01:09:11</span> Parameters</li><li><span class='t'>01:17:00</span> Web versus API</li><li><span class='t'>01:23:14</span> OpenRouter API call in Colab</li><li><span class='t'>01:47:50</span> OpenAI platform and system message</li><li><span class='t'>02:06:14</span> Direct OpenAI call that forgets</li><li><span class='t'>02:12:25</span> What an agent is</li><li><span class='t'>02:24:42</span> Agent anatomy in n8n</li><li><span class='t'>02:55:29</span> Frameworks do the same thing</li><li><span class='t'>02:58:37</span> Open Q&amp;A starts</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 05 · Saturday 11 July 2026 · 5 h 56 min · Section: 02 · Agents in pure Python</p>
+  <h3>Class 05 · 11 Jul 2026 · Python: model calls, structured output, tools</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A pure-Python walk from a mocked chatbot to real API calls, Pydantic output and model-chosen tool calls, ending with a long Q&amp;A. The class opened with a quick revision of model vs chatbot vs agent (system, user and assistant messages, stateless models, knowledge cutoff) using Project 0 file _01. It then replaced the mock with real calls to OpenAI and Groq (files _02), showed the raw response and token usage, and used Pydantic plus a JSON instruction to get structured output (_03). Files _04 and _05 added a mocked weather tool and then tool schemas, so the model returns a tool name and arguments but never runs the tool. The agentic loop in _06 was explained at a high level near the 3 hour mark but not run, and the instructor said the loop would be run next class. The last 2 hours 40 minutes were open Q&amp;A on tool descriptions, context cost, max tokens, temperature, enterprise use cases and careers.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-11-calling-models-structured-output-and-tool.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:15:29</span> Model vs chatbot vs agent</li><li><span class='t'>00:20:11</span> Groq playground and message roles</li><li><span class='t'>00:34:01</span> Knowledge cutoff and no web access</li><li><span class='t'>00:43:13</span> Run _01 with a stub model</li><li><span class='t'>00:49:30</span> Real OpenAI call (_02)</li><li><span class='t'>01:04:58</span> Groq key and base URL</li><li><span class='t'>01:14:08</span> Why structured output (_03)</li><li><span class='t'>01:23:19</span> Run _03: JSON instruction in the prompt</li><li><span class='t'>01:44:57</span> Revision after the break</li><li><span class='t'>02:00:28</span> Mock weather tool (_04)</li><li><span class='t'>02:14:27</span> Tool schema for the model (_05)</li><li><span class='t'>02:28:20</span> Model returns a tool call</li><li><span class='t'>03:03:53</span> Agentic loop explained (_06), not run</li><li><span class='t'>03:11:27</span> Open Q&amp;A on tools and context</li><li><span class='t'>04:28:01</span> Tool-info lookup tool built live</li><li><span class='t'>05:32:03</span> Temperature, auth and cost</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>03 · LangChain</h2>
+<section class="card">
+  <p class="meta">Class 06 · Sunday 12 July 2026 · 5 h 37 min · Section: 03 · LangChain</p>
+  <h3>Class 06 · 12 Jul 2026 · Agent loop in Python, first LangChain agent</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Finish the hand-built agent loop (file 06 and a Streamlit app), then meet LangChain and run a first create_agent() project, followed by a long open Q&amp;A. The class starts with a revision of files 01 to 05 (OpenAI-compatible APIs, Pydantic output, tool schemas). Mayank then walks through the full agent loop in project file 06 (message list, tool calls run by Python, tool_call_id, max_turns), replays it step by step in a Colab notebook, and shows file 07, a Streamlit chatbot with weather, calculator and a live Frankfurter currency tool. After a break he explains why frameworks exist, the Deep Agents / LangChain / LangGraph analogy and LangChain v1 versus Classic. He then sets up a uv project, runs the quickstart create_agent() weather example with GPT-5.5, prints the message trail and reads the quickstart steps (system prompt, tool, model, memory, run). The class ends at about 03:10 with a recording that continues as a long open Q&amp;A until 05:36.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-12-agent-loop-in-python-then-first-langchain-agent.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:01:33</span> Revision of files 01 to 05</li><li><span class='t'>00:15:43</span> Pydantic output and tool schemas</li><li><span class='t'>00:29:50</span> File 06: agent code walk-through</li><li><span class='t'>00:51:39</span> Running file 06 live</li><li><span class='t'>01:00:58</span> Why a loop is needed</li><li><span class='t'>01:32:47</span> Colab notebook of the same loop</li><li><span class='t'>01:56:14</span> Max turns and multiple tool calls</li><li><span class='t'>02:04:10</span> File 07: Streamlit mini app</li><li><span class='t'>02:14:59</span> Why frameworks and what LangChain is</li><li><span class='t'>02:21:05</span> Agent = model + harness; Swiggy analogy</li><li><span class='t'>02:33:45</span> uv project and .env setup</li><li><span class='t'>02:46:08</span> Quickstart create_agent() run</li><li><span class='t'>02:52:17</span> Printing the message trail</li><li><span class='t'>02:58:40</span> Quickstart steps and fetch tool</li><li><span class='t'>03:04:45</span> Great Gatsby agent copied</li><li><span class='t'>03:10:46</span> Open Q&amp;A begins</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 07 · Saturday 18 July 2026 · 5 h 19 min · Section: 03 · LangChain</p>
+  <h3>Class 07 · 18 Jul 2026 · LangChain family, harness and models</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The first LangChain class: what the Lang family is, why a model needs a harness, project setup, and the model layer including OpenRouter. The class opened with the aim of building a strong base in LangChain, then explained the four Lang products (LangGraph, LangChain, Deep Agents, LangSmith) and the idea that an agent is a model plus a harness. It walked through the LangChain timeline from October 2022 to Deep Agents in March 2026. After a break it set up a uv project with a .env file and ran a create_agent sanity check in VS Code and Colab. It then moved to the model layer: init_chat_model, system and human messages, the response object, and why LangChain beats calling each vendor SDK. A long section covered OpenRouter, free versus paid models and open versus closed source. About two hours of student questions followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-18-langchain-family-harness-idea-setup-and-models.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:17:00</span> Aim: a strong base in LangChain</li><li><span class='t'>00:24:45</span> The four Lang offerings</li><li><span class='t'>00:34:34</span> Agent = model + harness</li><li><span class='t'>00:43:47</span> LangChain timeline</li><li><span class='t'>00:53:19</span> Why start with LangChain</li><li><span class='t'>00:56:30</span> Notebooks, Colab and VS Code plan</li><li><span class='t'>01:10:21</span> Project setup with uv</li><li><span class='t'>01:29:08</span> .env, .gitignore and key check</li><li><span class='t'>01:42:59</span> Sanity check, agent parts, key lookup</li><li><span class='t'>01:57:10</span> Calling a model with init_chat_model</li><li><span class='t'>02:01:58</span> System and human messages</li><li><span class='t'>02:18:43</span> Why LangChain over vendor SDKs</li><li><span class='t'>02:26:23</span> What the response contains</li><li><span class='t'>02:37:18</span> OpenRouter, free and paid models</li><li><span class='t'>02:54:37</span> Free router, open and closed source</li><li><span class='t'>03:06:51</span> Student Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 08 · Sunday 19 July 2026 · 0 h 42 min · Section: 03 · LangChain</p>
+  <h3>Class 08 · 19 Jul 2026 · LangChain models: parameters and messages</h3>
+  <p class="warn">The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked.</p>
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A revision of the LangChain family and model setup, then model parameters and the system, human and AI message types. The class opened with file and diagram sharing, then a revision of the LangChain family (LangGraph, LangChain, Deep Agents, LangSmith) and the idea that an agent is a model plus a harness. The instructor recreated an API key in the Colab notebook and re-ran the OpenRouter example, then revisited free and paid models, OpenRouter limits and Groq. He then walked through the basic model parameters (model, api_key, temperature, max_tokens, timeout, max_retries) and the three message types, with a few-shot prompting story, dictionary-style messages and a system message demo in the Claude app. The transcript stops at 00:42:40, while the instructor is starting to explain the metadata on a model response.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-19-langchain-models-parameters-and-message-types.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:01</span> Start and file sharing</li><li><span class='t'>00:03:08</span> Excalidraw diagrams uploaded</li><li><span class='t'>00:08:01</span> Revision of the LangChain family</li><li><span class='t'>00:09:37</span> Is the Claude web app an agent?</li><li><span class='t'>00:11:07</span> Colab and API key setup</li><li><span class='t'>00:15:58</span> Why models are studied in depth</li><li><span class='t'>00:17:30</span> Revision of model initialisation</li><li><span class='t'>00:19:01</span> OpenRouter Hello World with a new key</li><li><span class='t'>00:20:37</span> Free limits, open source, and Groq</li><li><span class='t'>00:22:10</span> ChatGroq and model trade-offs</li><li><span class='t'>00:23:44</span> Model parameters in the docs</li><li><span class='t'>00:26:49</span> AI message and its parts</li><li><span class='t'>00:28:26</span> System, human and AI messages</li><li><span class='t'>00:31:35</span> Few-shot prompting story</li><li><span class='t'>00:34:56</span> Messages as dictionaries and Q&amp;A</li><li><span class='t'>00:39:30</span> System message demo in Claude</li><li><span class='t'>00:41:04</span> Response metadata begins</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 09 · Saturday 25 July 2026 · 5 h 19 min · Section: 03 · LangChain</p>
+  <h3>Class 09 · 25 Jul 2026 · LangChain structured output (CineBot)</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A short revision, then a deep look at structured output, with a movie-booking bot as the running example, followed by a long open Q&amp;A. The class opened with a quick revision of the LangChain family, environment setup, models, messages and tool calling. Then it moved to CineBot, a movie ticket assistant, to show that free-text model replies have no fixed shape. The fix was a Pydantic schema with with_structured_output. The class then covered provider strategy versus tool strategy, why a bare model cannot loop over tools, multiple schemas with Union, and how ToolStrategy sends validation errors back to the model for a retry. Teaching ended at about 2h56m, and the rest was open Q&amp;A on error handling, interviews, careers and project design.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-25-structured-output-in-langchain-cinebot.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:08:56</span> Revision: LangChain family</li><li><span class='t'>00:15:21</span> Revision: env setup and models</li><li><span class='t'>00:21:42</span> Revision: messages and tool calls</li><li><span class='t'>00:32:50</span> CineBot project and setup</li><li><span class='t'>00:40:36</span> Free-text problem demo</li><li><span class='t'>00:46:45</span> BookingRequest with with_structured_output</li><li><span class='t'>00:54:37</span> Docs: two strategies</li><li><span class='t'>01:21:07</span> model.profile and gpt-3.5-turbo</li><li><span class='t'>01:28:43</span> ToolStrategy arguments</li><li><span class='t'>01:39:35</span> Raw model versus agent</li><li><span class='t'>01:49:06</span> Union of schemas</li><li><span class='t'>02:01:36</span> SeatBooking and prompt injection</li><li><span class='t'>02:19:51</span> Why limits matter</li><li><span class='t'>02:44:23</span> handle_errors options</li><li><span class='t'>02:56:53</span> Open Q&amp;A begins</li><li><span class='t'>04:03:56</span> Choosing a strategy per model</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 10 · Sunday 26 July 2026 · 5 h 18 min · Section: 03 · LangChain</p>
+  <h3>Class 10 · 26 Jul 2026 · LangChain tools (CineBot)</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A long session on LangChain tools: how to write them, what the model sees, ToolRuntime and stores, return_direct, and why tools must sometimes be loaded dynamically. The class started from the CineBot movie assistant, which could format answers but could not check live showtimes, and introduced tools as plain Python functions wrapped with @tool. It covered tool name and description overrides, the prebuilt Tavily tool, Pydantic args_schema, the reserved argument names config and runtime, and the point that binding tools to a model only produces a tool-call request. After a break it covered tool types (own, LangChain built-in, provider server-side, JSON schema), ToolRuntime (state, context, store, stream writer, execution info) with a save and recall favourite-genre demo using InMemoryStore, and return_direct with an airline chatbot example. It ended with the problem of dynamic tool loading (many tools, VIP versus normal users, tools found at runtime), left for middleware in the next class, followed by about two hours of student questions.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-07-26-langchain-tools-deep-dive-cinebot-gets-hands.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:12:51</span> CineBot has a brain but no hands</li><li><span class='t'>00:16:06</span> Asking about showtimes without a tool</li><li><span class='t'>00:20:42</span> First @tool: check_showtimes</li><li><span class='t'>00:28:29</span> Overriding name and description</li><li><span class='t'>00:31:41</span> Prebuilt tools and Tavily</li><li><span class='t'>00:38:01</span> Pydantic args_schema</li><li><span class='t'>00:44:11</span> Reserved names config and runtime</li><li><span class='t'>01:04:14</span> Binding versus execution</li><li><span class='t'>01:33:38</span> Kinds of tools</li><li><span class='t'>01:47:29</span> Why not load all tools</li><li><span class='t'>01:53:38</span> ToolRuntime and the mirror analogy</li><li><span class='t'>02:10:37</span> Favourite-genre tool with a store</li><li><span class='t'>02:48:03</span> Agent flow and return_direct</li><li><span class='t'>02:58:54</span> Dynamic tool loading</li><li><span class='t'>03:11:19</span> Class revision and Claude token demo</li><li><span class='t'>03:21:27</span> Student questions</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 11 · Saturday 01 August 2026 · 5 h 08 min · Section: 03 · LangChain</p>
+  <h3>Class 11 · 1 Aug 2026 · Agents, tool gating and memory (TripMate)</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A revision of structured output and tools, then dynamic tool loading with middleware, headless tools, the agentic loop, real tools and checkpointer memory. The class opened with a quick revision of structured output and tools from the student reference notebook. It then posed the VIP-versus-standard tool problem and solved it with dynamic tool loading using a wrap_model_call middleware, including a live bug that was fixed after the break by adding a custom state field. Headless tools and the agentic loop (agent = model + harness) followed. In the second half the instructor built real tools for a TripMate project (Open-Meteo weather, Tavily search, SQLite save/get trip), showed that an agent forgets a name, and fixed it with InMemorySaver and a thread_id. He then added an InMemoryStore for preferences and a context schema for premium gating. The full TripMate run failed and was left as homework. About two hours of open Q&amp;A closed the session.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-01-agents-dynamic-tool-gating-memory-and-tripmate.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:01:32</span> Shared prep material</li><li><span class='t'>00:04:35</span> Revision: structured output</li><li><span class='t'>00:15:43</span> Revision: tools and tool runtime</li><li><span class='t'>00:25:01</span> Why not every tool for every user</li><li><span class='t'>00:31:13</span> Dynamic tool loading</li><li><span class='t'>00:43:48</span> VIP gating middleware code</li><li><span class='t'>00:59:29</span> Live demo of gated agent</li><li><span class='t'>01:19:11</span> Bug fixed: custom state schema</li><li><span class='t'>01:25:19</span> Headless tools</li><li><span class='t'>01:32:56</span> Agentic loop and agent = model + harness</li><li><span class='t'>01:47:01</span> Real tools: weather, search, SQLite</li><li><span class='t'>02:08:33</span> Agent forgets: InMemorySaver and thread_id</li><li><span class='t'>02:31:52</span> TripMate agent with multi-schema output</li><li><span class='t'>02:41:00</span> InMemoryStore and context schema</li><li><span class='t'>03:02:38</span> Full TripMate run fails</li><li><span class='t'>03:11:35</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 12 · Saturday 08 August 2026 · 5 h 05 min · Section: 03 · LangChain</p>
+  <h3>Class 12 · 8 Aug 2026 · Middleware 1: summarization, HITL, limits</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Why agents need middleware, then five built-in middlewares (summarization, human-in-the-loop, model call limit, tool call limit, model fallback) with live CineBot demos, followed by a long open Q&amp;A. The class opened with why developers need more control over an agent and where middleware hooks in (before and after the agent, the model and a tool). It then went through the built-in middlewares as concepts using the LangChain docs: summarization, human-in-the-loop (HITL), model call limit, tool call limit, model fallback and PII detection (redact, mask, custom regex types). After a break, the CineBot tools were defined in a Colab notebook and summarization, HITL (approve and reject, with get_state and Command resume), model call limit (run limit and thread limit) and model fallback were run live. Tool call limit was explained with code but not run. PII was explained but not run. The last two hours were student questions on memory, LangGraph, guardrails, limits in production, RAG and deployment.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-08-langchain-middleware-summarization-hitl-limits.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:17:02</span> Why middleware</li><li><span class='t'>00:26:17</span> Hook points and ADK callbacks</li><li><span class='t'>00:35:50</span> Diagram and the TripMate gap</li><li><span class='t'>00:44:11</span> Summarization middleware idea</li><li><span class='t'>00:49:01</span> Claude Code /compact and options</li><li><span class='t'>00:56:45</span> Human-in-the-loop concept</li><li><span class='t'>01:01:23</span> First HITL demo (send email)</li><li><span class='t'>01:19:00</span> The four decisions and config</li><li><span class='t'>01:28:25</span> Model call limit and tool call limit ideas</li><li><span class='t'>01:55:19</span> Model fallback and PII concepts</li><li><span class='t'>02:11:01</span> CineBot tools and summarization demo</li><li><span class='t'>02:27:56</span> HITL live demo on cancel_booking</li><li><span class='t'>02:52:26</span> Model call limit demo</li><li><span class='t'>03:06:20</span> Model fallback demo</li><li><span class='t'>03:10:57</span> Tool call limit code and wrap-up</li><li><span class='t'>03:17:09</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 13 · Sunday 09 August 2026 · 3 h 39 min · Section: 03 · LangChain</p>
+  <h3>Class 13 · 9 Aug 2026 · Middleware 2: guardrails, PII, tool retries</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The last group of built-in LangChain middlewares: tool call limits, PII guardrails, to-do list, tool selector, tool error, tool retry and tool emulator. The class finished Tool Call Limit (run limit versus thread limit, global versus per-tool) using the CineBot agent in the MIddleware notebook. It then explained guardrails as a concept and showed PIIMiddleware with redact, mask and hash, plus a custom regex detector for booking codes. After a break it covered TodoListMiddleware, LLMToolSelectorMiddleware (proved with a custom show_tools middleware), ToolErrorMiddleware, ToolRetryMiddleware with exponential backoff, and LLMToolEmulator. It ended with a short mention of shell and file tools (Deep Agents), the plan for the next class, and a long live doubt session.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-09-langchain-middleware-guardrails-pii-tool.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:05:07</span> Middleware in real industries</li><li><span class='t'>00:12:56</span> Run limit vs thread limit</li><li><span class='t'>00:19:07</span> ToolCallLimitMiddleware demo</li><li><span class='t'>00:31:32</span> What guardrails are</li><li><span class='t'>00:39:20</span> PIIMiddleware demo</li><li><span class='t'>00:51:43</span> Custom PII detector and hash</li><li><span class='t'>01:01:04</span> To-do list middleware</li><li><span class='t'>01:13:24</span> LLM tool selector idea</li><li><span class='t'>01:36:58</span> Tool selector demo</li><li><span class='t'>01:46:18</span> Custom show_tools middleware</li><li><span class='t'>02:00:18</span> Tool error middleware</li><li><span class='t'>02:30:14</span> Tool retry middleware</li><li><span class='t'>02:41:18</span> Why 8 calls, not 4</li><li><span class='t'>02:58:20</span> LLM tool emulator</li><li><span class='t'>03:06:04</span> Shell tools and next class plan</li><li><span class='t'>03:11:32</span> Live doubt session</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 14 · Sunday 16 August 2026 · 5 h 17 min · Section: 03 · LangChain</p>
+  <h3>Class 14 · 16 Aug 2026 · Shell tool and custom middleware</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Finishes the built-in middleware list with the shell tool, then teaches how to write your own middleware with hooks, decorators, classes and execution order. The class opened with a short recap of the built-in middleware and then covered the last one, ShellToolMiddleware. The instructor built a CineBot shell agent in Colab and had it create folders, write files and scripts, and run them, to show how Claude Code style tools work. After a break he explained why custom middleware is needed, the six hooks (before_agent, before_model, wrap_model_call, after_model, wrap_tool_call, after_agent), and agent state and runtime. He then built live examples: a logging before_model hook, a before_agent/after_agent pair, dynamic model selection with wrap_model_call, and a class-based call counter. He closed with execution order across several middleware (before and wrap in declared order, after in reverse), best practices, and about two hours of student questions.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-16-shell-tool-middleware-and-custom-middleware.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:17:42</span> Why coding agents need a terminal</li><li><span class='t'>00:41:35</span> Building the CineBot shell agent</li><li><span class='t'>00:46:17</span> First shell demos</li><li><span class='t'>00:58:46</span> ChatGPT contrast and message history</li><li><span class='t'>01:03:22</span> Hello_world.py walkthrough</li><li><span class='t'>01:10:56</span> Scripts and a calculator</li><li><span class='t'>01:17:03</span> Danger of host access and Docker policy</li><li><span class='t'>01:45:21</span> Why custom middleware is needed</li><li><span class='t'>01:57:50</span> Hooks, node-style and wrap-style</li><li><span class='t'>02:04:01</span> First custom middleware: log_before_model</li><li><span class='t'>02:19:32</span> before_agent and after_agent DB demo</li><li><span class='t'>02:25:46</span> wrap_model_call and dynamic model selection</li><li><span class='t'>02:44:39</span> Decorator vs class-based middleware</li><li><span class='t'>02:57:07</span> Middleware execution order</li><li><span class='t'>03:10:52</span> Best practices and what comes next</li><li><span class='t'>03:14:34</span> Student Q&amp;A block</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 15 · Saturday 22 August 2026 · 4 h 40 min · Section: 03 · LangChain</p>
+  <h3>Class 15 · 22 Aug 2026 · Runtime and human-in-the-loop</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A deep look at agent runtime (context, store, tool runtime) and at human-in-the-loop interrupts with approve, edit, reject and respond, before the MCP detour. The class opened with the plan for the coming weeks (MCP in depth, then a GCP project, multi-agent, LangGraph). It then revised agent state and explained runtime, its five parts, and how context, the store and ToolRuntime reach tools, node-style hooks and wrap-style hooks, ending with a dynamic prompt and an auth-gate example. After a break it covered HumanInTheLoopMiddleware: an unguarded versus guarded cancel-booking agent, resuming with Command, the four decisions, a conditional interrupt based on refund amount, and an interactive approve/edit/reject loop. The last hour and a half was open student Q&amp;A on assignments, state versus context, middleware order, memory, careers and setup errors.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-22-runtime-and-human-in-the-loop-in-langchain.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:05:42</span> Where the course goes next</li><li><span class='t'>00:19:57</span> What runtime is</li><li><span class='t'>00:29:06</span> The problem and the wristband analogy</li><li><span class='t'>00:33:46</span> context_schema in code</li><li><span class='t'>00:39:08</span> ToolRuntime and the store</li><li><span class='t'>01:03:47</span> Runtime in middleware hooks</li><li><span class='t'>01:14:29</span> Wrap-style hooks and dynamic prompt</li><li><span class='t'>01:36:51</span> Auth gate with server_info</li><li><span class='t'>02:03:29</span> Human-in-the-loop: unguarded cancel</li><li><span class='t'>02:10:38</span> Guarded agent and resume with Command</li><li><span class='t'>02:25:43</span> Reject and respond decisions</li><li><span class='t'>02:35:40</span> Conditional interrupts</li><li><span class='t'>02:52:31</span> Interactive HITL loop</li><li><span class='t'>03:03:15</span> Open Q&amp;A begins</li><li><span class='t'>03:55:50</span> State vs context, middleware order</li><li><span class='t'>04:09:25</span> Token use and long-term memory</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>04 · Model Context Protocol (MCP)</h2>
+<section class="card">
+  <p class="meta">Class 16 · Sunday 23 August 2026 · 5 h 23 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 16 · 23 Aug 2026 · MCP 1: why MCP, host, client and server</h3>
+  <p class="warn">About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook.</p>
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">First MCP class: the story of why MCP was needed, the host-client-server idea, a small local server added to VS Code, and a long live Q&amp;A. After a short revision of state versus context in LangChain runtime, the instructor told the story behind MCP: ChatGPT as a black-box LLM, context, function calling, and why maintaining many wrapped tools does not scale. He then introduced MCP as an open protocol where the provider runs a server of tools (plus resources and prompts), showed the Claude connectors page, named host, client and server, and the two transports (STDIO and Streamable HTTP), and compared before and after MCP. The audio from about 01:32:00 to 03:05:00 is break noise and garbled text, so the primitives teaching and the build of the small warm-up server are missing from the transcript. The rest of the class is a long Q&amp;A in which he adds the local server to VS Code over STDIO, shows the LangChain docs MCP server, explains how the tool list reaches the model, clarifies host versus client with a SIM-card analogy, and shows a role-based tool-listing example.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-08-23-mcp-1-why-mcp-exists-host-client-server-first.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:11:33</span> Revision: state vs context</li><li><span class='t'>00:28:44</span> Story: ChatGPT as a black box</li><li><span class='t'>00:47:33</span> What context means</li><li><span class='t'>00:51:05</span> Function calling and tools</li><li><span class='t'>01:01:24</span> Why function calling did not scale</li><li><span class='t'>01:04:52</span> MCP as the answer</li><li><span class='t'>01:17:10</span> Host, client, server and transports</li><li><span class='t'>01:23:58</span> Before and after MCP</li><li><span class='t'>03:06:28</span> Q&amp;A: servers, names, hosting</li><li><span class='t'>03:17:24</span> LangChain docs MCP server in VS Code</li><li><span class='t'>03:22:48</span> Add local server to VS Code</li><li><span class='t'>03:31:55</span> Tool list and token cost</li><li><span class='t'>03:41:10</span> Host versus client</li><li><span class='t'>04:03:01</span> Claude Desktop custom connector</li><li><span class='t'>04:05:06</span> MCP vs plain APIs</li><li><span class='t'>05:16:12</span> Role-based tool listing</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 17 · Saturday 05 September 2026 · 3 h 47 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 17 · 5 Sep 2026 · MCP 2: primitives, lifecycle, JSON-RPC</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A recap of host, client and server, then the three MCP primitives, the three lifecycle phases, JSON-RPC and the initialization handshake with version negotiation. The class opened with a long recap of why MCP exists and the host, client and server architecture, including why each client has a one-to-one link with a server. It then covered the three primitives (tools, resources, prompts) and their list/call/read/get functions, using the official travel example and a notebook with a small FastMCP server. After a break, the lifecycle (initialization, operation, shutdown) was shown using real Claude Desktop MCP logs and a lifecycle simulator, followed by JSON-RPC 2.0 and why it was chosen over REST. The class ended with the three-step initialization handshake and version negotiation; capability negotiation, operation, shutdown and transports were pushed to the next class. A long student Q&amp;A closed the session.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-05-mcp-primitives-lifecycle-and-json-rpc.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:06:11</span> Recap of why MCP exists</li><li><span class='t'>00:11:09</span> Recap of architecture and early doubts</li><li><span class='t'>00:17:23</span> Client role and JSON-RPC named</li><li><span class='t'>00:25:16</span> Official docs and one-to-one clients</li><li><span class='t'>00:34:29</span> Client and server doubts</li><li><span class='t'>00:42:33</span> Primitives: tools, resources, prompts</li><li><span class='t'>00:53:39</span> Primitive functions</li><li><span class='t'>01:02:55</span> Doubts on resources and prompts</li><li><span class='t'>01:33:58</span> Primitives notebook and real server code</li><li><span class='t'>01:50:08</span> Lifecycle: three phases</li><li><span class='t'>01:57:58</span> Claude Desktop logs</li><li><span class='t'>02:04:14</span> JSON-RPC 2.0 explained</li><li><span class='t'>02:26:18</span> Initialization handshake in three steps</li><li><span class='t'>02:34:04</span> Two-way communication doubts</li><li><span class='t'>02:38:39</span> Version negotiation</li><li><span class='t'>03:00:34</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 18 · Sunday 06 September 2026 · 4 h 19 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 18 · 6 Sep 2026 · MCP 3: capability negotiation, AI news project</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class finished capability negotiation, covered the operation phase (tools/list and tools/call) with live tools, and ended with a no-code AI news project using Claude connectors. After a late start caused by a Zoom update, the instructor recapped the lifecycle and finished capability negotiation: what client and server each declare, and elicitation as a server asking the user through the client. He showed discovery happening live in VS Code (Context7) and in Claude Desktop (Apple Notes), then taught the operation phase as two steps, tools/list and tools/call, with a real list_notes call, errors, and a data-privacy discussion. After a break he used MCPJam to show the full JSON-RPC trace (initialize, tools/list, tools/call) for a two-tool time server, including a legacy-version fallback. The rest was a no-code AI news updater built from Claude connectors (Tavily, Gmail, Google Calendar, Apple Notes, then Alpha Vantage for stock data and a scheduled run), followed by about an hour of one-to-one questions. The shutdown phase was not reached.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-06-mcp-capability-negotiation-operation-phase-and.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:05:21</span> Late start and recap</li><li><span class='t'>00:16:41</span> Capability negotiation</li><li><span class='t'>00:19:46</span> Elicitation and deprecation note</li><li><span class='t'>00:27:50</span> Discovery seen in VS Code and Claude Desktop</li><li><span class='t'>00:46:32</span> Live list_notes call</li><li><span class='t'>00:54:28</span> Privacy of tool results</li><li><span class='t'>01:26:48</span> MCPJam inspector with a time server</li><li><span class='t'>01:37:52</span> Full trace of one request</li><li><span class='t'>01:53:35</span> What is left in MCP, then project brief</li><li><span class='t'>02:09:19</span> Brain and apps mapping</li><li><span class='t'>02:20:16</span> Connecting connectors in Claude</li><li><span class='t'>02:36:04</span> Claude writes the system prompt</li><li><span class='t'>02:56:19</span> Alpha Vantage stock connector and scheduling</li><li><span class='t'>03:31:07</span> Where the model is used in the workflow</li><li><span class='t'>03:43:37</span> Logging gap and version support</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 19 · Saturday 12 September 2026 · 5 h 27 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 19 · 12 Sep 2026 · MCP 4: shutdown, transports, first FastMCP server</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class finished the MCP lifecycle with the shutdown phase, explained STDIO and Streamable HTTP, and built a first RecipeBox server with FastMCP. The class opened with a recap and moved into the shutdown phase, which needed the transport layer explained first. The instructor showed STDIO with a small Python input/print demo, then used MCP Jam to show a STDIO filesystem server and an HTTP Excalidraw server, and covered how each one shuts down. After a break he walked through the interactive lifecycle page and the reasons for JSON-RPC, then moved to practical work. He showed the old low-level recipe server, explained the MCP SDK and FastMCP history, wrote a FastMCP RecipeBox server with three tools, tested it in MCP Inspector (after fixing a port clash), and added a resource and a prompt. The last two hours after the lesson were open student questions.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-12-mcp-shutdown-transports-and-first-fastmcp-server.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:16:02</span> Recap and start of shutdown</li><li><span class='t'>00:20:44</span> Why transport comes first</li><li><span class='t'>00:28:36</span> STDIO demo in a terminal</li><li><span class='t'>00:47:09</span> Streamable HTTP and /mcp</li><li><span class='t'>00:59:22</span> MCP Jam: STDIO filesystem server</li><li><span class='t'>01:14:44</span> Shutdown over STDIO</li><li><span class='t'>01:19:27</span> MCP Jam: Excalidraw HTTP server</li><li><span class='t'>01:30:26</span> Lifecycle done; GCP project preview</li><li><span class='t'>01:49:38</span> Interactive lifecycle revision</li><li><span class='t'>01:55:56</span> Practical start and SDK history</li><li><span class='t'>02:18:09</span> Legacy low-level recipe server</li><li><span class='t'>02:21:21</span> FastMCP RecipeBox server</li><li><span class='t'>02:28:06</span> MCP Inspector and port clash</li><li><span class='t'>02:51:21</span> Resource and prompt</li><li><span class='t'>03:00:40</span> Claude Desktop install announced</li><li><span class='t'>03:11:07</span> Open student questions</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 20 · Sunday 13 September 2026 · 4 h 57 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 20 · 13 Sep 2026 · MCP 5: connecting hosts, Time Tracker project</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A recap of the two ways to connect MCP servers to Claude, then a full Time Tracker app (SQLite, FastAPI, FastMCP) built and tested in MCP Inspector. The class first revised how an MCP server is added to a host: connectors for hosted servers, and the config file (Claude Desktop, VS Code mcp.json) for local ones, including the full-path fix for uv. It then showed that third-party servers such as Gmail and Tavily can run locally through npx or Docker. After a break, it walked through the Time Tracker project (database.py, a FastAPI backend with Swagger, an HTML front end) and explained why MCP is added on top of an existing API. Finally it built an MCP server for it by hand (tools and a prompt), tested it in MCP Inspector, and showed the four-line FastMCP.from_fastapi shortcut. Hosting on FastMCP Cloud (Horizon) was only introduced; the last two hours were open Q&amp;A.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-13-mcp-connecting-servers-to-hosts-time-tracker.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:09:29</span> Agenda for the day</li><li><span class='t'>00:17:31</span> Connectors vs config file</li><li><span class='t'>00:20:44</span> fastmcp install claude-desktop</li><li><span class='t'>00:30:08</span> Reading claude_desktop_config.json</li><li><span class='t'>00:47:24</span> Restart Claude and test tools</li><li><span class='t'>01:09:22</span> Local third-party servers</li><li><span class='t'>01:35:42</span> Project tour and setup</li><li><span class='t'>01:50:00</span> database.py explained with ChatGPT</li><li><span class='t'>01:56:12</span> Running the app, fixing app.js</li><li><span class='t'>02:05:38</span> Building the FastAPI layer</li><li><span class='t'>02:13:11</span> Swagger docs and POST endpoint</li><li><span class='t'>02:22:33</span> Why MCP on top of an API</li><li><span class='t'>02:35:26</span> Hand-written MCP server</li><li><span class='t'>02:40:05</span> Testing in MCP Inspector</li><li><span class='t'>02:54:00</span> Four-line FastMCP.from_fastapi</li><li><span class='t'>03:02:29</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 21 · Saturday 19 September 2026 · 4 h 59 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 21 · 19 Sep 2026 · MCP 6: deploying the TimeTrack server</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A local MCP server is moved to the internet, first on Prefect Horizon and then on Vercel, and the idea of building your own MCP client is introduced. After a short interview-experience talk from a student, the class compared local STDIO and remote HTTP servers and ran the TimeTrack app locally with uvicorn, with the MCP endpoint mounted at /mcp. The instructor called the endpoint by hand with curl (initialize, then tools/list using the session ID). The code was pushed to a new GitHub repo and deployed on Prefect Horizon, along with a small calculator server with no API. Horizon forced a sign-in that can only be removed on a paid plan, so the app was redeployed on Vercel with deployment protection turned off, and anyone in class could connect it to Claude and log entries. The last teaching block explained why an MCP client is needed, how the agent loop works, and the two homework improvements (real database, async). The rest of the session was open questions.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-19-deploying-the-timetrack-mcp-server-horizon-and.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:05</span> Interview experience from a student</li><li><span class='t'>00:09:08</span> Agenda for the day</li><li><span class='t'>00:15:18</span> STDIO vs HTTP comparison</li><li><span class='t'>00:21:40</span> Run the full app with uvicorn</li><li><span class='t'>00:35:56</span> Server-only HTTP command</li><li><span class='t'>00:39:01</span> Calling MCP with curl</li><li><span class='t'>00:46:53</span> Ways to host an MCP server</li><li><span class='t'>00:59:44</span> Steps for remote MCP and GitHub push</li><li><span class='t'>01:15:39</span> Deploy on Horizon</li><li><span class='t'>01:20:25</span> Use the Horizon server from an MCP chat client</li><li><span class='t'>01:59:11</span> Claude connector and Horizon login wall</li><li><span class='t'>02:13:30</span> Move the app to Vercel</li><li><span class='t'>02:22:52</span> Turn off deployment protection</li><li><span class='t'>02:38:29</span> Why you need your own MCP client</li><li><span class='t'>03:01:43</span> Homework ideas and wrap-up</li><li><span class='t'>03:04:19</span> Open questions from students</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 22 · Sunday 20 September 2026 · 4 h 21 min · Section: 04 · Model Context Protocol (MCP)</p>
+  <h3>Class 22 · 20 Sep 2026 · MCP 7: legacy vs modern spec, MCP clients</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The last MCP class: what changed in the 28 July 2026 spec, then a hands-on tour of client code, an agent loop, sampling, elicitation, ping, timeout and progress. The class opened with homework fixes (a hard-coded database path on Vercel, async calls, a hosted database) and the roadmap. The first half explained the legacy MCP model (handshake and session ID) against the modern stateless model, with analogies, using the course&#x27;s legacy-vs-modern site and the spec pages. The second half built clients on the TimeTrack server: a raw SDK client, FastMCP clients over stdio and HTTP, and an Anthropic agent loop drawn on a whiteboard. It then ran demos of sampling (now removed in current FastMCP), elicitation in legacy mode, ping, errors, timeout and progress, and showed how LangChain and other frameworks wrap the same client. About an hour of open Q&amp;A followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-20-legacy-vs-modern-mcp-and-building-mcp-clients.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:06:17</span> Homework fixes and two enhancements</li><li><span class='t'>00:12:26</span> Local database demo</li><li><span class='t'>00:16:58</span> Repo layout and spec versions</li><li><span class='t'>00:21:42</span> Big shift: remember me vs tell me every time</li><li><span class='t'>00:30:50</span> Support call vs ticket; scaling</li><li><span class='t'>00:39:01</span> Asking mid-task and the OTP pattern</li><li><span class='t'>00:49:54</span> Headers, caching, tracing, apps</li><li><span class='t'>00:59:22</span> Gone vs deprecated</li><li><span class='t'>01:07:16</span> Raw client on the TimeTrack server</li><li><span class='t'>01:36:31</span> Five client steps and FastMCP client</li><li><span class='t'>01:49:11</span> Agent loop with Anthropic</li><li><span class='t'>02:04:53</span> Whiteboard of the agentic loop and LangChain adapter</li><li><span class='t'>02:22:10</span> Sampling demo</li><li><span class='t'>02:34:30</span> Elicitation demo</li><li><span class='t'>02:48:21</span> Ping, errors, timeout, progress</li><li><span class='t'>03:05:22</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>05 · MCP in LangChain and multi-agent patterns</h2>
+<section class="card">
+  <p class="meta">Class 23 · Sunday 27 September 2026 · 2 h 53 min · Section: 05 · MCP in LangChain and multi-agent patterns</p>
+  <h3>Class 23 · 27 Sep 2026 · MCP in LangChain 1: adapter, why multi-agent</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">How a LangChain agent gets tools from MCP servers, then why one agent is not enough and what the common multi-agent patterns are. The class returned to LangChain after the long MCP detour and announced a GCP project for next weekend. Mayank explained the LangChain MCP adapter as a translator on top of the FastMCP client, covering one server, several servers, client groups, protocol versions, authentication, per-user credentials and elicitation as a LangGraph interrupt. A live notebook demo failed because of a LangChain version change, so the adapter was taught from the docs and the code shape. After a break he introduced multi-agent systems with no framework, showed context bloat versus a sub-agent using the Agent Flow visualiser on Claude Code, and walked through chain, parallel, router, reactive, hierarchical and planner-executor patterns. The last hour was student questions on sub-agents, routing, context, Agent Flow and interviews.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-09-27-langchain-mcp-adapter-and-why-multi-agent.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:06</span> Back to LangChain</li><li><span class='t'>00:03:10</span> GCP project announced</li><li><span class='t'>00:06:16</span> Notebook set up, agent needs tools</li><li><span class='t'>00:12:25</span> LangChain MCP adapter idea and sample code</li><li><span class='t'>00:20:24</span> Cinema MCP server and live run attempts</li><li><span class='t'>00:33:01</span> Connecting one server, in-memory server, tool adaptation</li><li><span class='t'>00:45:03</span> Fix found after break, results translated</li><li><span class='t'>00:55:48</span> Several servers and client groups</li><li><span class='t'>01:03:40</span> Authentication and OAuth</li><li><span class='t'>01:09:55</span> Per-user authorisation trap</li><li><span class='t'>01:14:45</span> Elicitation as a LangGraph interrupt</li><li><span class='t'>01:25:06</span> Why multi-agent: one agent juggling jobs</li><li><span class='t'>01:31:27</span> Agent Flow demo: context bloat vs sub-agent</li><li><span class='t'>01:42:16</span> Multi-agent patterns</li><li><span class='t'>01:57:05</span> Student Q&amp;A</li><li><span class='t'>02:53:40</span> Close</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 24 · Saturday 03 October 2026 · 4 h 03 min · Section: 05 · MCP in LangChain and multi-agent patterns</p>
+  <h3>Class 24 · 3 Oct 2026 · MCP in LangChain 2: servers, metadata, auth</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A hands-on class connecting a LangChain agent to MCP servers with the new langchain.mcp adapter, then a first look at multi-agent patterns. The class moved from Colab to VS Code and built a LangChain agent on the new beta langchain.mcp adapter, using the local CineBot STDIO server. It covered listing tools, calling them directly and through an agent, how results become ToolMessages, content versus artifact, and the two kinds of errors. It then used tool annotations (destructive hint) to drive human-in-the-loop, showed that server-side elicitation fails on the new protocol, and compared an MCP config with a client group for several servers. After a break and a Udemy and job announcement, it covered authentication (bearer token, OAuth, per-server, per-user), a one-agent three-server demo with Context7 and TimeTrack, and a short tour of multi-agent patterns. About 50 minutes of open Q&amp;A followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-03-mcp-in-langchain-adapter-metadata-servers-auth.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:06:41</span> Plan for the day and VS Code setup</li><li><span class='t'>00:12:53</span> Why VS Code, and the library change</li><li><span class='t'>00:16:13</span> Beta warning and CineBot server</li><li><span class='t'>00:19:26</span> MCP adapter and STDIO transport</li><li><span class='t'>00:29:13</span> Connection closed error fixed</li><li><span class='t'>00:33:53</span> Direct tool call, then through an agent</li><li><span class='t'>00:47:58</span> Recap and content blocks</li><li><span class='t'>00:55:42</span> Structured output: content vs artifact</li><li><span class='t'>01:08:02</span> Error handling</li><li><span class='t'>01:20:15</span> Tool annotations and human-in-the-loop</li><li><span class='t'>01:47:51</span> After break: Udemy courses and job openings</li><li><span class='t'>02:00:23</span> Elicitation fails on the new protocol</li><li><span class='t'>02:03:26</span> Multiple servers: config vs client group</li><li><span class='t'>02:16:00</span> Authentication</li><li><span class='t'>02:33:16</span> langchain.mcp vs langchain-mcp-adapters</li><li><span class='t'>02:39:23</span> Mini project: one agent, three servers</li><li><span class='t'>02:54:40</span> Multi-agent patterns tour</li><li><span class='t'>03:12:24</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 25 · Sunday 04 October 2026 · 4 h 07 min · Section: 05 · MCP in LangChain and multi-agent patterns</p>
+  <h3>Class 25 · 4 Oct 2026 · Multi-agent patterns, Meridian AI intro</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A long, in-depth walk through subagents, handoffs, skills and routers in LangChain v1, followed by the first look at the Meridian AI project and a long open Q&amp;A. The class opened with why one agent stops being enough and named the five LangChain patterns: subagents, handoffs, skills, router and custom workflow. It compared them on distributed development, parallelism, multi-hop work and direct user contact, then on call count with a buy-coffee example. Each pattern was then run or read in code: a cinema booking supervisor with two specialist subagents, a three-step warranty customer-support handoff built on state, middleware and a checkpointer, a refund-policy skill loaded by a tool and then by middleware, and the docs GitHub/Notion/Slack router built on LangGraph. The last part introduced the Meridian AI project (problem, architecture, code tour, GCP free tier), and the rest of the session was open Q&amp;A on career, projects and course scope.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-04-multi-agent-patterns-in-langchain-then-meridian.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:06:45</span> Why multi-agent</li><li><span class='t'>00:13:16</span> Five patterns introduced</li><li><span class='t'>00:30:30</span> Choosing a pattern</li><li><span class='t'>00:38:04</span> Performance comparison</li><li><span class='t'>00:46:11</span> Subagent code: booking specialist</li><li><span class='t'>00:54:06</span> Print-statement walkthrough</li><li><span class='t'>01:06:32</span> Second specialist and prompt steering</li><li><span class='t'>01:20:55</span> Handoff the LangChain way</li><li><span class='t'>01:25:46</span> Customer-support handoff from the docs</li><li><span class='t'>01:55:30</span> Model per step and is it a handoff</li><li><span class='t'>02:08:35</span> Skills as a tool</li><li><span class='t'>02:19:27</span> Skills as middleware</li><li><span class='t'>02:42:16</span> Router pattern</li><li><span class='t'>02:56:16</span> Meridian AI project overview</li><li><span class='t'>03:05:46</span> Meridian problem and stack</li><li><span class='t'>03:19:10</span> Open Q&amp;A to the end</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>06 · Project 1: Meridian AI</h2>
+<section class="card">
+  <p class="meta">Class 26 · Saturday 10 October 2026 · 4 h 01 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 26 · 10 Oct 2026 · Meridian 1: the problem and project setup</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The first project class: understand the company and its problem, view it as an AI engineer and as an FDE, then set up an empty project with uv, Git and a backend folder skeleton. The class opened with a slide deck on a fictional German machine builder, its four-department purchase checks, and why a plain chatbot or reminder emails do not fix it. It then showed the two features of Meridian AI (a document Q&amp;A helper and a procurement audit helper), what the system does not do, and the stack. Two long sections followed on how an AI engineer and a forward deployed engineer would each approach the same project. After a break, the instructor set up a project from an empty folder: Git basics, uv, requirements files, pinned versions, .env and .gitignore, pyproject.toml and uv.lock, and a one-file-one-job backend skeleton with a first commit. The last hour was open student questions on interviews, versions, OCR, tables, and architecture choices.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-10-meridian-ai-the-problem-two-role-lenses-project.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:03:20</span> Slides opened, plan to Diwali</li><li><span class='t'>00:06:34</span> Two lenses: AI engineer and FDE</li><li><span class='t'>00:14:40</span> The company and its purchases</li><li><span class='t'>00:17:40</span> Live app demo</li><li><span class='t'>00:20:48</span> Four checks and the people involved</li><li><span class='t'>00:31:43</span> Why the problem is bigger than it looks</li><li><span class='t'>00:44:06</span> Two helpers, one application</li><li><span class='t'>00:50:22</span> Scope and real client example</li><li><span class='t'>01:15:59</span> AI engineer view</li><li><span class='t'>01:31:47</span> FDE view</li><li><span class='t'>01:58:24</span> Project setup starts</li><li><span class='t'>02:11:06</span> uv init and front end versus back end</li><li><span class='t'>02:20:18</span> Requirements files and pinned versions</li><li><span class='t'>02:46:58</span> pyproject.toml, uv.lock and uv run</li><li><span class='t'>02:56:03</span> Backend map and skeleton</li><li><span class='t'>03:08:27</span> Open student questions</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 27 · Sunday 11 October 2026 · 3 h 54 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 27 · 11 Oct 2026 · Meridian 2: settings, logging, RAG theory</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The Meridian backbone (settings, custom errors, JSON logs) is built, then RAG is taught in depth with demos and a tour of RAG variants. The class starts with why config lives outside code: .env, .env.example, app mode (local or cloud) and how to get a Gemini key from Google AI Studio. It then walks through backend/config/settings.py, tests it live, and makes a real Gemini call from settings. Next it copies in the exceptions and logger files and explains custom errors with HTTP codes and structured JSON logs. After a break the rest is RAG: the index and ask stages, chunking, embeddings, keyword vs meaning search, a vector visualisation site, the prompt, common failures, and a long tour of RAG variants (multi-query, HyDE, re-ranking, MMR, corrective, agentic, graph, multimodal). The last hour is student questions on chunk size, metadata, vector DBs, namespaces and updating documents.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-11-meridian-ai-settings-errors-logging-and-rag.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:07:22</span> Why settings live outside code</li><li><span class='t'>00:16:46</span> Get a Gemini API key</li><li><span class='t'>00:30:56</span> What settings.py must do</li><li><span class='t'>00:37:18</span> Walkthrough of the Settings class</li><li><span class='t'>00:46:32</span> Cloud credentials and live test</li><li><span class='t'>00:49:41</span> Real Gemini call from settings</li><li><span class='t'>00:57:27</span> Custom exceptions and HTTP codes</li><li><span class='t'>00:58:58</span> Structured logging</li><li><span class='t'>01:03:35</span> Shared logger and first log file</li><li><span class='t'>01:26:44</span> Two stages of RAG</li><li><span class='t'>01:32:59</span> Chunking demo</li><li><span class='t'>01:43:52</span> Embeddings and keyword vs meaning search</li><li><span class='t'>01:50:04</span> Vector visualisation site</li><li><span class='t'>02:07:01</span> When RAG goes wrong</li><li><span class='t'>02:19:23</span> RAG variants tour</li><li><span class='t'>02:49:44</span> Student Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 28 · Saturday 17 October 2026 · 3 h 38 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 28 · 17 Oct 2026 · Meridian 3: RAG backend code</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A walk through the Meridian AI RAG backend: LLM, embeddings, vector store, document store, ingestion and three retrieval strategies, each run locally. The class opened with a learner sharing how one in-depth project helped him get a fresher job. It then went through the course slides on the eight RAG steps and how to choose tools, with Meridian&#x27;s local and cloud choices. The rest was live code in the Meridian backend, one file at a time, each with a small try_ script: llm.py, embeddings.py, the Chroma vector store, the document store, chunking and stable chunk IDs, ingestion, and retrieval with similarity, multi-query and contextual strategies. The class ended with a self-check lab, homework on RAG variants, and a long open Q&amp;A.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-17-meridian-ai-rag-backend-code-file-by-file.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:06:07</span> Agenda and a learner&#x27;s job story</li><li><span class='t'>00:09:13</span> Eight steps of RAG</li><li><span class='t'>00:27:03</span> Docling and vector DB choice</li><li><span class='t'>00:33:12</span> Where Meridian sits</li><li><span class='t'>00:44:03</span> llm.py: get_llm and extract_text</li><li><span class='t'>01:02:47</span> Testing the LLM and similarity demo</li><li><span class='t'>01:05:48</span> embeddings.py and settings</li><li><span class='t'>01:15:19</span> try_embeddings and similarity scores</li><li><span class='t'>01:38:51</span> Can you delete the originals?</li><li><span class='t'>01:48:15</span> Chroma store and document store</li><li><span class='t'>02:06:24</span> Chunking and stable chunk IDs</li><li><span class='t'>02:22:08</span> Ingest all four sample PDFs</li><li><span class='t'>02:34:33</span> retrieval.py: prompts and three strategies</li><li><span class='t'>02:42:21</span> try_models run</li><li><span class='t'>02:51:30</span> Lab, homework and wrap-up</li><li><span class='t'>03:03:11</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 29 · Sunday 18 October 2026 · 4 h 48 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 29 · 18 Oct 2026 · Meridian 4: agents, tools, FastAPI</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The Meridian project moves from the RAG backend to a three-specialist audit agent team with middleware, then starts the FastAPI layer. The class began with a LangChain refresher and the difference between a chain and an agent, then built a one-tool agent in try_agent.py. It walked through the five Meridian tools (including the live Frankfurter FX check), the prompts file and the middleware stack (PII, call limits, retries, a custom tool log). After a break it showed how the three specialist agents and a CFO memo are assembled in agents.py, and set a lab to run the audit. The last teaching block covered why an API is needed, FastAPI, Uvicorn, Starlette, Pydantic and Swagger, with a small try_hello.py server run live. A long open Q&amp;A followed on cloud keys, embeddings, Docling, a Chroma store demo, a voice-agent client project and more.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-18-meridian-ai-agents-tools-middleware-fastapi.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:16:47</span> Where the agent fits</li><li><span class='t'>00:18:19</span> LangChain refresher</li><li><span class='t'>00:22:57</span> Chain vs agent, try_agent.py</li><li><span class='t'>00:32:17</span> Team of specialists plan</li><li><span class='t'>00:38:46</span> The tools file</li><li><span class='t'>00:47:52</span> FX tool and Frankfurter API</li><li><span class='t'>01:05:07</span> FX tool inside the agent</li><li><span class='t'>01:11:14</span> Prompts file</li><li><span class='t'>01:39:00</span> Middleware concepts</li><li><span class='t'>01:48:24</span> try_middleware.py demo</li><li><span class='t'>01:54:30</span> Building the audit team</li><li><span class='t'>02:10:31</span> Audit lab</li><li><span class='t'>02:27:18</span> Why an API, FastAPI stack</li><li><span class='t'>02:50:18</span> try_hello.py server demo</li><li><span class='t'>02:59:55</span> Swapping LLM provider, class close</li><li><span class='t'>04:31:18</span> Chroma store demo</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 30 · Saturday 24 October 2026 · 4 h 08 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 30 · 24 Oct 2026 · Meridian 5: API routes, tests, frontend</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The Meridian AI backend is finished and run locally: FastAPI schemas and routes, main.py, structured logging, pytest tests, then the React frontend in two run modes. The class recapped the project so far, then built the API layer: Pydantic request shapes (checked with a try file), the four routers, health vs status, a cached supervisor and a thread pool for slow PDF ingestion. It then assembled main.py (lifespan, CORS, error handlers), started the server with uv/uvicorn and tested it with curl and the /docs page. After a break it covered structured JSON logs (levels, console vs file, tail and grep) and the 17 pytest tests that mock the model, including a live failure fix. The last part copied in the React frontend, ran it on port 3000 and on one server at 8080, listed what Part 1 does not do, and previewed the Dockerfile for Part 2. A long Q&amp;A followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-24-meridian-ai-part-1-api-routes-main-py-logs-tests.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:00:12</span> Recap of the project so far</li><li><span class='t'>00:12:34</span> Request shapes and bad requests</li><li><span class='t'>00:17:19</span> schemas.py and try_schema</li><li><span class='t'>00:23:29</span> Hexagonal pattern and route list</li><li><span class='t'>00:26:34</span> endpoints.py setup</li><li><span class='t'>00:36:03</span> Health, polling and uptime monitoring</li><li><span class='t'>00:56:18</span> Upload flow and thread pool</li><li><span class='t'>01:04:08</span> main.py and CORS</li><li><span class='t'>01:15:07</span> Run the server, curl and /docs</li><li><span class='t'>01:36:07</span> Back from the break; logging</li><li><span class='t'>02:00:48</span> Tests: fake config and pytest run</li><li><span class='t'>02:16:09</span> React frontend copied in</li><li><span class='t'>02:39:31</span> Two ways to run the app</li><li><span class='t'>02:53:37</span> What Part 1 does not do; Dockerfile preview</li><li><span class='t'>03:01:25</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 31 · Sunday 25 October 2026 · 3 h 52 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 31 · 25 Oct 2026 · Meridian 6: Docker and GCP preparation</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Meridian AI is put into a Docker container and run locally, then the GCP services, billing and GitHub Actions set-up for the cloud deployment are explained. The class opens Part 2 of the Meridian AI project and explains why Docker is needed, using a noodles analogy. The Dockerfile is read line by line (Node 20 Alpine frontend stage, Python 3.12 slim backend stage), then the image is built, run, inspected and stopped on the instructor&#x27;s laptop. After a break, each GCP service used in the project is explained in the console (Cloud Run, Cloud Build, Artifact Registry, Cloud Storage, Vertex AI, Secret Manager, IAM, logging, billing), followed by account, gcloud and GitHub secrets set-up and a walk through the deploy.yml workflow. The actual cloud deployment is not run; it is left for the next class. About an hour of open Q&amp;A follows.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-25-dockerizing-meridian-ai-and-preparing-for-gcp.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:08:22</span> Part 2 goal and plan</li><li><span class='t'>00:13:12</span> Laptop to container overview</li><li><span class='t'>00:28:45</span> Why Docker: ship and noodles analogies</li><li><span class='t'>00:39:38</span> Dockerfile frontend stage</li><li><span class='t'>00:47:26</span> Dockerfile backend stage</li><li><span class='t'>00:50:30</span> git pull and what .dockerignore leaves out</li><li><span class='t'>01:04:35</span> Build the image in Docker Desktop</li><li><span class='t'>01:18:29</span> Run the container, logs and health check</li><li><span class='t'>01:26:18</span> Exec into container, stop, volumes, cloud storage</li><li><span class='t'>01:44:26</span> GCP console tour and new project</li><li><span class='t'>01:50:44</span> Services used by the project</li><li><span class='t'>02:11:18</span> Logging, billing and budget</li><li><span class='t'>02:22:00</span> App mode local versus cloud and cost map</li><li><span class='t'>02:31:14</span> Account, project ID, gcloud CLI, API key</li><li><span class='t'>02:40:22</span> GitHub secrets and deploy.yml walk-through</li><li><span class='t'>02:53:42</span> Open Q&amp;A with students</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 32 · Saturday 31 October 2026 · 4 h 24 min · Section: 06 · Project 1: Meridian AI</p>
+  <h3>Class 32 · 31 Oct 2026 · Meridian 7: deploy to GCP with GitHub Actions</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class prepared a Google Cloud project, gave GitHub a service-account key, and let one deploy.yml provision storage, vector search and Cloud Run, then cleaned up. The recording starts at 00:11:46 with a preview of the next project (CrossExam, a shipment-document checker) and a plan for the next weeks. The class then prepared GCP (billing, budget alert, Gemini key, project ID), explained infrastructure as code, and created a GitHub deployer service account with a JSON key. The key, project ID and Gemini key went into GitHub Actions secrets, a README edit triggered the first run, and deploy.yml was read step by step while it ran. After the first run failed once on a resource error and a second run succeeded, the live Cloud Run app was toured (Cloud Run scaling, registry, Cloud Build, logging, Vertex AI), then cleanup commands were generated. About two hours of open Q&amp;A followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-10-31-meridian-ai-deploy-to-gcp-with-github-actions.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:15:11</span> Next project preview</li><li><span class='t'>00:26:22</span> Money first: budget and cap</li><li><span class='t'>00:29:32</span> Gemini key in AI Studio</li><li><span class='t'>00:37:33</span> Why infrastructure as code</li><li><span class='t'>00:40:57</span> Four identities</li><li><span class='t'>00:44:10</span> Create the deployer service account</li><li><span class='t'>00:51:50</span> Key creation blocked by policy</li><li><span class='t'>01:13:45</span> Add three GitHub secrets</li><li><span class='t'>01:21:24</span> Trigger first run with a README edit</li><li><span class='t'>01:22:57</span> Reading deploy.yml: triggers, env, job</li><li><span class='t'>01:40:25</span> Doubts and first run fails</li><li><span class='t'>02:04:00</span> Vector index, endpoint, secrets, deploy</li><li><span class='t'>02:32:42</span> Tour of GCP services and AWS/Azure equivalents</li><li><span class='t'>02:48:08</span> Cloud Run autoscaling</li><li><span class='t'>02:57:28</span> Cleanup script</li><li><span class='t'>03:05:06</span> Wrap-up and open Q&amp;A begins</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>07 · Project 2: CrossExam</h2>
+<section class="card">
+  <p class="meta">Class 33 · Sunday 01 November 2026 · 4 h 11 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 33 · 1 Nov 2026 · CrossExam 1: kickoff and solution map</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A new project starts, taught as a Forward Deployed Engineer would meet it: a vague client request, the papers, the three failure cases, then a map of the solution and the repo. The class opens by making the earlier project&#x27;s code public and showing a real voice-agent client project from the instructor&#x27;s agency. It then explains the FDE role, the fictional client (Kaveri Distributors), its people, one shipment&#x27;s paperwork and three cases where manual checking fails. The vague request is turned into six questions, a one-sentence brief, five success measures and six client concerns. After a break the instructor tours the repo, the nine-step pipeline, key files (API, storage, readers, vision, agents) and the architecture, with a Base64 demo. The last hour is open Q&amp;A, with no live run of the app.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-01-crossexam-kickoff-the-fde-view-client-and.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:12:47</span> Where the course goes next</li><li><span class='t'>00:17:27</span> A real client project shown</li><li><span class='t'>00:28:18</span> CrossExam one-page picture</li><li><span class='t'>00:31:35</span> What an FDE is</li><li><span class='t'>00:47:36</span> The five people and one shipment (PO 4002)</li><li><span class='t'>01:03:26</span> Five formats and reading an invoice</li><li><span class='t'>01:06:30</span> Three failure cases</li><li><span class='t'>01:14:16</span> From request to brief</li><li><span class='t'>01:22:06</span> Brief, measures and six concerns</li><li><span class='t'>01:44:34</span> Back from break: repo and Makefile</li><li><span class='t'>01:56:59</span> Tour of the finished app</li><li><span class='t'>02:04:38</span> Solution in nine steps</li><li><span class='t'>02:39:58</span> Code tour: API, storage, readers</li><li><span class='t'>02:46:05</span> Vision step and Base64 demo</li><li><span class='t'>02:52:12</span> Architecture and Flower</li><li><span class='t'>03:09:35</span> agents.py walkthrough</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 34 · Saturday 14 November 2026 · 4 h 25 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 34 · 14 Nov 2026 · CrossExam 2: problem framing, Step 0 setup</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The instructor recapped the two-layer design, defined the client&#x27;s paper vocabulary and demo data, then ran Step 0 (clone, make setup, make check) and took a long Q&amp;A. The class began with a check of the new hosted course pages and a recap of the CrossExam solution: Celery plus Redis for volume, LangChain agents for judgment, five agents, and an interactive slide that scores four designs. He then explained how the build is split into branch-per-step stages and defined the client&#x27;s terms (paper, shipment, bundle, purchase order, form, model). After a break he cloned the repo live, switched to the Step 0 branch and ran make setup and make check. The rest was the demo data: the 51 papers, shipment PO 4002 with its price mismatch and debit note, the answer key, eight things that can go wrong, and the four stretches of the plan. About 80 minutes of questions on teams, evals, cost, OCR, ERP and setup closed the class.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-14-crossexam-from-vague-ask-to-problem-step-0-setup.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:11:30</span> Repo and course roadmap</li><li><span class='t'>00:33:13</span> Two layers: volume and judgment</li><li><span class='t'>00:36:18</span> Five agents, tools and rules</li><li><span class='t'>00:39:21</span> Design-scoring slide</li><li><span class='t'>01:00:13</span> Branch-per-step repo</li><li><span class='t'>01:04:56</span> Client lingo</li><li><span class='t'>01:19:27</span> Slide colour code and step ladder</li><li><span class='t'>01:42:08</span> Step 0 live: clone and branches</li><li><span class='t'>01:49:50</span> Step 0 files, make setup, make check</li><li><span class='t'>02:05:24</span> Setup troubleshooting</li><li><span class='t'>02:24:11</span> Shipment PO 4002 walkthrough</li><li><span class='t'>02:41:18</span> Debit and credit notes</li><li><span class='t'>02:49:04</span> Answer key and planted problems</li><li><span class='t'>02:55:08</span> Four stretches of the plan</li><li><span class='t'>03:03:20</span> Open Q&amp;A</li><li><span class='t'>03:53:12</span> Q&amp;A on late documents and ERP</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 35 · Sunday 15 November 2026 · 3 h 55 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 35 · 15 Nov 2026 · CrossExam 3: one agent, fingerprint, split</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The first hands-on CrossExam class: Step 1 (one agent), Step 2 (kind, fingerprint, saved results), and Steps 3A and 3B (read cheaply, split a bundle by title). The class starts with a short recap, the live slide site and the eight-step build plan, then builds Step 1: one LangChain agent that fills a Pydantic invoice form, reading text when a PDF has text and a picture when it does not. The run shows that every paper is forced into the invoice form and that a second run repeats all the work. Step 2 adds a paper kind, a SHA-256 fingerprint of the file bytes, and results saved one line per paper in a JSONL file; the class runs it twice to see &#x27;skipped&#x27;. Step 3 is introduced through new client problems (price check, a reason for each failed check). Step 3A picks the cheapest reader per file with plain rules and a 40-character-per-page test, and 3B uses a vision model only to copy a scanned bundle into text and then splits it by page title. The rest of the class is live doubts, setup trouble (git, run.sh, Git Bash, Docker) and a side discussion on reading Telugu documents.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-15-crossexam-build-one-agent-fingerprint-read.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:20:56</span> Eight-step plan</li><li><span class='t'>00:24:18</span> Step 1 problem</li><li><span class='t'>00:28:58</span> Agent, Pydantic, text or picture</li><li><span class='t'>00:38:31</span> Step 1 code walk</li><li><span class='t'>00:46:13</span> read_file and the 40-character rule</li><li><span class='t'>00:55:45</span> Run Step 1</li><li><span class='t'>01:16:33</span> Step 2: three fixes</li><li><span class='t'>01:21:16</span> Run twice and results.jsonl</li><li><span class='t'>01:27:34</span> What SHA-256 is</li><li><span class='t'>01:38:36</span> New problems and Step 3 intro</li><li><span class='t'>01:44:40</span> Live doubts and setup help</li><li><span class='t'>02:19:50</span> Step 3A: read cheaply</li><li><span class='t'>02:35:38</span> Step 3B: split a bundle</li><li><span class='t'>02:48:07</span> Run the split</li><li><span class='t'>02:58:49</span> Where agents fit</li><li><span class='t'>03:29:18</span> Telugu documents (side discussion)</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 36 · Saturday 21 November 2026 · 3 h 44 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 36 · 21 Nov 2026 · CrossExam 4: validate, group, match, API</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class finished CrossExam Step 3 (check, group, match) and built and ran Step 4, which puts the same logic behind FastAPI, Postgres and a one-page screen. The instructor recapped why CrossExam is built step by step, then ran Step 3C, where plain code validates each filled form and a deliberate +1000 misread shows a total mismatch. Step 3D groups papers into shipments using strong and weak keys and a union-find, giving 11 papers in 2 shipments. Step 3E matches the invoice against master.json with a 2 percent price tolerance and finds a price mismatch on PO 4002. After a break and a long announcements stretch (Udemy coupons, course roadmap), Step 4 was shown: Postgres, three FastAPI routes, a plain HTML page, run with make up and make demo, a live four-file upload, and the tables viewed through a VS Code Postgres extension. Student questions at the end covered file storage, logs, Docker and what survives make down.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-21-crossexam-validate-group-match-then-api-db.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:04:42</span> Why still CrossExam</li><li><span class='t'>00:15:37</span> Step 3C: fill a form, then check it</li><li><span class='t'>00:24:58</span> Deliberate misread demo</li><li><span class='t'>00:32:53</span> Walk through validation.py</li><li><span class='t'>00:48:48</span> Step 3D: grouping shipments</li><li><span class='t'>00:55:03</span> Strong keys vs weak keys</li><li><span class='t'>01:21:27</span> Step 3E: match against master data</li><li><span class='t'>01:27:29</span> Match result for PO 4002 and 40010</li><li><span class='t'>01:36:47</span> What Step 3 still lacks</li><li><span class='t'>02:01:04</span> After break: coupons and roadmap</li><li><span class='t'>02:12:16</span> Step 4: Postgres and FastAPI</li><li><span class='t'>02:30:55</span> Pipeline, duplicates and one file link</li><li><span class='t'>02:35:52</span> make up and make demo</li><li><span class='t'>02:42:16</span> Live four-file upload</li><li><span class='t'>03:04:17</span> Viewing Postgres in VS Code</li><li><span class='t'>03:37:12</span> make down wipes the data</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 37 · Sunday 22 November 2026 · 4 h 16 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 37 · 22 Nov 2026 · CrossExam 5: queues, approval, observability</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Steps 5, 6 and 7 of the CrossExam project: make it fail-proof with Redis and Celery, add a role-gated approval agent, then add monitoring. The class opened with a quick look at the project already running on GKE, then moved to Step 5. Mayank explained why one slow upload request is fragile, what Redis and Celery each do, and showed the reader and agent worker pools, with a worker killed mid-batch to prove no file is lost. After a break he showed a home-made architecture monitor, then Step 6: an agent that explains findings in plain words and a role-and-amount gate that returns 403 for a junior role. Step 7 added structured logs, metrics, Flower, Prometheus and Grafana, with LangSmith shown only as traces from an earlier run. The last hour was open questions from students on monitoring tools, git branches, the main architecture, GCP billing and Redis recovery.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-22-crossexam-queues-approval-agent-observability.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:01:54</span> Recap and project already live on GKE</li><li><span class='t'>00:06:40</span> Why Step 5: month-end backlog</li><li><span class='t'>00:09:42</span> What Redis is and why not Postgres</li><li><span class='t'>00:12:54</span> Switch to the Step 5 branch</li><li><span class='t'>00:22:14</span> Redis versus Kafka, SQS, Pub/Sub</li><li><span class='t'>00:31:29</span> Celery, worker pools and tasks</li><li><span class='t'>00:47:04</span> Walk through the read task code</li><li><span class='t'>00:53:14</span> Run make up and make demo</li><li><span class='t'>01:05:46</span> Kill-worker command and break</li><li><span class='t'>01:30:21</span> Architecture monitor and worker kill demo</li><li><span class='t'>01:39:44</span> Step 6: why an agent and a gate</li><li><span class='t'>01:53:43</span> Step 6 branch: decide route and 403 gate</li><li><span class='t'>02:04:43</span> Step 6 demo</li><li><span class='t'>02:10:50</span> Is it stuck or busy? Bridge to Step 7</li><li><span class='t'>02:43:30</span> Step 7 demo: Flower, logs, Grafana</li><li><span class='t'>03:09:42</span> Open questions begin</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 38 · Saturday 28 November 2026 · 4 h 23 min · Section: 07 · Project 2: CrossExam</p>
+  <h3>Class 38 · 28 Nov 2026 · CrossExam 6: LangSmith and GCP deployment</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class finished CrossExam monitoring with LangSmith, then deployed the whole project to Google Cloud with Terraform, GKE and GitHub Actions. The class opened with a recap of Step 7 monitoring (logs, Prometheus and Grafana, Flower) and then added LangSmith tracing, shown on a local run of the demo. The main part was Step 8, done on the main branch: what Terraform and Kubernetes are, creating a GCP project, gcloud login and application default credentials, a Terraform state bucket, terraform init and apply, and what the apply created. After that the instructor stored the Gemini key in Secret Manager, set four GitHub variables and ran the deploy workflow, which failed once on a stray newline and then passed. He then reached the cluster with get-credentials, kubectl and port forwarding, uploaded 51 demo files to watch autoscaling, Flower and Cloud Trace, and gave a cost warning. About an hour of student questions followed.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-28-crossexam-langsmith-tracing-and-live-gcp.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:01:31</span> Resources and plan for the day</li><li><span class='t'>00:09:21</span> Step 7 monitoring recap</li><li><span class='t'>00:12:26</span> LangSmith introduced</li><li><span class='t'>00:25:03</span> Trying LangSmith on the step-7 branch</li><li><span class='t'>00:31:20</span> Rerun on main shows traces</li><li><span class='t'>00:34:21</span> Reading a trace</li><li><span class='t'>00:45:44</span> Terraform and Kubernetes explained</li><li><span class='t'>01:04:16</span> Create the GCP project</li><li><span class='t'>01:08:51</span> gcloud login and application default credentials</li><li><span class='t'>01:33:23</span> Unique state bucket and terraform init</li><li><span class='t'>01:57:10</span> Terraform apply creates the infrastructure</li><li><span class='t'>02:24:52</span> What Terraform created</li><li><span class='t'>02:36:05</span> Gemini key and four GitHub variables</li><li><span class='t'>02:48:32</span> Deploy workflow runs</li><li><span class='t'>02:59:25</span> kubectl, port forwarding and live load</li><li><span class='t'>03:24:12</span> Student questions on Kubernetes and the deploy</li></ol>
+    </div>
+  </div>
+</section><h2 class='sec'>08 · LangGraph</h2>
+<section class="card">
+  <p class="meta">Class 39 · Sunday 29 November 2026 · 3 h 52 min · Section: 08 · LangGraph</p>
+  <h3>Class 39 · 29 Nov 2026 · CrossExam wrap-up, LangGraph begins</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">The class wrapped up the deployed CrossExam project from a forward-deployed engineer&#x27;s view, then introduced LangGraph and its state, nodes and edges. The first half closed the CrossExam project: KEDA recap, tearing down the GCP deployment, real cost, and the four kinds of work after deployment (research, communication, presentation, handling), taught from the project slides. After a break of about ten minutes, Mayank showed his new whiteboard tool and introduced LangGraph: what it is, the Lang family, why an agent loop is not enough, and workflows versus agents. He then explained the Graph API (state, nodes, edges), built a first mock graph, walked through state and reducers with a visual demo, and built the calculator agent loop by hand, running it in Colab. The recording continues for about an hour of open questions on CrossExam extensions, RBAC, latency, governance, the AI system design course and Terraform teardown.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-29-closing-the-crossexam-project-starting-langgraph.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:04:56</span> Plan and KEDA recap</li><li><span class='t'>00:12:41</span> Tear down by deleting the project</li><li><span class='t'>00:15:44</span> Disable the GitHub deploy workflow</li><li><span class='t'>00:29:44</span> Evaluation numbers and model choice</li><li><span class='t'>00:37:28</span> Real cost and billing reports</li><li><span class='t'>00:54:22</span> Communication: five stakeholders</li><li><span class='t'>01:06:54</span> Presentation: answer first</li><li><span class='t'>01:13:06</span> Handling after go-live</li><li><span class='t'>01:28:49</span> Project closed, break</li><li><span class='t'>01:53:35</span> What LangGraph is</li><li><span class='t'>02:04:27</span> Why an agent loop is not enough</li><li><span class='t'>02:17:12</span> Graph API and first graph</li><li><span class='t'>02:28:18</span> State, channels and reducers</li><li><span class='t'>02:38:57</span> Agent loop as a graph</li><li><span class='t'>02:46:41</span> Notebooks and next class</li><li><span class='t'>02:49:55</span> Open Q&amp;A on CrossExam and careers</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 40 · Saturday 05 December 2026 · 3 h 37 min · Section: 08 · LangGraph</p>
+  <h3>Class 40 · 5 Dec 2026 · LangGraph 1: state, nodes and edges</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A walk through notebook 1.2: how a LangGraph graph is built from state, nodes and edges, then compiled, run, looped and configured. The class opened with housekeeping and a course roadmap, then a short recap of where LangGraph sits next to LangChain and Deep Agents. Mayank then worked through notebook 1.2 step by step: the state schema, nodes as plain functions, StateGraph, START and END, add_sequence, compile, invoke and stream (including stream version v1 versus v2), reducers, conditional edges, loops with the recursion limit, and config and runtime context passed to nodes. He closed the teaching with the edge types summary, path maps, conditional entry points, a mock LLM graph and graph drawing, followed by about 45 minutes of open questions.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-12-05-langgraph-building-blocks-state-nodes-and-edges.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:03:21</span> Course roadmap</li><li><span class='t'>00:17:31</span> Recap: why LangGraph</li><li><span class='t'>00:29:52</span> Notebook 1.2 and the three parts</li><li><span class='t'>00:36:09</span> Defining state</li><li><span class='t'>00:44:13</span> Nodes and StateGraph</li><li><span class='t'>00:52:06</span> Edges, START and END</li><li><span class='t'>01:06:29</span> Compile, invoke, stream</li><li><span class='t'>01:17:33</span> add_sequence and stream v1 vs v2</li><li><span class='t'>01:31:40</span> Reducers</li><li><span class='t'>01:39:38</span> Conditional edges</li><li><span class='t'>01:55:07</span> Loops and recursion limit</li><li><span class='t'>02:10:41</span> Config and runtime</li><li><span class='t'>02:29:26</span> Drawing the graph</li><li><span class='t'>02:32:44</span> All edge types and path maps</li><li><span class='t'>02:48:27</span> Mock LLM graph and wrap-up</li><li><span class='t'>03:04:00</span> Open Q&amp;A</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 41 · Sunday 06 December 2026 · 3 h 47 min · Section: 08 · LangGraph</p>
+  <h3>Class 41 · 6 Dec 2026 · LangGraph 2: help desk graph and tracing</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">create_agent shown to be a LangGraph graph, then a small three-route help desk graph built, traced in LangSmith and run in Studio and Agent Chat UI. The class began by rebuilding the agent loop (model node, tool node, conditional edge, fixed edge back) in Colab and showing that create_agent returns the same graph. Middleware was then drawn with show_graph to show it only adds nodes and edges. After that, a FoodieDesk help desk was built in VS Code: an LLM router with structured output, a tracking agent with tools, a rules-in-code refund node and a plain LLM reply, wired with conditional edges. The rest covered LangSmith tracing and latency percentiles, running the graph locally with langgraph dev in Studio, and chatting with it in Agent Chat UI. The local trace view did not work by the end of class.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-12-06-langgraph-foundations-help-desk-graph-and.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:04:00</span> LangChain sits on LangGraph</li><li><span class='t'>00:07:07</span> Tool node and edges explained</li><li><span class='t'>00:16:26</span> Calculator graph in Colab</li><li><span class='t'>00:33:38</span> create_agent is the same graph</li><li><span class='t'>00:44:26</span> Middleware changes the graph</li><li><span class='t'>00:55:20</span> FoodieDesk use case</li><li><span class='t'>01:03:04</span> Nodes, state and model setup</li><li><span class='t'>01:09:21</span> Order data and tools</li><li><span class='t'>01:13:53</span> State and router</li><li><span class='t'>01:26:27</span> Refund rules and general reply</li><li><span class='t'>01:31:15</span> Wire and run the graph</li><li><span class='t'>02:01:39</span> LangSmith tracing</li><li><span class='t'>02:18:48</span> How to cut latency</li><li><span class='t'>02:27:59</span> Studio with langgraph dev</li><li><span class='t'>02:48:00</span> Agent Chat UI</li><li><span class='t'>02:59:10</span> Wrap-up and next steps</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 42 · Saturday 12 December 2026 · 3 h 55 min · Section: 08 · LangGraph</p>
+  <h3>Class 42 · 12 Dec 2026 · LangGraph 3: control flow and reducers</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">A slow, code-first walk through how LangGraph runs parallel branches, why same-key writes need a reducer, and how three join styles change how often a node runs. The class started the control flow part of LangGraph with a quick refresher of a sequential graph, then explained super-steps using the Graph API docs. In a live Colab notebook the instructor built an A, B, C, D graph and showed that parallel nodes see the same state and that a slow node holds up the whole round. He then showed that two parallel writes to one key raise an InvalidUpdateError unless the key has a reducer, and that separate keys also avoid it. Next he compared three ways to join uneven branches (separate edges, one list edge, and defer=True), then covered conditional edges that return one node or several, and mentioned max_concurrency from the docs. Send and Command were only previewed for the next class. About 1 hour 10 minutes of the recording is open doubts and career talk.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-12-12-langgraph-control-flow-super-steps-reducers.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:03:57</span> Cross Exam project check-in</li><li><span class='t'>00:08:33</span> Control flow slides and sequence refresher</li><li><span class='t'>00:14:58</span> Six slide PDFs shared</li><li><span class='t'>00:18:01</span> Super-steps explained</li><li><span class='t'>00:24:12</span> Live A, B, C, D graph in Colab</li><li><span class='t'>00:32:50</span> Sleep experiments on B</li><li><span class='t'>00:44:05</span> Adding node E and node-order tests</li><li><span class='t'>00:53:21</span> Parallel writes without a reducer</li><li><span class='t'>00:59:34</span> Fix with reducer or separate keys</li><li><span class='t'>01:15:28</span> Uneven branches and defer in the docs</li><li><span class='t'>01:43:23</span> Join code with separate, list and defer</li><li><span class='t'>01:54:11</span> Why separate edges run D twice</li><li><span class='t'>02:05:11</span> List edge vs defer, and when to use each</li><li><span class='t'>02:31:21</span> Conditional edges to one or several nodes</li><li><span class='t'>02:43:49</span> max_concurrency and what comes next</li><li><span class='t'>02:48:29</span> Open doubts session</li></ol>
+    </div>
+  </div>
+</section>
+<section class="card">
+  <p class="meta">Class 43 · Sunday 13 December 2026 · 4 h 00 min · Section: 08 · LangGraph</p>
+  <h3>Class 43 · 13 Dec 2026 · LangGraph 4: Send, Command, workflow patterns</h3>
+  
+  <div class="two">
+    <div>
+      <h4>Description to paste</h4>
+      <p class="desc">Module 2 control flow continues: MapReduce with Send, routing with Command, read-only runtime context, five workflow patterns, and a food-delivery complaint desk project. The class recapped parallel branches, super-steps, reducers and the three ways to join branches. It then taught Send as MapReduce (one worker node per input, decided at run time), and Command to update state and choose the next node in one step. After that came runtime context (a read-only table card passed next to state), including the error you get when no context is passed and a safe-default helper. The second half covered five workflow patterns (prompt chaining, parallelization, routing, orchestrator-worker, evaluator-optimizer) and ended with a complaint-desk mini-project in VS Code that combined parallel checks, Send, Command, reducers, Overwrite and runtime context. The last 25 minutes were open questions on interviews, hosting and MapReduce.</p>
+      <p class="links">Class page: https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-12-13-langgraph-send-command-runtime-context-workflow.md</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ol class="ch"><li><span class='t'>00:05:28</span> Recap of parallel work</li><li><span class='t'>00:16:44</span> Send and MapReduce idea</li><li><span class='t'>00:27:38</span> Send demo in Colab</li><li><span class='t'>00:41:34</span> Two kinds of reduce, mapper without reducer</li><li><span class='t'>00:50:55</span> Command</li><li><span class='t'>01:03:07</span> When to use which</li><li><span class='t'>01:13:55</span> Runtime context</li><li><span class='t'>01:34:52</span> No context passed</li><li><span class='t'>01:41:07</span> Execution info</li><li><span class='t'>02:02:25</span> Five workflow patterns</li><li><span class='t'>02:16:27</span> Routing and orchestrator-worker</li><li><span class='t'>02:22:44</span> Evaluator-optimizer</li><li><span class='t'>02:37:13</span> Complaint desk project</li><li><span class='t'>03:07:11</span> Running the project in VS Code</li><li><span class='t'>03:30:14</span> To-do and wrap-up</li><li><span class='t'>03:34:50</span> Open questions</li></ol>
+    </div>
+  </div>
+</section>
+
+<h2 class="pb">Gaps to fix</h2>
+<ul><li><b>Class 08 · 19 Jul 2026 · LangChain models: parameters and messages</b>: The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked.</li><li><b>Class 16 · 23 Aug 2026 · MCP 1: why MCP, host, client and server</b>: About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook.</li>
+<li><b>18 Jul doubt session</b>: the file shared as the doubt-session transcript is a copy of the 18 Jul class transcript. If the doubt session was recorded, upload it as <code>Class 07b · 18 Jul 2026 · Doubt session</code> in the LangChain section.</li>
+<li><b>No class</b> on 2 Aug and 26 Sep (holiday), and none between 2 and 13 Nov. Nothing is missing there.</li>
+</ul>
+<p class="small">Generated from data/classes.json in the Live-Class-2026 repository by scripts/build_recordings_guide.py. Rebuild it after adding a class.</p>
+</body></html>

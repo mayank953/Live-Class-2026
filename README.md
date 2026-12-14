@@ -139,6 +139,7 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 - Doubt-solving assistant (Mayank GPT): <https://chatgpt.com/g/g-6a3ee4fd88108191924fbdc79d6deaf3-mayank-doubt-solver-agents>
 - Interactive explainers: [Mastering Pydantic](https://pydantic-with-mayank.netlify.app) · [AI terms](https://ai-terms-with-mayank.netlify.app) · [Agents with pure Python](https://python-agents-with-mayank.netlify.app/) · [AI memory lab](https://context-with-mayank.netlify.app/) · [MCP lifecycle guide](https://mcp-lifecycle.netlify.app) · [MCP lifecycle simulator](https://mcp-lifecycle-simulator.netlify.app) · [MCP legacy vs modern](https://mcp-legacy-vs-modern.netlify.app/) · [Claude and AI series](https://ai-automation-with-mayank.netlify.app/)
 - Project slides: [Meridian AI](https://meridian-ai-course.netlify.app) · [CrossExam](https://crossexam-course.netlify.app/)
+- [Recordings guide (PDF)](docs/recordings-guide.pdf): the name, section, description and chapters for every class recording
 - [Glossary](docs/glossary.md) · [Detailed glossary](docs/glossary-detailed.md) · [Colab notebooks](docs/colab-notebooks.md) · [MCP interview questions](docs/interview-questions-mcp.md) · [Links and community projects](docs/links-and-community.md)
 
 Recordings are on the Krish Naik Academy platform: course "Agentic AI & AgentOps Specialization Bootcamp 3.0 with Cloud" → Live Session.

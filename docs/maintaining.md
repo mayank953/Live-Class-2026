@@ -22,7 +22,8 @@ The layout has one rule: **a class is described once, in `data/classes.json`; ev
    python3 scripts/check_repo_paths.py    # file names that break git on Windows/macOS/Linux
    ```
 
-6. Commit `data/`, `classes/`, `README.md`, the module README and the new files together.
+6. **Recordings guide.** Give the class a `short_title` (under 50 characters) in `data/classes.json`, then run `python3 scripts/build_recordings_guide.py` to refresh `docs/recordings-guide.pdf` (recording names, sections, descriptions and chapters).
+7. Commit `data/`, `classes/`, `README.md`, `docs/recordings-guide.*`, the module README and the new files together.
 
 ## Fields in `data/classes.json`
 

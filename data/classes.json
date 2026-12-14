@@ -310,7 +310,8 @@
    "Some audio dropouts from 01:02:26 to 01:02:50 and around 02:08:35 and 02:17:08 (network issues).",
    "The session is not a technical class: no code, notebook or slides were opened, and the course repo is not used."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Course induction and roadmap"
  },
  {
   "n": 1,
@@ -662,7 +663,8 @@
    "The student-notes link and repo URL are not spoken, so no URL is listed for them.",
    "Class started about 10 minutes late according to the instructor; the transcript opens at 00:00:05 with no gap."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Python setup with uv and first API call"
  },
  {
   "n": 2,
@@ -1081,7 +1083,8 @@
    "Screen content is not in the transcript, so which file was open at some moments is inferred from the repo and the spoken line numbers.",
    "Transcript ends at 05:00:59 with a goodbye and looks complete."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Python refresher and why Pydantic"
  },
  {
   "n": 3,
@@ -1425,7 +1428,8 @@
    "Student questions in the Q&A are tagged (student) but the instructor side is untagged; long Q&A (about 1h50m) at the end.",
    "Transcript ends at 04:52:30 with a closing goodbye, so it appears complete."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Pydantic deep dive and core AI terms"
  },
  {
   "n": 4,
@@ -1731,7 +1735,8 @@
    "Speech-to-text noise throughout, including garbled sentences and some Hindi lines.",
    "Recording ends at 04:46:16 with the instructor's closing remarks; no cut-off."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Anatomy of an agent: brain, memory, tools"
  },
  {
   "n": 5,
@@ -2084,7 +2089,8 @@
    "The instructor's screen is not in the transcript, so which file was open is inferred from his words.",
    "Ends at 05:56:26 with a student career question and the instructor's closing."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Python: model calls, structured output, tools"
  },
  {
   "n": 6,
@@ -2441,7 +2447,8 @@
    "After 03:10:46 student voices are tagged and many lines are fragments; some lines show only half the conversation.",
    "Several Q&A exchanges are personal (jobs, resumes, a client case); they are summarised without detail."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Agent loop in Python, first LangChain agent"
  },
  {
   "n": 7,
@@ -2800,7 +2807,8 @@
    "Hindi and English mixed Q&A between about 04:42:32 and 05:08:03 is partly garbled.",
    "Transcript ends at the mentor's goodbye at 05:19:04."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangChain family, harness and models"
  },
  {
   "n": 8,
@@ -3060,7 +3068,8 @@
    "Speech-to-text errors are common: 'Lanchain', 'collab', 'EA message', 'Grok' for Groq, and 'hardness' for harness."
   ],
   "confidence": "low",
-  "transcript_issues_major": "The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked."
+  "transcript_issues_major": "The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked.",
+  "short_title": "LangChain models: parameters and messages"
  },
  {
   "n": 9,
@@ -3364,7 +3373,8 @@
    "Block at 03:09:01 contains a stray remark about pushing code to GitHub in the middle of an answer.",
    "Student names and a job-opening mention appear in the audio and were left out of this record."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangChain structured output (CineBot)"
  },
  {
   "n": 10,
@@ -3668,7 +3678,8 @@
    "Speech-to-text errors throughout, for example 'at the rate tool' for @tool and 'Pieddict' for Pydantic; the Hindi passage near 05:02:41 is garbled.",
    "Many student questions are only partly captured; the transcript ends with the goodbye at 05:18:50."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangChain tools (CineBot)"
  },
  {
   "n": 11,
@@ -4000,7 +4011,8 @@
    "The long Q&A section has several unrelated career questions and a student speaking too softly to follow (around 04:20:07).",
    "Notes and recap both say the class had 4.5 hours; the transcript reaches 05:08:23 and ends with a clean sign-off."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Agents, tool gating and memory (TripMate)"
  },
  {
   "n": 12,
@@ -4337,7 +4349,8 @@
    "Screen content is not in the transcript, so which notebook or file was on screen is inferred from spoken cues and the notebook cells.",
    "The final MIddleware.ipynb in the repo contains 9 Aug cells that were not taught in this class."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Middleware 1: summarization, HITL, limits"
  },
  {
   "n": 13,
@@ -4697,7 +4710,8 @@
    "Recording stops at 03:39:14; notes claim about 4.5 hours, so either the notes are padded or the recording is incomplete.",
    "Short audio dropouts around 02:10:00 to 02:11:40; instructor switched connection."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Middleware 2: guardrails, PII, tool retries"
  },
  {
   "n": 14,
@@ -5067,7 +5081,8 @@
    "Student questions are tagged (student) but the instructor lines sometimes merge two speakers and the order of Q and A can blur around 03:14:34 to 03:21:00.",
    "Many on-screen actions (which notebook or docs page was open) are inferred from speech since no video is available."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Shell tool and custom middleware"
  },
  {
   "n": 15,
@@ -5350,7 +5365,8 @@
    "Transcript ends at 04:40:50 with the final goodbye; no truncation seen.",
    "Some function and package names are misheard (for example 'Steam Writer' for stream_writer)."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Runtime and human-in-the-loop"
  },
  {
   "n": 16,
@@ -5675,7 +5691,8 @@
    "Some lines are attributed oddly (instructor and student turns merge); speaker names are not given."
   ],
   "confidence": "medium",
-  "transcript_issues_major": "About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook."
+  "transcript_issues_major": "About 75 minutes of the recording (01:32 to 03:05) is break noise, and the primitives teaching and the live server build fall in that gap. That part of the page comes from the notes and the class notebook.",
+  "short_title": "MCP 1: why MCP, host, client and server"
  },
  {
   "n": 17,
@@ -6020,7 +6037,8 @@
    "The screen is not visible in the transcript, so what was opened on screen is inferred from his words.",
    "Recording ends at 03:46:34 with the final goodbye; nothing seems cut."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 2: primitives, lifecycle, JSON-RPC"
  },
  {
   "n": 18,
@@ -6335,7 +6353,8 @@
    "Student questions are mixed with answers and only tagged (student) from 03:10:00; before that, the chat questions are read aloud by the instructor.",
    "The earlier recap for this date describes a primitives notebook and a wiretap script, but the transcript shows neither being opened or discussed; it covers capability negotiation, the operation phase and the news project instead."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 3: capability negotiation, AI news project"
  },
  {
   "n": 19,
@@ -6693,7 +6712,8 @@
    "After about 03:11:07 the transcript is one-to-one student conversations and the student side is often only partly captured.",
    "Ends at 05:27:30 mid-conversation; the instructor says goodbye at 05:19:53 and then answers one more question."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 4: shutdown, transports, first FastMCP server"
  },
  {
   "n": 20,
@@ -7083,7 +7103,8 @@
    "Speech recognition errors are common (for example 'Horizon' appears as 'Horizont'; 'Claude' as 'Cloud'), and Hindi-English mixed speech from about 04:42:20 to 04:51:00 is garbled.",
    "The Horizon deployment was only planned, not shown; the exact file names for some tools (for example the dynamic query function) were not saved in the repo files."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 5: connecting hosts, Time Tracker project"
  },
  {
   "n": 21,
@@ -7428,7 +7449,8 @@
    "A few stretches are unclear: a break after 01:23:36 is not in the transcript (about 11 minutes) and teaching resumes at 01:35:06 with a coupon talk about other courses.",
    "Transcript ends at 04:59:47 with the closing goodbye; nothing seems cut."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 6: deploying the TimeTrack server"
  },
  {
   "n": 22,
@@ -7795,7 +7817,8 @@
    "Timestamps are about 90 seconds apart in the teaching part, so times are 'at or just before' the moment.",
    "A long gap at 01:16:32 to 01:28:40 is a break; the recording has no real silence otherwise."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP 7: legacy vs modern spec, MCP clients"
  },
  {
   "n": 23,
@@ -8139,7 +8162,8 @@
    "The recording has two gaps: a break around 00:39:05 to 00:45:03 and another around 01:19:19 to 01:25:06; a short silence also appears around 02:23:17 to 02:25:30 when the instructor stepped away.",
    "The code shown could not be read clearly in the transcript; the exact LangChain MCP import path is not spoken."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP in LangChain 1: adapter, why multi-agent"
  },
  {
   "n": 24,
@@ -8533,7 +8557,8 @@
    "Speech recognition garbles some terms (for example a classifier model name, Context7, adapter names); student questions are partly mistranscribed.",
    "Many students' names appear in the transcript and were left out of this record."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "MCP in LangChain 2: servers, metadata, auth"
  },
  {
   "n": 25,
@@ -8910,7 +8935,8 @@
    "A break was announced at 01:57:10 and 02:04:27 but the transcript shows questions continuing, so no real break is visible.",
    "Student questions in the last hour are partly mis-attributed or unclear in places."
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "short_title": "Multi-agent patterns, Meridian AI intro"
  },
  {
   "n": 26,
@@ -9274,7 +9300,8 @@
    "Speech-to-text is noisy: company name appears as Aldermore or similar (repo files spell it Aldermoor), library names and some Hindi phrases are garbled.",
    "From 03:08:30 the transcript tags student speakers; before that, student questions are folded into the instructor's lines."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 1: the problem and project setup"
  },
  {
   "n": 27,
@@ -9599,7 +9626,8 @@
    "Speech-to-text is rough in places (garbled names, mixed Hindi and English); some Q&A answers are hard to read.",
    "Student names appear in the transcript and have been left out of this file."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 2: settings, logging, RAG theory"
  },
  {
   "n": 28,
@@ -10011,7 +10039,8 @@
    "Student speech is lightly tagged only in the Q&A segments; questions during teaching appear untagged inside the instructor lines.",
    "The class ends at 03:37:41 with the instructor closing normally."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 3: RAG backend code"
  },
  {
   "n": 29,
@@ -10383,7 +10412,8 @@
    "Repo files are the final versions: try_agent.py and the approval rule differ slightly from the class version.",
    "Ends at 04:48:18 with a goodbye; the whole class runs about 4 h 38 min including long Q&A."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 4: agents, tools, FastAPI"
  },
  {
   "n": 30,
@@ -10726,7 +10756,8 @@
    "Speech to text garbles many terms (for example Pydantic, Uvicorn, Chroma) and some sentences are unclear.",
    "Live screen actions (file contents on screen) are inferred from what is said, so some details are uncertain."
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "short_title": "Meridian 5: API routes, tests, frontend"
  },
  {
   "n": 31,
@@ -11053,7 +11084,8 @@
    "Lines at 01:01:32 and 01:03:04 are very short; the instructor was working silently on his .env and key.",
    "Students are not named in the transcript; no names are recorded here."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 6: Docker and GCP preparation"
  },
  {
   "n": 32,
@@ -11363,7 +11395,8 @@
    "A screen-share and audio break occurs around 00:53:04 to 00:54:31 when the instructor swaps laptops; the Cloud Shell session also dropped before 01:05:23.",
    "The class ends at 04:24:52 with the last student question about where to find the repository."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "Meridian 7: deploy to GCP with GitHub Actions"
  },
  {
   "n": 33,
@@ -11739,7 +11772,8 @@
    "Most lines before 03:07:00 have no student tag even when a student is speaking; Q&A in the last hour is correctly tagged.",
    "Ends with the closing at 04:11:33."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "CrossExam 1: kickoff and solution map"
  },
  {
   "n": 34,
@@ -12160,7 +12194,8 @@
    "Screen content is not in the transcript; file and slide names come from what the instructor says.",
    "The Step 0 branch files (check.py, run.sh) are not in the main file list, so their repo paths could not be checked."
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "short_title": "CrossExam 2: problem framing, Step 0 setup"
  },
  {
   "n": 35,
@@ -12471,7 +12506,8 @@
    "The recording starts with about 15 minutes of audio, Zoom and slide-link trouble before teaching begins.",
    "Student questions are often unclear; some answers are partly inferred from context."
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "short_title": "CrossExam 3: one agent, fingerprint, split"
  },
  {
   "n": 36,
@@ -12851,7 +12887,8 @@
    "Transcript ends at 03:43:51 mid-closing remarks.",
    "The first Postgres access attempt is confused between ports 5432 and 5433 in the transcript."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "CrossExam 4: validate, group, match, API"
  },
  {
   "n": 37,
@@ -13257,7 +13294,8 @@
    "Students are tagged only from 03:09:42; earlier doubts appear inside the instructor's lines without a tag.",
    "File names are mis-transcribed (for example task.py, celeryapp.py); repo paths were taken from the branch file lists."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "CrossExam 5: queues, approval, observability"
  },
  {
   "n": 38,
@@ -13614,7 +13652,8 @@
    "Most of the time before 00:09:21 is setup chatter and Q&A about next topics.",
    "Student speech is tagged only from 03:24:13; earlier student questions are merged into the instructor text."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "CrossExam 6: LangSmith and GCP deployment"
  },
  {
   "n": 39,
@@ -13948,7 +13987,8 @@
    "The cost currency at 00:37:28 is unclear in the text.",
    "Student questions are partly missing; some are read from chat and not heard."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "CrossExam wrap-up, LangGraph begins"
  },
  {
   "n": 40,
@@ -14237,7 +14277,8 @@
    "Many lines are machine-garbled (Hindi-English mix, names misheard); the last 45 minutes are a mix of Hindi and English and some student questions are unclear.",
    "Recording ends at 03:37:18 with the sign-off; no truncation seen."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangGraph 1: state, nodes and edges"
  },
  {
   "n": 41,
@@ -14551,7 +14592,8 @@
    "After 03:04:03 the transcript is mixed Hindi and English student talk and is partly unintelligible.",
    "Class ends at 03:47:02 with the closing goodbye."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangGraph 2: help desk graph and tracing"
  },
  {
   "n": 42,
@@ -14875,7 +14917,8 @@
    "Screen content is not in the transcript, so which file or tab was open is inferred from speech; the Colab link is not spoken.",
    "Student names are garbled and are left out of this record."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangGraph 3: control flow and reducers"
  },
  {
   "n": 43,
@@ -15164,6 +15207,7 @@
    "Ends at 03:59:59 mid-thanks, with the instructor saying goodbye, so it is the full end of the class.",
    "From 03:34:50 the transcript is mostly short student turns tagged (student)."
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "short_title": "LangGraph 4: Send, Command, workflow patterns"
  }
 ]
