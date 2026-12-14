@@ -8,7 +8,7 @@ One folder per class date. Later folders build on earlier ones.
 | [`2026-07-18-model-layer/`](2026-07-18-model-layer/) | The LangChain family, models, messages, providers |
 | [`2026-07-25-structured-output-and-tools/`](2026-07-25-structured-output-and-tools/) | Structured output and tools (CineBot), assignment and questions |
 | [`2026-08-01-agents-memory-middleware/`](2026-08-01-agents-memory-middleware/) | Agents, memory, TripMate, middleware architecture |
-| [`2026-08-08-middleware/`](2026-08-08-middleware/) | Built-in middleware (8–9 Aug); the notebook has a section per day, plus Assignment 2 (agents and prebuilt middleware) |
+| [`2026-08-08-middleware/`](2026-08-08-middleware/) | Built-in middleware (8–9 Aug); the notebook has a section per day. Assignment 2 (agents and prebuilt middleware) is in [`2026-08-01-agents-memory-middleware/Assignment & Questions/`](2026-08-01-agents-memory-middleware/Assignment%20%26%20Questions/) |
 | [`2026-08-16-custom-middleware/`](2026-08-16-custom-middleware/) | Shell tool and custom middleware (files recovered from the class machine) |
 | [`2026-08-22-runtime-and-hitl/`](2026-08-22-runtime-and-hitl/) | Runtime, context and human-in-the-loop |
 

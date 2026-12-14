@@ -4580,14 +4580,6 @@
    {
     "t": null,
     "kind": "notebook",
-    "name": "Assignment 2: agents and prebuilt middleware",
-    "path": "modules/03-langchain/2026-08-08-middleware/Assignment_2_Agents_and_Prebuilt_Middleware.ipynb",
-    "url": null,
-    "how_used": "Homework on agents and the built-in middlewares, shared on 13 Aug (medium and hard tasks)."
-   },
-   {
-    "t": null,
-    "kind": "notebook",
     "name": "Assignment 1 solutions: LangChain fundamentals",
     "path": "modules/03-langchain/2026-07-25-structured-output-and-tools/Assignment & Questions/Assignment_LangChain_Fundamentals_SOLUTIONS.ipynb",
     "url": null,
