@@ -60,6 +60,12 @@ Click a time to open the transcript at that moment.
 | [02:24:42](../transcripts/2026-07-05.vtt#L7669) | n8n workflow (instructor's own instance) | not in the repo | Visual demo of an agent with Claude as brain, simple memory, calculator and Tavily web search; stated as illustration only. |
 | [02:55:29](../transcripts/2026-07-05.vtt#L9779) | LangChain documentation | not in the repo | Shown to match models, tools, memory and system prompt to the anatomy just taught. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:05:49](../transcripts/2026-07-05.vtt#L214) | [Pydantic From Scratch](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) | Continued from 4 Jul. |
+
 ## Code folders
 
 - [`modules/02-agents-in-pure-python/project-0`](../modules/02-agents-in-pure-python/project-0)

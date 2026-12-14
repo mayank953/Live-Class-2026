@@ -58,6 +58,12 @@ Click a time to open the transcript at that moment.
 | [03:22:13](../transcripts/2026-07-26.vtt#L8564) | OpenAI API platform (keys and usage) | not in the repo | Shown for creating keys, the 5 dollar minimum prepaid credit, and usage; also used earlier at 01:38:14. |
 | [03:47:03](../transcripts/2026-07-26.vtt#L9956) | Whiteboard drawings, notes and assignment (to be uploaded) | not in the repo | Instructor says the Excalidraw whiteboard, notebooks and assignment will go in the shared craft link, not the platform resources section. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:15:06](../transcripts/2026-07-26.vtt#L268) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | Continued from 25 Jul. |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-07-25-structured-output-and-tools`](../modules/03-langchain/2026-07-25-structured-output-and-tools)

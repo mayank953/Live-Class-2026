@@ -62,6 +62,12 @@ Click a time to open the transcript at that moment.
 | [02:30:14](../transcripts/2026-08-09.vtt#L7704) | Flaky tool with ToolRetryMiddleware | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Always-failing tool to show 4 attempts per cycle and timing of retries. |
 | [02:58:20](../transcripts/2026-08-09.vtt#L9414) | LLMToolEmulator agent | [`Middleware.ipynb`](../modules/03-langchain/2026-08-08-middleware/Middleware.ipynb) | Emulates get_weather and send_email tools for a leave-email request. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [01:00:35](../transcripts/2026-08-09.vtt#L3289) | [MIddleware](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) | Continued from 8 Aug (the 9 Aug section). |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-08-08-middleware`](../modules/03-langchain/2026-08-08-middleware)

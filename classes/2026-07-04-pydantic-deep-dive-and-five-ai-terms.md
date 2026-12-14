@@ -61,6 +61,12 @@ Click a time to open the transcript at that moment.
 | [02:45:46](../transcripts/2026-07-04.vtt#L8604) | Embedding space visualiser | not in the repo | Interactive 10,000-point word space; searching for 'guitar' highlights nearest words. URL not given in class. |
 | [02:50:19](../transcripts/2026-07-04.vtt#L8879) | OpenAI model page (400K context window) | not in the repo | Shows the context window size of a ChatGPT model as 400K tokens. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:08:19](../transcripts/2026-07-04.vtt#L384) | [Pydantic From Scratch](https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi) |  |
+
 ## Code folders
 
 - [`modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic`](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic)

@@ -1084,7 +1084,16 @@
    "Transcript ends at 05:00:59 with a goodbye and looks complete."
   ],
   "confidence": "high",
-  "short_title": "Python refresher and why Pydantic"
+  "short_title": "Python refresher and why Pydantic",
+  "colabs": [
+   {
+    "name": "Python Refresher & Pydantic",
+    "url": "https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm",
+    "shared": true,
+    "note": "",
+    "t": "01:00:00"
+   }
+  ]
  },
  {
   "n": 3,
@@ -1429,7 +1438,16 @@
    "Transcript ends at 04:52:30 with a closing goodbye, so it appears complete."
   ],
   "confidence": "high",
-  "short_title": "Pydantic deep dive and core AI terms"
+  "short_title": "Pydantic deep dive and core AI terms",
+  "colabs": [
+   {
+    "name": "Pydantic From Scratch",
+    "url": "https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi",
+    "shared": true,
+    "note": "",
+    "t": "00:08:19"
+   }
+  ]
  },
  {
   "n": 4,
@@ -1736,7 +1754,16 @@
    "Recording ends at 04:46:16 with the instructor's closing remarks; no cut-off."
   ],
   "confidence": "high",
-  "short_title": "Anatomy of an agent: brain, memory, tools"
+  "short_title": "Anatomy of an agent: brain, memory, tools",
+  "colabs": [
+   {
+    "name": "Pydantic From Scratch",
+    "url": "https://colab.research.google.com/drive/1PRIm_0GhH7mZemvBpiApX53CX9Ezi5Wi",
+    "shared": true,
+    "note": "Continued from 4 Jul.",
+    "t": "00:05:49"
+   }
+  ]
  },
  {
   "n": 5,
@@ -2090,7 +2117,16 @@
    "Ends at 05:56:26 with a student career question and the instructor's closing."
   ],
   "confidence": "high",
-  "short_title": "Python: model calls, structured output, tools"
+  "short_title": "Python: model calls, structured output, tools",
+  "colabs": [
+   {
+    "name": "Python & Agents",
+    "url": "https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl",
+    "shared": true,
+    "note": "",
+    "t": "00:11:50"
+   }
+  ]
  },
  {
   "n": 6,
@@ -2448,7 +2484,23 @@
    "Several Q&A exchanges are personal (jobs, resumes, a client case); they are summarised without detail."
   ],
   "confidence": "high",
-  "short_title": "Agent loop in Python, first LangChain agent"
+  "short_title": "Agent loop in Python, first LangChain agent",
+  "colabs": [
+   {
+    "name": "Python & Agents",
+    "url": "https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl",
+    "shared": true,
+    "note": "Continued from 11 Jul.",
+    "t": "01:34:40"
+   },
+   {
+    "name": "verbose_tool_agent_colab",
+    "url": "https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim",
+    "shared": true,
+    "note": "The agent loop walkthrough.",
+    "t": null
+   }
+  ]
  },
  {
   "n": 7,
@@ -2808,7 +2860,16 @@
    "Transcript ends at the mentor's goodbye at 05:19:04."
   ],
   "confidence": "high",
-  "short_title": "LangChain family, harness and models"
+  "short_title": "LangChain family, harness and models",
+  "colabs": [
+   {
+    "name": "Langchain Collab",
+    "url": "https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc",
+    "shared": true,
+    "note": "",
+    "t": "00:23:15"
+   }
+  ]
  },
  {
   "n": 8,
@@ -3069,7 +3130,16 @@
   ],
   "confidence": "low",
   "transcript_issues_major": "The transcript stops after 42 minutes, so most of this class is missing from it. Topics after 00:42 come from the notes and could not be checked.",
-  "short_title": "LangChain models: parameters and messages"
+  "short_title": "LangChain models: parameters and messages",
+  "colabs": [
+   {
+    "name": "Langchain Collab",
+    "url": "https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc",
+    "shared": true,
+    "note": "Continued from 18 Jul.",
+    "t": "00:00:54"
+   }
+  ]
  },
  {
   "n": 9,
@@ -3374,7 +3444,23 @@
    "Student names and a job-opening mention appear in the audio and were left out of this record."
   ],
   "confidence": "high",
-  "short_title": "LangChain structured output (CineBot)"
+  "short_title": "LangChain structured output (CineBot)",
+  "colabs": [
+   {
+    "name": "Revision_Parts_1-4",
+    "url": "https://colab.research.google.com/drive/1v15iHbt8lsIRsPYw0UgSOCogaenBo4_W",
+    "shared": true,
+    "note": "Revision at the start of class.",
+    "t": "00:08:26"
+   },
+   {
+    "name": "Langchain_Continue (CineBot)",
+    "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
+    "shared": true,
+    "note": "",
+    "t": null
+   }
+  ]
  },
  {
   "n": 10,
@@ -3679,7 +3765,16 @@
    "Many student questions are only partly captured; the transcript ends with the goodbye at 05:18:50."
   ],
   "confidence": "high",
-  "short_title": "LangChain tools (CineBot)"
+  "short_title": "LangChain tools (CineBot)",
+  "colabs": [
+   {
+    "name": "Langchain_Continue (CineBot)",
+    "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
+    "shared": true,
+    "note": "Continued from 25 Jul.",
+    "t": "00:15:06"
+   }
+  ]
  },
  {
   "n": 11,
@@ -4012,7 +4107,23 @@
    "Notes and recap both say the class had 4.5 hours; the transcript reaches 05:08:23 and ends with a clean sign-off."
   ],
   "confidence": "high",
-  "short_title": "Agents, tool gating and memory (TripMate)"
+  "short_title": "Agents, tool gating and memory (TripMate)",
+  "colabs": [
+   {
+    "name": "Langchain_Continue (CineBot)",
+    "url": "https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T",
+    "shared": true,
+    "note": "Agents and TripMate were added on 1 Aug.",
+    "t": "01:49:03"
+   },
+   {
+    "name": "Student_Reference_Structured_Output_and_Tools",
+    "url": "https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD",
+    "shared": true,
+    "note": "Reference notebook shared this day.",
+    "t": null
+   }
+  ]
  },
  {
   "n": 12,
@@ -4350,7 +4461,16 @@
    "The final MIddleware.ipynb in the repo contains 9 Aug cells that were not taught in this class."
   ],
   "confidence": "high",
-  "short_title": "Middleware 1: summarization, HITL, limits"
+  "short_title": "Middleware 1: summarization, HITL, limits",
+  "colabs": [
+   {
+    "name": "MIddleware",
+    "url": "https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_",
+    "shared": true,
+    "note": "",
+    "t": "00:39:19"
+   }
+  ]
  },
  {
   "n": 13,
@@ -4711,7 +4831,16 @@
    "Short audio dropouts around 02:10:00 to 02:11:40; instructor switched connection."
   ],
   "confidence": "high",
-  "short_title": "Middleware 2: guardrails, PII, tool retries"
+  "short_title": "Middleware 2: guardrails, PII, tool retries",
+  "colabs": [
+   {
+    "name": "MIddleware",
+    "url": "https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_",
+    "shared": true,
+    "note": "Continued from 8 Aug (the 9 Aug section).",
+    "t": "01:00:35"
+   }
+  ]
  },
  {
   "n": 14,
@@ -5082,7 +5211,16 @@
    "Many on-screen actions (which notebook or docs page was open) are inferred from speech since no video is available."
   ],
   "confidence": "high",
-  "short_title": "Shell tool and custom middleware"
+  "short_title": "Shell tool and custom middleware",
+  "colabs": [
+   {
+    "name": "Custom Middleware",
+    "url": "https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH",
+    "shared": true,
+    "note": "",
+    "t": "00:41:48"
+   }
+  ]
  },
  {
   "n": 15,
@@ -5366,7 +5504,16 @@
    "Some function and package names are misheard (for example 'Steam Writer' for stream_writer)."
   ],
   "confidence": "high",
-  "short_title": "Runtime and human-in-the-loop"
+  "short_title": "Runtime and human-in-the-loop",
+  "colabs": [
+   {
+    "name": "Runtime and HITL",
+    "url": "https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL",
+    "shared": true,
+    "note": "",
+    "t": "00:27:19"
+   }
+  ]
  },
  {
   "n": 16,
@@ -8163,7 +8310,23 @@
    "The code shown could not be read clearly in the transcript; the exact LangChain MCP import path is not spoken."
   ],
   "confidence": "high",
-  "short_title": "MCP in LangChain 1: adapter, why multi-agent"
+  "short_title": "MCP in LangChain 1: adapter, why multi-agent",
+  "colabs": [
+   {
+    "name": "LangChain MCP (Untitled2)",
+    "url": "https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8",
+    "shared": true,
+    "note": "Posted on the course notes page as \"Langchain MCP\".",
+    "t": "00:04:26"
+   },
+   {
+    "name": "MCP_in_LangChain_CineBot (2)",
+    "url": "https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC",
+    "shared": false,
+    "note": "",
+    "t": null
+   }
+  ]
  },
  {
   "n": 24,
@@ -13988,7 +14151,16 @@
    "Student questions are partly missing; some are read from chat and not heard."
   ],
   "confidence": "high",
-  "short_title": "CrossExam wrap-up, LangGraph begins"
+  "short_title": "CrossExam wrap-up, LangGraph begins",
+  "colabs": [
+   {
+    "name": "LangGraph quickstart (Untitled4)",
+    "url": "https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi",
+    "shared": false,
+    "note": "",
+    "t": "02:42:13"
+   }
+  ]
  },
  {
   "n": 40,
@@ -14593,7 +14765,16 @@
    "Class ends at 03:47:02 with the closing goodbye."
   ],
   "confidence": "high",
-  "short_title": "LangGraph 2: help desk graph and tracing"
+  "short_title": "LangGraph 2: help desk graph and tracing",
+  "colabs": [
+   {
+    "name": "Langgraph (state and nodes)",
+    "url": "https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi",
+    "shared": true,
+    "note": "",
+    "t": "00:16:26"
+   }
+  ]
  },
  {
   "n": 42,
@@ -14918,7 +15099,23 @@
    "Student names are garbled and are left out of this record."
   ],
   "confidence": "high",
-  "short_title": "LangGraph 3: control flow and reducers"
+  "short_title": "LangGraph 3: control flow and reducers",
+  "colabs": [
+   {
+    "name": "Langgraph (state and nodes)",
+    "url": "https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi",
+    "shared": true,
+    "note": "Revision at the start of class.",
+    "t": "00:27:03"
+   },
+   {
+    "name": "Langgraph - Control Flow",
+    "url": "https://colab.research.google.com/drive/1JHlyP7yUPXpBouRWbcrGKQ7WiwgHRVQQ",
+    "shared": true,
+    "note": "",
+    "t": null
+   }
+  ]
  },
  {
   "n": 43,
@@ -15208,6 +15405,22 @@
    "From 03:34:50 the transcript is mostly short student turns tagged (student)."
   ],
   "confidence": "high",
-  "short_title": "LangGraph 4: Send, Command, workflow patterns"
+  "short_title": "LangGraph 4: Send, Command, workflow patterns",
+  "colabs": [
+   {
+    "name": "Send command and Workflows",
+    "url": "https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv",
+    "shared": true,
+    "note": "",
+    "t": "00:27:45"
+   },
+   {
+    "name": "Project",
+    "url": "https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve",
+    "shared": false,
+    "note": "Empty when checked on 14 Dec.",
+    "t": null
+   }
+  ]
  }
 ]

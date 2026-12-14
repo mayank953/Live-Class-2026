@@ -61,6 +61,12 @@ Click a time to open the transcript at that moment.
 | [02:44:39](../transcripts/2026-08-16.vtt#L6384) | Docs: decorator-based and class-based middleware examples | not in the repo | Shows CallCounter and Logging class examples and the guidance on when to use decorators or classes. |
 | [03:16:31](../transcripts/2026-08-16.vtt#L7896) | PII middleware source / extended model response example | [`PII_middleware.py`](../modules/03-langchain/2026-08-16-custom-middleware/PII_middleware.py) | While answering a student, he pastes the PIIMiddleware source to show that subclassing and overriding before_model replaces its behaviour. The recovered file is a related docs example with Outer and Inner middleware using ExtendedModelResponse and Command; the transcript mentions that API at 04:34:35. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:41:48](../transcripts/2026-08-16.vtt#L1248) | [Custom Middleware](https://colab.research.google.com/drive/1CpnGhWhGG4r8NCIoh0WEmcPEVb6KJ2TH) |  |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-08-16-custom-middleware`](../modules/03-langchain/2026-08-16-custom-middleware)

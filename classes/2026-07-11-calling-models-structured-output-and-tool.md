@@ -62,6 +62,12 @@ Click a time to open the transcript at that moment.
 | [03:03:53](../transcripts/2026-07-11.vtt#L8020) | _06 Project Zero agent | [`_06_project_zero_agent.py`](../modules/02-agents-in-pure-python/project-0/_06_project_zero_agent.py) | Walked through at a high level only (loop, max turns, tools by name); not run, to be run next class. |
 | [03:37:44](../transcripts/2026-07-11.vtt#L9936) | Learning platform messages group | [learn.krishnaikacademy.com](https://learn.krishnaikacademy.com/messages) | Named as the place to post questions between classes (URL as spoken). |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:11:50](../transcripts/2026-07-11.vtt#L220) | [Python & Agents](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) |  |
+
 ## Code folders
 
 - [`modules/02-agents-in-pure-python/project-0`](../modules/02-agents-in-pure-python/project-0)

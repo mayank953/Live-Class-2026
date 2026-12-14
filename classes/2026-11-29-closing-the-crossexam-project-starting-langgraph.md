@@ -58,6 +58,12 @@ Click a time to open the transcript at that moment.
 | [02:43:38](../transcripts/2026-11-29.vtt#L7039) | Google Colab notebook for the agent loop | not in the repo | Installed langchain, langgraph and the Anthropic integration, ran the full code and drew the graph; no Colab URL was given. |
 | [02:46:41](../transcripts/2026-11-29.vtt#L7219) | LangGraph Module 1 notebooks (why LangGraph, state/nodes/edges, agent from raw parts) | [`1.1_why_langgraph.ipynb`](../modules/08-langgraph/LangGraph-Notebooks/01-foundations/1.1_why_langgraph.ipynb) | Promised, not shown: Mayank said the notebooks would reach the main GitHub repo by the next day. The repo holds 1.1 to 1.3 for this module, matching the topics taught. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [02:42:13](../transcripts/2026-11-29.vtt#L7009) | [LangGraph quickstart (Untitled4)](https://colab.research.google.com/drive/1gQnBCpgOwTEKvGt0YVpoXKb9khKF8swi) (not shared yet) |  |
+
 ## Code folders
 
 - [`modules/08-langgraph/2026-11-29-first-class`](../modules/08-langgraph/2026-11-29-first-class)

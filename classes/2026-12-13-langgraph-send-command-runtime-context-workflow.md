@@ -57,6 +57,13 @@ Click a time to open the transcript at that moment.
 | [03:24:03](../transcripts/2026-12-13.vtt#L6860) | Complaint desk graph module | [`complaint_desk.py`](../modules/08-langgraph/LangGraph-Notebooks/projects/complaint_desk/complaint_desk.py) | Not opened by name. The instructor says the graph can be started as a server for Studio and Agent Chat UI; this is the project file that matches. |
 | [03:31:47](../transcripts/2026-12-13.vtt#L7136) | Live-Class-2026 course repo | [github.com](https://github.com/mayank953/Live-Class-2026) | Instructor tells learners where the code and the control-flow PDF live in the GitHub repo. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:27:45](../transcripts/2026-12-13.vtt#L704) | [Send command and Workflows](https://colab.research.google.com/drive/10ZCxWsEzS6QRR3g3VIURmJJwfcOrH2Hv) |  |
+|  | [Project](https://colab.research.google.com/drive/1gk01KRHmJDbGZFGMBhYBx6bbDqZjC0Ve) (not shared yet) | Empty when checked on 14 Dec. |
+
 ## Code folders
 
 - [`modules/08-langgraph/LangGraph-Notebooks`](../modules/08-langgraph/LangGraph-Notebooks)

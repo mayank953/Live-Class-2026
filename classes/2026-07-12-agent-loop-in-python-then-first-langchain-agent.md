@@ -60,6 +60,13 @@ Click a time to open the transcript at that moment.
 | [03:04:45](../transcripts/2026-07-12.vtt#L10699) | langchain_basics.py | [`langchain_basics.py`](../modules/03-langchain/2026-07-12-intro-to-langchain/langchain_basics.py) | Great Gatsby research agent code copied from the docs and explained; not run. |
 | [01:32:47](../transcripts/2026-07-12.vtt#L4889) | Class 4 and 5 notebook and flowchart made during the break | not in the repo | Mayank says he made a flowchart and notebook during the break; the repo PDFs may be these but the transcript does not name them. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [01:34:40](../transcripts/2026-07-12.vtt#L4989) | [Python & Agents](https://colab.research.google.com/drive/1T9Rp9K7k2jc7uI9gp6TTERRau4GrqiAl) | Continued from 11 Jul. |
+|  | [verbose_tool_agent_colab](https://colab.research.google.com/drive/1HrK8GRlJQNXfoYoV81p-sz1tYDKygNim) | The agent loop walkthrough. |
+
 ## Code folders
 
 - [`modules/02-agents-in-pure-python/project-0`](../modules/02-agents-in-pure-python/project-0)

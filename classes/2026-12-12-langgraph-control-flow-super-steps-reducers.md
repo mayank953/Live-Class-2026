@@ -58,6 +58,13 @@ Click a time to open the transcript at that moment.
 | [02:49:17](../transcripts/2026-12-12.vtt#L7759) | Claude certification foundation course page | not in the repo | Mentioned while answering a student about Claude certification; no URL given. |
 | [03:34:12](../transcripts/2026-12-12.vtt#L10824) | Artificial Analysis AI intelligence index website | not in the repo | Shown to compare models by use case when a student asks how to choose a model; site is named loosely and no URL is spoken. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:27:03](../transcripts/2026-12-12.vtt#L1059) | [Langgraph (state and nodes)](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) | Revision at the start of class. |
+|  | [Langgraph - Control Flow](https://colab.research.google.com/drive/1JHlyP7yUPXpBouRWbcrGKQ7WiwgHRVQQ) |  |
+
 ## Code folders
 
 - [`modules/08-langgraph/LangGraph-Notebooks`](../modules/08-langgraph/LangGraph-Notebooks)

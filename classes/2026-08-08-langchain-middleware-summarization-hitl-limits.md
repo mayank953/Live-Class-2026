@@ -60,6 +60,12 @@ Click a time to open the transcript at that moment.
 | [03:09:24](../transcripts/2026-08-08.vtt#L7672) | Claude status page | not in the repo | Shown to make the point that provider outages are common, so fallback is needed. |
 | [03:36:51](../transcripts/2026-08-08.vtt#L8996) | LangGraph persistence docs | not in the repo | Opened to explain checkpointers, stores and interrupts as the reason to move to LangGraph for deeper control. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:39:19](../transcripts/2026-08-08.vtt#L1032) | [MIddleware](https://colab.research.google.com/drive/1Qt9uU2HhDvtFTWwbbFBYxK86jJypv1w_) |  |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-08-08-middleware`](../modules/03-langchain/2026-08-08-middleware)

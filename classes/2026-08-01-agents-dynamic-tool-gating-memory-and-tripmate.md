@@ -59,6 +59,13 @@ Click a time to open the transcript at that moment.
 | [03:33:24](../transcripts/2026-08-01.vtt#L11069) | Course links page (centralized index) | not in the repo | Sent in chat to a new student as the one place for assignments, Colabs and the doubt bot. |
 | [04:34:28](../transcripts/2026-08-01.vtt#L14809) | Claude app model switching | not in the repo | Used to show that changing model mid-chat is a software design choice, not an agent limit. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [01:49:03](../transcripts/2026-08-01.vtt#L5034) | [Langchain_Continue (CineBot)](https://colab.research.google.com/drive/1BfYVnjabM0BYL0Wr6zqabdFCn6-Waz-T) | Agents and TripMate were added on 1 Aug. |
+|  | [Student_Reference_Structured_Output_and_Tools](https://colab.research.google.com/drive/1KlOpWf5-KIwsA0UaqWH98eISyZZQphXD) | Reference notebook shared this day. |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-08-01-agents-memory-middleware`](../modules/03-langchain/2026-08-01-agents-memory-middleware)

@@ -64,6 +64,12 @@ Click a time to open the transcript at that moment.
 | [04:17:13](../transcripts/2026-07-18.vtt#L9884) | Mayank GPT (custom GPT) | not in the repo | Used live to answer hardware needs for a 120B open model. |
 | [04:23:57](../transcripts/2026-07-18.vtt#L10304) | Course portal live sessions page | not in the repo | Shows where past recordings are, under live sessions, scrolling down. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:23:15](../transcripts/2026-07-18.vtt#L596) | [Langchain Collab](https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc) |  |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-07-18-model-layer`](../modules/03-langchain/2026-07-18-model-layer)

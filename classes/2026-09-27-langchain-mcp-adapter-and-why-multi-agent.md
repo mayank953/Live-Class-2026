@@ -61,6 +61,13 @@ Click a time to open the transcript at that moment.
 | [01:49:58](../transcripts/2026-09-27.vtt#L5454) | LangChain multi-agent documentation | not in the repo | Shown to map sub-agents, handoffs and custom workflow to the patterns. |
 | [02:44:15](../transcripts/2026-09-27.vtt#L8444) | Instructor video on running Claude Code free | not in the repo | Pointed to on his YouTube channel for students without a Claude subscription. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:04:26](../transcripts/2026-09-27.vtt#L229) | [LangChain MCP (Untitled2)](https://colab.research.google.com/drive/1lRkyoJPLZ6wVOzFo1GpkGrJLv2u6Wpf8) | Posted on the course notes page as "Langchain MCP". |
+|  | [MCP_in_LangChain_CineBot (2)](https://colab.research.google.com/drive/1NExj2a8hxlNg6dLPT0FYmQfqX_ztBUFC) (not shared yet) |  |
+
 ## Code folders
 
 - [`modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client`](../modules/05-langchain-mcp-and-multi-agent/2026-09-27-langchain-mcp-client)

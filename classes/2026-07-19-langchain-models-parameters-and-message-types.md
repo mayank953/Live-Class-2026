@@ -59,6 +59,12 @@ Click a time to open the transcript at that moment.
 | [00:39:30](../transcripts/2026-07-19.vtt#L1929) | Claude web app | not in the repo | Used to show the token count of a simple greeting, which includes the hidden system message. |
 | [00:41:04](../transcripts/2026-07-19.vtt#L2024) | Custom GPT with a fixed system message | not in the repo | Mentioned as an example of a product whose system message users cannot change; not opened on screen in this part. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:00:54](../transcripts/2026-07-19.vtt#L39) | [Langchain Collab](https://colab.research.google.com/drive/16yT0w6ha6eWK2dOHsOrj7qW8oZiIvGxc) | Continued from 18 Jul. |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-07-18-model-layer`](../modules/03-langchain/2026-07-18-model-layer)

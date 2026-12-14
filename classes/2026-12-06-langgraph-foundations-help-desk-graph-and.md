@@ -59,6 +59,12 @@ Click a time to open the transcript at that moment.
 | [02:48:00](../transcripts/2026-12-06.vtt#L7579) | Agent Chat UI (official GitHub repo) | not in the repo | Shown with its demo video and setup steps; the repo URL was not spoken. |
 | [02:49:40](../transcripts/2026-12-06.vtt#L7639) | Agent Chat UI hosted app | [agentchat.vercel.app](https://agentchat.vercel.app) | Used with deployment URL localhost 2024 and graph ID help_desk; URL taken from the notes because the transcript spelling is garbled. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:16:26](../transcripts/2026-12-06.vtt#L769) | [Langgraph (state and nodes)](https://colab.research.google.com/drive/1UKFHf-RubXHwh62SvgNO7PsWD38ivITi) |  |
+
 ## Code folders
 
 - [`modules/08-langgraph/LangGraph-Notebooks`](../modules/08-langgraph/LangGraph-Notebooks)

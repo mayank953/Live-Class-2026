@@ -56,6 +56,12 @@ Click a time to open the transcript at that moment.
 | [01:29:45](../transcripts/2026-08-22.vtt#L1174) | Google ADK and other framework docs | not in the repo | Searched for runtime to show other frameworks have the same idea under other names. |
 | [02:05:14](../transcripts/2026-08-22.vtt#L1504) | Previous class assignment (Agents and prebuilt middleware) | not in the repo | Mentioned as available on GitHub and the course link page; solutions promised the next week. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [00:27:19](../transcripts/2026-08-22.vtt#L354) | [Runtime and HITL](https://colab.research.google.com/drive/1dFuLlELzyS2NDIBgeVOowrqGJGFPERSL) |  |
+
 ## Code folders
 
 - [`modules/03-langchain/2026-08-22-runtime-and-hitl`](../modules/03-langchain/2026-08-22-runtime-and-hitl)

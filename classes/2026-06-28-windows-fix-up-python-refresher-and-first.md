@@ -69,6 +69,12 @@ Click a time to open the transcript at that moment.
 | [02:52:44](../transcripts/2026-06-28.vtt#L6552) | OpenAI chat completions API docs page | not in the repo | Shown to compare the real client call with the fake one; he says he will add the page to the notes. |
 | [03:08:12](../transcripts/2026-06-28.vtt#L7332) | Pydantic User model demo | not in the repo | Typed live in the editor or notebook; no matching file in the repo list for this class. |
 
+## Colab notebooks
+
+| Time | Notebook | Note |
+|---|---|---|
+| [01:00:00](../transcripts/2026-06-28.vtt#L1832) | [Python Refresher & Pydantic](https://colab.research.google.com/drive/10u_Rae677OnKyOkgAS72gr2gyMNKcqSm) |  |
+
 ## Code folders
 
 - [`modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic`](../modules/01-python-and-pydantic/2026-06-28-python-refresher-and-pydantic)
