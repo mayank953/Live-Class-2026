@@ -49,7 +49,7 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 | **MCP in LangChain and multi-agent patterns** | 23–25 | Using MCP servers from LangChain agents, then the main multi-agent patterns: subagents, handoffs, routers and skills. | [`modules/05-langchain-mcp-and-multi-agent/`](modules/05-langchain-mcp-and-multi-agent) |
 | **Project 1: Meridian AI** | 26–32 | An end-to-end audit assistant: settings and logging, RAG, LangChain agents, FastAPI, a React screen, Docker and Google Cloud. | [`modules/06-meridian-ai/`](modules/06-meridian-ai) · [project repo](https://github.com/mayank953/meridian-ai-learner) |
 | **Project 2: CrossExam** | 33–38 | A forward-deployed-engineer build from a client problem to a cloud deployment, one git branch per build step. | [`modules/07-crossexam/`](modules/07-crossexam) · [project repo](https://github.com/mayank953/crossexam-project) |
-| **LangGraph** | 39–43 | State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph. | [`modules/08-langgraph/`](modules/08-langgraph) |
+| **LangGraph** | 39–45 | State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph. | [`modules/08-langgraph/`](modules/08-langgraph) |
 <!-- END GENERATED: modules -->
 
 ## Classes
@@ -133,6 +133,8 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 | 41 | Sun 6 | [LangGraph foundations: help desk graph and tracing](classes/2026-12-06-langgraph-foundations-help-desk-graph-and.md) | create_agent shown to be a LangGraph graph, then a small three-route help desk graph built, traced in LangSmith and run in Studio and Agent Chat UI. |
 | 42 | Sat 12 | [LangGraph control flow: super-steps, reducers, joins](classes/2026-12-12-langgraph-control-flow-super-steps-reducers.md) | A slow, code-first walk through how LangGraph runs parallel branches, why same-key writes need a reducer, and how three join styles change how often a node runs. |
 | 43 | Sun 13 | [LangGraph: Send, Command, Runtime Context, Workflow Patterns](classes/2026-12-13-langgraph-send-command-runtime-context-workflow.md) | Module 2 control flow continues: MapReduce with Send, routing with Command, read-only runtime context, five workflow patterns, and a food-delivery complaint desk project. |
+| 44 | Sat 19 | [LangGraph checkpointers, threads and long chat history](classes/2026-12-19-langgraph-checkpointers-threads-and-long-chat.md) | How a LangGraph run saves a snapshot of its state after every super-step, how threads keep runs apart, and how to edit, store and trim that saved state. |
+| 45 | Sun 20 | [Long-term memory with the store, and streaming](classes/2026-12-20-long-term-memory-with-the-store-and-streaming.md) | The store for long-term memory, semantic search over memories, and the LangGraph stream modes for live progress. |
 <!-- END GENERATED: classes -->
 
 ## More resources
@@ -143,7 +145,7 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 - Project slides: [Meridian AI](https://meridian-ai-course.netlify.app) · [CrossExam](https://crossexam-course.netlify.app/)
 - [All class data as tables (CSV)](data/README.md): one file each for classes, timelines, resources, Colab notebooks and questions
 - [Recordings guide (PDF)](docs/recordings-guide.pdf): the name, section, description and chapters for every class recording
-- [Glossary](docs/glossary.md) · [Detailed glossary](docs/glossary-detailed.md) · [Colab notebooks](docs/colab-notebooks.md) · [MCP interview questions](docs/interview-questions-mcp.md) · [Links and community projects](docs/links-and-community.md)
+- [Glossary](docs/glossary.md) · [Detailed glossary](docs/glossary-detailed.md) · [Colab notebooks](docs/colab-notebooks.md) · [MCP interview questions](docs/interview-questions-mcp.md) · [GenAI and LangGraph interview questions](docs/interview-questions-genai-and-langgraph.md) · [Links and community projects](docs/links-and-community.md)
 
 Recordings are on the Krish Naik Academy platform: course "Agentic AI & AgentOps Specialization Bootcamp 3.0 with Cloud" → Live Session.
 

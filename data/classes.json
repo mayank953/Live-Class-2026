@@ -13989,5 +13989,583 @@
    "Teaching starts at about 00:05:28.",
    "The break runs from about 01:44:12 to 01:56:02; open Q&A begins at 03:34:50."
   ]
+ },
+ {
+  "n": 44,
+  "date": "2026-12-19",
+  "module": "08-langgraph",
+  "title": "LangGraph checkpointers, threads and long chat history",
+  "tagline": "How a LangGraph run saves a snapshot of its state after every super-step, how threads keep runs apart, and how to edit, store and trim that saved state.",
+  "page": "classes/2026-12-19-langgraph-checkpointers-threads-and-long-chat.md",
+  "transcript": "transcripts/2026-12-19.vtt",
+  "notes": null,
+  "recap": null,
+  "duration": "4 h 28 min",
+  "what_taught": "The class started Module 3 by explaining why a plain graph run is forgotten and how persistence fixes it, with a checkpointer for state within a thread and a store for facts across threads. A kitchen order graph showed one snapshot per super-step, followed by a parallel graph that resumed after a failure without re-running the node that had already finished. The thread ID was then covered in detail: separate threads for separate people, an error when no thread ID is given, the five ways to continue a thread, and the history of snapshots. Next came editing saved state with update_state and saving checkpoints to a SQLite file so they survive a restart. The last part showed why a long message history is a problem and how to trim, delete or summarize it, with a questions session on updating state mid-run, time travel and memory.",
+  "main_ideas": [
+   "A normal LangGraph run keeps nothing after it ends, so persistence is needed to resume, recover from a failure or remember a conversation.",
+   "A checkpointer saves a snapshot of the graph state after every super-step, grouped by thread ID; a store keeps facts across threads.",
+   "The checkpointer saves only the state, and it does so automatically once the graph is compiled with it.",
+   "If one node in a super-step fails, the nodes that already succeeded are not run again when you resume.",
+   "A thread ID is required with a checkpointer; a new thread ID starts with empty state, and the same thread ID adds to the saved state through the reducers.",
+   "Invoking with None and the same config resumes unfinished work, while a new input is applied to the saved state and starts from the entry point.",
+   "update_state edits the saved state without running any node; the edit is saved as a new checkpoint.",
+   "An in-memory saver is lost on restart; a SQLite or Postgres saver keeps checkpoints on disk.",
+   "Long message history raises cost and can pass the context window; trim changes only what the model sees, delete removes messages from state, and summarize replaces old messages with one summary."
+  ],
+  "timeline": [
+   {
+    "t": "00:26:37",
+    "label": "Why persistence",
+    "detail": "Introduces Module 3 and explains that a normal graph run is not saved, so resuming, recovering from a failure and remembering need persistence."
+   },
+   {
+    "t": "00:31:22",
+    "label": "Checkpointer and store",
+    "detail": "Explains the checkpointer as short-term memory per thread and the store as long-term memory across threads, with the order-ticket analogy."
+   },
+   {
+    "t": "00:40:47",
+    "label": "Compiling with a checkpointer",
+    "detail": "Reads the persistence docs page: compile with a checkpointer, a store or both, and pass a thread ID when invoking."
+   },
+   {
+    "t": "00:44:04",
+    "label": "Kitchen graph in Colab",
+    "detail": "Opens the Colab notebook and builds the take order, cook, deliver graph that is used for most of the class."
+   },
+   {
+    "t": "00:53:47",
+    "label": "Without and with a checkpointer",
+    "detail": "Runs the graph with no checkpointer to show it starts from scratch each time, then compiles it with a memory saver."
+   },
+   {
+    "t": "00:56:58",
+    "label": "One snapshot per super-step",
+    "detail": "Reads the state history and walks through the five snapshots a three-node run produces."
+   },
+   {
+    "t": "01:03:18",
+    "label": "Common issues",
+    "detail": "Covers thread ID length, the in-memory saver being lost on restart, and checkpoints growing without limit."
+   },
+   {
+    "t": "01:09:42",
+    "label": "Why use checkpointers",
+    "detail": "Lists human-in-the-loop, memory, time travel and fault tolerance as the reasons to save checkpoints."
+   },
+   {
+    "t": "01:12:50",
+    "label": "Super-steps and joins",
+    "detail": "Walks through sequential, parallel and uneven graphs to show how many times each node runs, and when a join waits."
+   },
+   {
+    "t": "01:26:41",
+    "label": "Parallel nodes and resuming",
+    "detail": "Runs cook and pack drinks in parallel, fails one node, fixes the cause and resumes so only the failed node runs again."
+   },
+   {
+    "t": "01:53:01",
+    "label": "Threads and ways to continue",
+    "detail": "Explains the thread ID as the key for saved state and the options: new input, None to resume, Command resume, and replay."
+   },
+   {
+    "t": "02:00:47",
+    "label": "One folder per order",
+    "detail": "Runs two threads for two people, shows the reducer appending the log, the missing thread ID error and the checkpoint metadata."
+   },
+   {
+    "t": "02:16:17",
+    "label": "Editing the state",
+    "detail": "Uses update_state to correct a saved order and shows the edit saved as a new checkpoint, with a Claude Code example of changing a plan mid-run."
+   },
+   {
+    "t": "02:24:07",
+    "label": "Saving state to SQLite",
+    "detail": "Swaps the in-memory saver for a SQLite saver and reads the same state back through a new saver, then opens the database file."
+   },
+   {
+    "t": "02:39:51",
+    "label": "Long history is a problem",
+    "detail": "Shows a message history growing with token counts, then explains trim, delete and summarize and why summarize with delete works well."
+   },
+   {
+    "t": "03:08:52",
+    "label": "Summarizing on a threshold and update_state",
+    "detail": "Answers when to summarize (by length or tokens), how Claude compacts context, and why update_state does not run any node."
+   }
+  ],
+  "resources": [
+   {
+    "t": "00:40:47",
+    "kind": "doc",
+    "name": "LangGraph persistence documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Read on screen for compiling with a checkpointer, thread IDs, common issues and the ways to continue a thread."
+   },
+   {
+    "t": "00:44:04",
+    "kind": "colab",
+    "name": "Langgraph Checkpointer and Store (Colab)",
+    "path": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb",
+    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
+    "how_used": "Built live: the kitchen graph, snapshots per super-step, parallel nodes, threads, editing and saving state, and long history."
+   },
+   {
+    "t": "00:55:26",
+    "kind": "notebook",
+    "name": "Threads and checkpoints notebook",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.1_threads_and_checkpoints.ipynb",
+    "url": null,
+    "how_used": "The repo notebook that matches the checkpointer, thread and update_state parts of the class; learners run it themselves."
+   },
+   {
+    "t": "01:12:50",
+    "kind": "slides",
+    "name": "LangGraph Supersteps Visual Guide (PDF)",
+    "path": "modules/08-langgraph/slides/LangGraph_Supersteps_Visual_Guide.pdf",
+    "url": null,
+    "how_used": "Visual guide to super-steps for sequential, parallel, uneven and join graphs; the same explanation was generated and read live in class."
+   },
+   {
+    "t": "01:53:01",
+    "kind": "slides",
+    "name": "Module 3 Memory and Streaming slides",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/Module-3-Memory-Streaming-Slides.pdf",
+    "url": null,
+    "how_used": "Slides on threads, checkpoints and the options for continuing a thread."
+   },
+   {
+    "t": "02:19:26",
+    "kind": "tool",
+    "name": "Claude Code plan changed mid-run",
+    "path": null,
+    "url": null,
+    "source": "Live demo in class",
+    "how_used": "Showed a research plan being updated while it ran, as a real example of changing state mid-run."
+   },
+   {
+    "t": "02:25:41",
+    "kind": "tool",
+    "name": "SQLite viewer",
+    "path": null,
+    "url": null,
+    "source": "Tool used in class",
+    "how_used": "Opened the saved orders database to show the checkpoints and writes tables."
+   },
+   {
+    "t": "02:52:36",
+    "kind": "notebook",
+    "name": "Short-term memory notebook",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.2_short_term_memory.ipynb",
+    "url": null,
+    "how_used": "Repo notebook with the trim, delete and summarize examples; learners were asked to run the delete example themselves."
+   },
+   {
+    "t": "02:54:20",
+    "kind": "repo",
+    "name": "LangGraph notebooks folder",
+    "path": "modules/08-langgraph/LangGraph-Notebooks",
+    "url": null,
+    "how_used": "Shown as the place where all Module 3 notebooks and slides are stored."
+   }
+  ],
+  "code": [
+   "modules/08-langgraph/LangGraph-Notebooks"
+  ],
+  "qa": [
+   {
+    "t": "00:39:08",
+    "q": "Is the checkpointer the same as saving the conversation?",
+    "a": "No. The checkpointer saves only the graph state, as a snapshot after every super-step. What is in the state, such as messages, is up to you."
+   },
+   {
+    "t": "01:04:48",
+    "q": "Can a checkpointer resume a long task after a few days?",
+    "a": "Yes, in principle, for example a human-in-the-loop wait. Saved checkpoints cost storage, so you need a limit on how long and how many you keep."
+   },
+   {
+    "t": "01:51:27",
+    "q": "Is the thread ID generated automatically or do I pass it?",
+    "a": "You pass it yourself in the config. It must be set by the developer, and you need the same value later to read or resume that thread."
+   },
+   {
+    "t": "02:03:54",
+    "q": "What happens when you run again on the same thread with a new input?",
+    "a": "The new input is merged into the saved state by the reducers. A key with a reducer, like the log, is appended; a key without one is replaced."
+   },
+   {
+    "t": "02:08:39",
+    "q": "Why do we get an error when no thread ID is passed?",
+    "a": "The graph was compiled with a checkpointer, and the checkpointer needs a thread ID to know where to save and read the snapshots."
+   },
+   {
+    "t": "02:09:57",
+    "q": "Does the state change while a node is running?",
+    "a": "No. A node reads the state it started with, and its update is applied when the node finishes. Time travel was left for the human-in-the-loop module."
+   },
+   {
+    "t": "02:31:59",
+    "q": "Does update_state only make sense before a run has finished?",
+    "a": "It works on the saved state at any time. It is useful for correcting a value or applying a change such as a modified order, and it edits the state without running any node."
+   },
+   {
+    "t": "02:56:04",
+    "q": "What is the best way to control token cost for a long chat?",
+    "a": "Summarize the old messages and delete them, keeping the last few. This saves tokens and keeps the main context. Explain it in interviews as a state-handling choice, not just delete or summarize."
+   },
+   {
+    "t": "03:08:52",
+    "q": "Can summarizing happen at regular intervals instead of on every run?",
+    "a": "Yes, with a separate loop on a timer, but checking the message count or token total before each call is simpler. Both can be combined."
+   },
+   {
+    "t": "03:16:00",
+    "q": "After update_state to a calzone, why does the log not show took the order for it?",
+    "a": "Because the graph was not invoked. update_state only edits the saved state. Running the graph later would carry on from that state."
+   },
+   {
+    "t": "03:33:07",
+    "q": "How would you explain persistence in an interview?",
+    "a": "Persistence means the graph state is stored, so a run can resume, rerun or recover after a failure. Checkpointers save state per thread and a store keeps facts across threads."
+   },
+   {
+    "t": "03:37:47",
+    "q": "A 10-step task gets new instructions at step 8. How do you handle it?",
+    "a": "Use an interrupt, update the saved state, such as the to-do list, with the new instructions, and let the run continue from there."
+   },
+   {
+    "t": "03:55:32",
+    "q": "When should you use a sub-agent instead of trimming or summarizing?",
+    "a": "When a task such as summarizing a repo can run on its own and return only a short result, so the main context is not filled with its messages."
+   },
+   {
+    "t": "04:15:38",
+    "q": "How do persistence, short-term memory and long-term memory relate?",
+    "a": "Persistence is saving, which is memory. Short-term memory is done with a checkpointer per thread. Long-term memory is done with a store, which is key-value data shared across threads."
+   }
+  ],
+  "assignments": [
+   "Run the Colab notebook and the Module 3 notebooks yourself, including the kitchen graph and the parallel graph with the failing node.",
+   "Try the delete example from the short-term memory notebook and check what the checkpoint history shows after deleting messages.",
+   "Read the Supersteps Visual Guide and the Module 3 slides before the next class."
+  ],
+  "short_title": "LangGraph 5: Checkpointer and threads",
+  "colabs": [
+   {
+    "name": "Langgraph Checkpointer and Store",
+    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
+    "shared": true,
+    "note": "",
+    "t": "00:44:04",
+    "repo": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb"
+   },
+   {
+    "name": "Langgraph Store",
+    "url": "https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY",
+    "shared": true,
+    "note": "",
+    "t": null,
+    "repo": "colab/2026-12-20-langgraph-store.ipynb"
+   }
+  ],
+  "diagram": "flowchart LR\n  A[\"Compile graph with checkpointer\"] --> B[\"Run with a thread ID\"]\n  B --> C[\"Snapshot saved after each super step\"]\n  C --> D[\"Resume, edit or replay a thread\"]\n  C --> E[\"Trim or summarize long history\"]",
+  "recording_notes": [
+   "Teaching on the topic starts at about 00:26:37; the first part covers the new class pages.",
+   "The break runs from about 01:39:24 to 01:51:27.",
+   "Student questions begin at about 03:08:52, and longer open Q&A runs from about 03:33:07."
+  ]
+ },
+ {
+  "n": 45,
+  "date": "2026-12-20",
+  "module": "08-langgraph",
+  "title": "Long-term memory with the store, and streaming",
+  "tagline": "The store for long-term memory, semantic search over memories, and the LangGraph stream modes for live progress.",
+  "page": "classes/2026-12-20-long-term-memory-with-the-store-and-streaming.md",
+  "transcript": "transcripts/2026-12-20.vtt",
+  "notes": null,
+  "recap": null,
+  "duration": "3 h 22 min",
+  "what_taught": "The class opened with a recap of checkpointers and a comparison of short-term memory (state and a checkpointer, tied to a thread) with long-term memory (a store, shared across threads). The instructor showed what a chat assistant keeps as memories, then built an in-memory store in a Colab notebook with namespaces, keys, put, get and search, and added semantic search with an embedding model. A small graph used the checkpointer and the store together, and the class discussed when to save memories and what belongs in each. After the break, streaming was taught: why to show progress, the updates, values, custom and messages stream modes, the V2 output format, LLM token streaming and filtering by tag or node. The class ended with a customer-bot mini project that combines checkpointer, store and streaming, and an open question round.",
+  "main_ideas": [
+   "A checkpointer saves graph state for one thread, while a store keeps key-value memories that any thread can read.",
+   "Short-term memory is the messages and state of one chat; long-term memory is what should survive across chats, such as user preferences.",
+   "A store item has a namespace tuple, a key and a value dictionary, and you read it with get or search.",
+   "Semantic search needs an embedding model set on the store and a choice of which fields to embed, so you can ask for memories by meaning.",
+   "Production apps use both: the checkpointer for chat state and the store for facts about the user; developers decide what goes where.",
+   "Streaming is more than LLM tokens: updates shows what each node changed, values shows the full state, custom lets a node send its own progress.",
+   "Use version v2 of streaming so every chunk has the same shape, and use the messages mode for LLM tokens.",
+   "Filter streamed tokens by tag or by the node name in the metadata so internal model calls are never shown to the user."
+  ],
+  "timeline": [
+   {
+    "t": "00:03:07",
+    "label": "Recap and plan",
+    "detail": "Recapped the checkpointer work and gave the road ahead: streaming, human in the loop, subgraphs, then RAG and other frameworks."
+   },
+   {
+    "t": "00:09:19",
+    "label": "Short-term vs long-term memory",
+    "detail": "Short-term memory is state plus a checkpointer and a thread ID; long-term memory persists across conversations."
+   },
+   {
+    "t": "00:13:59",
+    "label": "Questions on checkpointers and databases",
+    "detail": "Answered questions on context limits, choosing Postgres or MongoDB, one checkpointer per graph and when SQLite is enough."
+   },
+   {
+    "t": "00:23:30",
+    "label": "The store: namespaces, keys, put and get",
+    "detail": "Explained that a store holds key-value data for any thread, and walked through namespaces as tuples, put, get and search."
+   },
+   {
+    "t": "00:37:03",
+    "label": "Notebook demo of the store",
+    "detail": "Built an in-memory store in the Colab, put several items, read them back, and counted items and namespaces under one user prefix."
+   },
+   {
+    "t": "00:59:49",
+    "label": "Embeddings on the store",
+    "detail": "Configured the store with an embedding model and fields, searched with a natural-language query, and named Mem0 and PGVector."
+   },
+   {
+    "t": "01:02:52",
+    "label": "Checkpointer and store in one graph",
+    "detail": "Walked through a graph that saves a fact when text starts with remember and otherwise reads the store, compiled with both."
+   },
+   {
+    "t": "01:12:08",
+    "label": "What to remember and when",
+    "detail": "Covered semantic, episodic and procedural memory, and saving in the hot path or in the background."
+   },
+   {
+    "t": "01:43:35",
+    "label": "Why stream",
+    "detail": "Used a research assistant's visible progress to show why apps should surface state changes."
+   },
+   {
+    "t": "01:56:14",
+    "label": "Stream and astream, and the v2 format",
+    "detail": "Explained stream and astream, the stream modes list, and why v2 gives one chunk shape."
+   },
+   {
+    "t": "02:03:53",
+    "label": "Updates and values modes",
+    "detail": "Compared updates, which shows what changed per node, with values, which shows the full state for debugging."
+   },
+   {
+    "t": "02:06:55",
+    "label": "Custom mode and stream writer",
+    "detail": "Used a stream writer to send progress such as percent done, and combined updates with custom."
+   },
+   {
+    "t": "02:19:41",
+    "label": "LLM token streaming",
+    "detail": "Streamed model tokens with the messages mode and showed that tokens appear even when a node calls invoke."
+   },
+   {
+    "t": "02:27:30",
+    "label": "Tags, node filter and metadata",
+    "detail": "Filtered tokens by tag, used a no-stream tag, and printed chunk metadata to filter by node name."
+   },
+   {
+    "t": "02:44:49",
+    "label": "Mini project: customer bot with memory",
+    "detail": "Walked through a bot that combines tools, streaming, a checkpointer and a per-customer store, and its common errors."
+   },
+   {
+    "t": "02:49:27",
+    "label": "Summary and what is next",
+    "detail": "Summarized memory and streaming and previewed human in the loop, time travel and subgraphs."
+   }
+  ],
+  "resources": [
+   {
+    "t": "00:05:03",
+    "kind": "doc",
+    "name": "Interview questions shared by a student",
+    "path": "docs/interview-questions-genai-and-langgraph.md",
+    "url": null,
+    "how_used": "Skills-round and final-round questions from a real interview, discussed at the start of class."
+   },
+   {
+    "t": "00:06:29",
+    "kind": "colab",
+    "name": "Langgraph Checkpointer and Store (19 Dec Colab)",
+    "path": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb",
+    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
+    "how_used": "Revisited at the start as the notebook for checkpointers; students were pointed to it."
+   },
+   {
+    "t": "00:31:04",
+    "kind": "colab",
+    "name": "Langgraph Store (20 Dec Colab)",
+    "path": "colab/2026-12-20-langgraph-store.ipynb",
+    "url": "https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY",
+    "how_used": "Notebook built in class for the store, semantic search and the stream modes."
+   },
+   {
+    "t": "00:21:57",
+    "kind": "slides",
+    "name": "Module 3 memory and streaming slides",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/Module-3-Memory-Streaming-Slides.pdf",
+    "url": null,
+    "how_used": "Slide link shared for the memory and streaming topics."
+   },
+   {
+    "t": "00:18:41",
+    "kind": "tool",
+    "name": "Memories view in a chat assistant",
+    "path": null,
+    "url": null,
+    "source": "Shown on screen in class",
+    "how_used": "Showed stored memories grouped by topic as a real example of namespaces."
+   },
+   {
+    "t": "00:59:49",
+    "kind": "doc",
+    "name": "LangGraph memory and store documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Read for embeddings config, search by query and custom stores."
+   },
+   {
+    "t": "01:46:38",
+    "kind": "doc",
+    "name": "LangGraph streaming documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Used for stream modes, v2 format, token streaming, tags and custom data."
+   },
+   {
+    "t": "01:43:35",
+    "kind": "tool",
+    "name": "Research progress view in a chat assistant",
+    "path": null,
+    "url": null,
+    "source": "Shown on screen in class",
+    "how_used": "Used as an example of streaming progress that is not LLM text."
+   },
+   {
+    "t": "02:44:49",
+    "kind": "code",
+    "name": "Customer bot with memory, checkpoint and streaming",
+    "path": null,
+    "url": null,
+    "source": "Shown on screen in class",
+    "how_used": "Mini project that combines tools, summarizing, a store per customer and streamed progress."
+   }
+  ],
+  "code": [
+   "modules/08-langgraph/LangGraph-Notebooks"
+  ],
+  "qa": [
+   {
+    "t": "00:13:59",
+    "q": "Does short-term memory have a context window limit?",
+    "a": "No. The model has the limit, not the memory. Trim, delete or summarize messages to stay inside it."
+   },
+   {
+    "t": "00:15:34",
+    "q": "Can a graph use more than one checkpointer?",
+    "a": "No, it takes a single checkpointer. You can write a custom one if you need a different behaviour."
+   },
+   {
+    "t": "00:17:05",
+    "q": "What goes in a store and what goes in the checkpointer?",
+    "a": "The checkpointer holds the chat's state, mainly messages. The store holds facts and preferences that should outlive a chat."
+   },
+   {
+    "t": "00:34:51",
+    "q": "Does a memory have to be a tuple or one fixed format?",
+    "a": "Only the namespace is a tuple. The value is a dictionary and its content is up to you."
+   },
+   {
+    "t": "00:48:53",
+    "q": "What is a good way to choose keys?",
+    "a": "Any unique identifier, such as a UUID. Use the user ID as the first namespace part and a category as the second."
+   },
+   {
+    "t": "01:04:26",
+    "q": "Can I turn on semantic search for a store that already has data?",
+    "a": "Not after the store is created. Make a new store with the embedding config and run the memories through it again."
+   },
+   {
+    "t": "01:04:26",
+    "q": "Why use both a checkpointer and a store?",
+    "a": "One handles short-term chat state and the other long-term memory. Developers decide which data belongs in each."
+   },
+   {
+    "t": "01:09:05",
+    "q": "Where do I keep metadata for stored memories?",
+    "a": "Put it in the value dictionary, or use the metadata features of the database, and filter on it in your own logic."
+   },
+   {
+    "t": "01:10:36",
+    "q": "Does the model decide which store to use?",
+    "a": "In the demo no model was involved; a simple if on the word remember chose to save. A model with a memory tool can make that decision."
+   },
+   {
+    "t": "02:11:40",
+    "q": "Is compacting a chat a kind of memory?",
+    "a": "No. It is summarizing messages. Memory types such as episodic and procedural apply to the store."
+   },
+   {
+    "t": "02:14:54",
+    "q": "What does custom mode do?",
+    "a": "It lets a node send its own data to the stream through the writer, such as percent done or a message to the user."
+   },
+   {
+    "t": "02:59:09",
+    "q": "Why not keep everything in the store and skip the checkpointer?",
+    "a": "A user may have hundreds of chats. Chat state per thread is easier to manage and delete in the checkpointer."
+   },
+   {
+    "t": "03:04:32",
+    "q": "What is the difference between the messages and updates stream modes?",
+    "a": "Messages streams LLM tokens. Updates streams what each node changed in the state."
+   },
+   {
+    "t": "03:07:13",
+    "q": "Should the full message history be saved in long-term memory?",
+    "a": "No. Messages stay with the thread and can be summarized; the store keeps preferences and facts."
+   }
+  ],
+  "assignments": [
+   "Try the customer-bot mini project: add memory, checkpointer, store and streaming to your own bot.",
+   "Read the shared streaming notebook and run the stream-mode examples.",
+   "Build a custom store as practice, with help from an AI assistant if you like.",
+   "Read the human in the loop notebook before the next class."
+  ],
+  "short_title": "LangGraph 6: Store and streaming",
+  "colabs": [
+   {
+    "name": "Langgraph Checkpointer and Store",
+    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
+    "shared": true,
+    "note": "Continued from 19 Dec.",
+    "t": "00:06:29",
+    "repo": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb"
+   },
+   {
+    "name": "Langgraph Store",
+    "url": "https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY",
+    "shared": true,
+    "note": "",
+    "t": "00:31:04",
+    "repo": "colab/2026-12-20-langgraph-store.ipynb"
+   }
+  ],
+  "diagram": "flowchart LR\n  A[\"User message\"] --> B[\"Graph with checkpointer\"]\n  B --> C[\"Node reads store\"]\n  C --> D[\"Store search by meaning\"]\n  D --> E[\"Reply\"]\n  E --> F[\"Stream modes to user\"]",
+  "recording_notes": [
+   "Teaching starts at about 00:07:48 after a short recap.",
+   "Break from about 01:24:34 to 01:34:25.",
+   "Open Q&A begins at about 02:52:38."
+  ]
  }
 ]
