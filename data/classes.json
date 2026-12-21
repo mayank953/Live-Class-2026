@@ -14261,14 +14261,6 @@
     "note": "",
     "t": "00:44:04",
     "repo": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb"
-   },
-   {
-    "name": "Langgraph Store",
-    "url": "https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY",
-    "shared": true,
-    "note": "",
-    "t": null,
-    "repo": "colab/2026-12-20-langgraph-store.ipynb"
    }
   ],
   "diagram": "flowchart LR\n  A[\"Compile graph with checkpointer\"] --> B[\"Run with a thread ID\"]\n  B --> C[\"Snapshot saved after each super step\"]\n  C --> D[\"Resume, edit or replay a thread\"]\n  C --> E[\"Trim or summarize long history\"]",
@@ -14545,20 +14537,20 @@
   "short_title": "LangGraph 6: Store and streaming",
   "colabs": [
    {
-    "name": "Langgraph Checkpointer and Store",
-    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
-    "shared": true,
-    "note": "Continued from 19 Dec.",
-    "t": "00:06:29",
-    "repo": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb"
-   },
-   {
     "name": "Langgraph Store",
     "url": "https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY",
     "shared": true,
     "note": "",
     "t": "00:31:04",
     "repo": "colab/2026-12-20-langgraph-store.ipynb"
+   },
+   {
+    "name": "Langgraph Checkpointer and Store",
+    "url": "https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG",
+    "shared": true,
+    "note": "Continued from 19 Dec.",
+    "t": "00:06:29",
+    "repo": "colab/2026-12-19-langgraph-checkpointer-and-store.ipynb"
    }
   ],
   "diagram": "flowchart LR\n  A[\"User message\"] --> B[\"Graph with checkpointer\"]\n  B --> C[\"Node reads store\"]\n  C --> D[\"Store search by meaning\"]\n  D --> E[\"Reply\"]\n  E --> F[\"Stream modes to user\"]",

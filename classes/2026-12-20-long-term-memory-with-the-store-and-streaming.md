@@ -21,8 +21,8 @@ Everything used in this class. **Open** views it; **Download** saves the file. F
 
 | Type | Item | Open | Download |
 |---|---|---|---|
-| Colab notebook | Langgraph Checkpointer and Store | [Colab](https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) · [view on GitHub](../colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) |
 | Colab notebook | Langgraph Store | [Colab](https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-20-langgraph-store.ipynb) · [view on GitHub](../colab/2026-12-20-langgraph-store.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-20-langgraph-store.ipynb) |
+| Colab notebook | Langgraph Checkpointer and Store | [Colab](https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG) · [copy in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) · [view on GitHub](../colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) | [.ipynb](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) |
 | Code folder | `modules/08-langgraph/LangGraph-Notebooks/` | [open](../modules/08-langgraph/LangGraph-Notebooks) | [repo ZIP](https://github.com/mayank953/Live-Class-2026/archive/refs/heads/main.zip) |
 | Doc | Interview questions shared by a student (`interview-questions-genai-and-langgraph.md`) | [open](../docs/interview-questions-genai-and-langgraph.md) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/docs/interview-questions-genai-and-langgraph.md) |
 | Colab | Langgraph Checkpointer and Store (19 Dec Colab) (`2026-12-19-langgraph-checkpointer-and-store.ipynb`) | [open](../colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) | [download](https://github.com/mayank953/Live-Class-2026/raw/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) |
@@ -88,8 +88,8 @@ Click a time to open the transcript at that moment.
 
 | Time | Notebook | Copy in this repo | Note |
 |---|---|---|---|
-| [00:06:29](../transcripts/2026-12-20.vtt#L234) | [Langgraph Checkpointer and Store](https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG) | [`2026-12-19-langgraph-checkpointer-and-store.ipynb`](../colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) | Continued from 19 Dec. |
 | [00:31:04](../transcripts/2026-12-20.vtt#L1229) | [Langgraph Store](https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY) | [`2026-12-20-langgraph-store.ipynb`](../colab/2026-12-20-langgraph-store.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-20-langgraph-store.ipynb) |  |
+| [00:06:29](../transcripts/2026-12-20.vtt#L234) | [Langgraph Checkpointer and Store](https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG) | [`2026-12-19-langgraph-checkpointer-and-store.ipynb`](../colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) · [open in Colab](https://colab.research.google.com/github/mayank953/Live-Class-2026/blob/main/colab/2026-12-19-langgraph-checkpointer-and-store.ipynb) | Continued from 19 Dec. |
 
 ## Code folders
 
