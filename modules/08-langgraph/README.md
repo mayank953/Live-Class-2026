@@ -25,4 +25,6 @@ uv run jupyter lab
 | 43 | Sun 13 Dec 2026 | [LangGraph: Send, Command, Runtime Context, Workflow Patterns](../../classes/2026-12-13-langgraph-send-command-runtime-context-workflow.md) |
 | 44 | Sat 19 Dec 2026 | [LangGraph checkpointers, threads and long chat history](../../classes/2026-12-19-langgraph-checkpointers-threads-and-long-chat.md) |
 | 45 | Sun 20 Dec 2026 | [Long-term memory with the store, and streaming](../../classes/2026-12-20-long-term-memory-with-the-store-and-streaming.md) |
+| 46 | Sat 26 Dec 2026 | [Interrupts and human in the loop in LangGraph](../../classes/2026-12-26-interrupts-and-human-in-the-loop-in-langgraph.md) |
+| 47 | Sun 27 Dec 2026 | [Human-in-the-loop patterns and time travel](../../classes/2026-12-27-human-in-the-loop-patterns-and-time-travel.md) |
 <!-- END GENERATED: classes -->

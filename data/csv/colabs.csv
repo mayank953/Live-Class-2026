@@ -27,3 +27,5 @@ n,date,time,name,drive_url,shared,repo_copy,note
 44,2026-12-19,00:44:04,Langgraph Checkpointer and Store,https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG,yes,colab/2026-12-19-langgraph-checkpointer-and-store.ipynb,
 45,2026-12-20,00:31:04,Langgraph Store,https://colab.research.google.com/drive/15ZrphkVBvLpAZs97tebtTvpVlpde4-UY,yes,colab/2026-12-20-langgraph-store.ipynb,
 45,2026-12-20,00:06:29,Langgraph Checkpointer and Store,https://colab.research.google.com/drive/1CAUzI9gmLYX-ilEfBRslSk4pPjdaMwYG,yes,colab/2026-12-19-langgraph-checkpointer-and-store.ipynb,Continued from 19 Dec.
+46,2026-12-26,00:36:49,Interrupts and HITL,https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW,yes,colab/2026-12-26-interrupts-and-hitl.ipynb,
+47,2026-12-27,00:07:41,Interrupts and HITL,https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW,yes,colab/2026-12-26-interrupts-and-hitl.ipynb,Continued from 26 Dec.

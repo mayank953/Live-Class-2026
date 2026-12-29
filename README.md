@@ -49,7 +49,7 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 | **MCP in LangChain and multi-agent patterns** | 23–25 | Using MCP servers from LangChain agents, then the main multi-agent patterns: subagents, handoffs, routers and skills. | [`modules/05-langchain-mcp-and-multi-agent/`](modules/05-langchain-mcp-and-multi-agent) |
 | **Project 1: Meridian AI** | 26–32 | An end-to-end audit assistant: settings and logging, RAG, LangChain agents, FastAPI, a React screen, Docker and Google Cloud. | [`modules/06-meridian-ai/`](modules/06-meridian-ai) · [project repo](https://github.com/mayank953/meridian-ai-learner) |
 | **Project 2: CrossExam** | 33–38 | A forward-deployed-engineer build from a client problem to a cloud deployment, one git branch per build step. | [`modules/07-crossexam/`](modules/07-crossexam) · [project repo](https://github.com/mayank953/crossexam-project) |
-| **LangGraph** | 39–45 | State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph. | [`modules/08-langgraph/`](modules/08-langgraph) |
+| **LangGraph** | 39–47 | State, nodes and edges, control flow, memory and streaming, human-in-the-loop, subagents and shipping a graph. | [`modules/08-langgraph/`](modules/08-langgraph) |
 <!-- END GENERATED: modules -->
 
 ## Classes
@@ -135,6 +135,8 @@ Already cloned? `git pull` brings the latest classes. Folder names changed in De
 | 43 | Sun 13 | [LangGraph: Send, Command, Runtime Context, Workflow Patterns](classes/2026-12-13-langgraph-send-command-runtime-context-workflow.md) | Module 2 control flow continues: MapReduce with Send, routing with Command, read-only runtime context, five workflow patterns, and a food-delivery complaint desk project. |
 | 44 | Sat 19 | [LangGraph checkpointers, threads and long chat history](classes/2026-12-19-langgraph-checkpointers-threads-and-long-chat.md) | How a LangGraph run saves a snapshot of its state after every super-step, how threads keep runs apart, and how to edit, store and trim that saved state. |
 | 45 | Sun 20 | [Long-term memory with the store, and streaming](classes/2026-12-20-long-term-memory-with-the-store-and-streaming.md) | The store for long-term memory, semantic search over memories, and the LangGraph stream modes for live progress. |
+| 46 | Sat 26 | [Interrupts and human in the loop in LangGraph](classes/2026-12-26-interrupts-and-human-in-the-loop-in-langgraph.md) | How to pause a LangGraph run with interrupt, wait for an answer and resume it, then use that for human approval. |
+| 47 | Sun 27 | [Human-in-the-loop patterns and time travel](classes/2026-12-27-human-in-the-loop-patterns-and-time-travel.md) | Human-in-the-loop patterns, the rules of interrupts, and replaying or forking a graph from a saved checkpoint. |
 <!-- END GENERATED: classes -->
 
 ## More resources

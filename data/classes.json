@@ -14559,5 +14559,542 @@
    "Break from about 01:24:34 to 01:34:25.",
    "Open Q&A begins at about 02:52:38."
   ]
+ },
+ {
+  "n": 46,
+  "date": "2026-12-26",
+  "module": "08-langgraph",
+  "title": "Interrupts and human in the loop in LangGraph",
+  "tagline": "How to pause a LangGraph run with interrupt, wait for an answer and resume it, then use that for human approval.",
+  "page": "classes/2026-12-26-interrupts-and-human-in-the-loop-in-langgraph.md",
+  "transcript": "transcripts/2026-12-26.vtt",
+  "notes": null,
+  "recap": null,
+  "duration": "4 h 28 min",
+  "what_taught": "The class introduced interrupt as the way to pause a graph, with the state saved by a checkpointer under a thread ID, and resumed it with Command. It showed the version v2 output and an order approval example, and explained why the interrupted node runs again from its first line on resume. It then covered common mistakes, typed answers with a response schema, and resuming several parallel interrupts at once by their IDs. It ended with a human in the loop approve or reject graph and an open question round.",
+  "main_ideas": [
+   "An interrupt pauses the graph, saves its state and waits for as long as it takes; it is not only for asking a human.",
+   "Interrupts need a checkpointer and a thread ID, and the resume call must use the same thread ID.",
+   "The value passed in Command(resume=...) becomes the return value of the interrupt call.",
+   "On resume the whole node runs again from its start, so keep run-once work out of the code before interrupt.",
+   "A plain input on a paused thread starts a new run instead of resuming it.",
+   "A response schema fixes the shape of the answer, and a wrong shape or type gives a validation error.",
+   "When parallel nodes interrupt together, resume with a map from each interrupt ID to its answer.",
+   "For human in the loop, a node can route with Command to a proceed or cancel node based on the answer."
+  ],
+  "timeline": [
+   {
+    "t": "00:18:44",
+    "label": "Recap of the LangGraph module",
+    "detail": "Revised the topics covered so far, including control flow, Send, Command, checkpointers, memory, and state versus store."
+   },
+   {
+    "t": "00:28:02",
+    "label": "What an interrupt is",
+    "detail": "Introduced interrupt as pausing a running graph to wait for input, using the official documentation and a graph diagram."
+   },
+   {
+    "t": "00:36:49",
+    "label": "First interrupt in code",
+    "detail": "Built a one-node approval graph in Colab, with a checkpointer and thread ID, and read the pending interrupt from the state."
+   },
+   {
+    "t": "00:56:10",
+    "label": "Resume with Command",
+    "detail": "Resumed the paused graph with Command(resume=True), which becomes the return value of the interrupt call."
+   },
+   {
+    "t": "01:02:12",
+    "label": "The version v2 output",
+    "detail": "Ran the same flow with version v2, which returns an output object with value and interrupts."
+   },
+   {
+    "t": "01:09:12",
+    "label": "Order approval example",
+    "detail": "Built an order graph where a manager's answer routes to charging or to the end with Command."
+   },
+   {
+    "t": "01:30:44",
+    "label": "The node restarts on resume",
+    "detail": "Explained that the interrupted node runs again from its first line, so code before interrupt repeats."
+   },
+   {
+    "t": "01:59:14",
+    "label": "Two common mistakes",
+    "detail": "Showed that resume fails without a checkpointer, and that a plain input on a paused thread starts a new run."
+   },
+   {
+    "t": "02:19:09",
+    "label": "Response schema",
+    "detail": "Used a Pydantic model to define the shape of the answer an interrupt expects."
+   },
+   {
+    "t": "02:34:08",
+    "label": "Validation of the answer",
+    "detail": "Showed that a wrong value or shape is rejected with a validation error."
+   },
+   {
+    "t": "02:40:09",
+    "label": "Several interrupts at once",
+    "detail": "Ran two parallel nodes that both interrupt and listed the pending interrupts."
+   },
+   {
+    "t": "02:46:39",
+    "label": "Resume map",
+    "detail": "Matched each answer to its interrupt ID and resumed both nodes in one call."
+   },
+   {
+    "t": "02:55:24",
+    "label": "Human in the loop approval",
+    "detail": "Built a graph that asks for approval and routes to a proceed or cancel node."
+   },
+   {
+    "t": "03:10:06",
+    "label": "Preview of review and edit",
+    "detail": "Described the next pattern, where a person edits what the AI produced before it continues."
+   },
+   {
+    "t": "03:16:27",
+    "label": "Doubts on runs and checkpoints",
+    "detail": "Discussed multiple runs on one thread, checkpoint IDs, and handling duplicate runs in real applications."
+   }
+  ],
+  "resources": [
+   {
+    "t": "00:12:33",
+    "kind": "notebook",
+    "name": "Memory desk project",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.5_project_memory_desk.ipynb",
+    "url": null,
+    "how_used": "Set earlier as practice for memory and streaming, and asked about at the start."
+   },
+   {
+    "t": "00:15:19",
+    "kind": "repo",
+    "name": "Class GitHub repository",
+    "path": null,
+    "url": "https://github.com/mayank953/Live-Class-2026",
+    "how_used": "Pointed students to the module-wise class pages, transcripts and code."
+   },
+   {
+    "t": "00:28:28",
+    "kind": "slides",
+    "name": "Module 4 slides: human in the loop and time travel",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/Module-4-HITL-Time-Travel-Slides.pdf",
+    "url": null,
+    "how_used": "Used as the board and notes for interrupts and resuming."
+   },
+   {
+    "t": "00:29:53",
+    "kind": "doc",
+    "name": "LangGraph interrupts documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Read for how interrupts pause and resume, common patterns and the rules."
+   },
+   {
+    "t": "00:36:49",
+    "kind": "colab",
+    "name": "Interrupts and HITL",
+    "path": null,
+    "url": "https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW",
+    "how_used": "Main notebook run in class for every interrupt example."
+   },
+   {
+    "t": "00:36:49",
+    "kind": "notebook",
+    "name": "4.1 Interrupts",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.1_interrupts.ipynb",
+    "url": null,
+    "how_used": "Course notebook with the same sign-off, order approval and interrupt examples."
+   },
+   {
+    "t": "01:06:32",
+    "kind": "doc",
+    "name": "LangGraph streaming documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Students were asked to revise the version v2 output format covered in the streaming class."
+   },
+   {
+    "t": "03:02:40",
+    "kind": "notebook",
+    "name": "Refund desk project",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.5_project_refund_desk.ipynb",
+    "url": null,
+    "how_used": "Shown as an example of a larger state for a refund flow with approval."
+   }
+  ],
+  "code": [
+   "modules/08-langgraph/LangGraph-Notebooks"
+  ],
+  "qa": [
+   {
+    "t": "00:24:08",
+    "q": "When should I use Command and when a conditional edge?",
+    "a": "A conditional edge only chooses the next node. Use Command when one step must update state and also choose what runs next."
+   },
+   {
+    "t": "00:47:05",
+    "q": "Can the human answer be anything, or can it be limited to yes and no?",
+    "a": "It can be any value, so limit it yourself, for example with a boolean type and a UI that offers only those choices."
+   },
+   {
+    "t": "00:48:33",
+    "q": "Is human in the loop done with middleware in LangGraph?",
+    "a": "LangGraph has no need for it because you control the graph and can interrupt anywhere. LangChain's middleware is built on this."
+   },
+   {
+    "t": "01:00:59",
+    "q": "How do I reject an approval?",
+    "a": "Resume with False, and let the node route or log it as rejected."
+   },
+   {
+    "t": "01:06:55",
+    "q": "Can a human in the loop wait have a timeout?",
+    "a": "The interrupt itself waits indefinitely. Add your own timer or condition in the application that calls the graph."
+   },
+   {
+    "t": "01:16:45",
+    "q": "Will the state survive if the host restarts?",
+    "a": "Not with in-memory saving. Use a persistent checkpointer such as Postgres."
+   },
+   {
+    "t": "01:25:24",
+    "q": "Can one interrupt ask for several values?",
+    "a": "Yes. Send them together and handle the returned data in the node."
+   },
+   {
+    "t": "01:34:20",
+    "q": "Do earlier nodes run again after an interrupt?",
+    "a": "No. Only the node that called interrupt runs again, from its start."
+   },
+   {
+    "t": "02:46:59",
+    "q": "How do you tell parallel interrupts apart?",
+    "a": "By interrupt ID, which is always unique even when names or values match."
+   },
+   {
+    "t": "03:16:27",
+    "q": "What if several runs happen on the same thread?",
+    "a": "Each has its own checkpoint ID, so you can target one. For interrupts it is simpler to use a separate thread ID."
+   },
+   {
+    "t": "03:46:09",
+    "q": "What does JSON serializable mean?",
+    "a": "A value that can be converted to JSON and back into an object."
+   }
+  ],
+  "assignments": [
+   "Revise interrupts, resume, response schemas and multiple interrupts with the class notebook before the next class."
+  ],
+  "short_title": "LangGraph 7: Interrupts and human in the loop",
+  "colabs": [
+   {
+    "name": "Interrupts and HITL",
+    "url": "https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW",
+    "shared": true,
+    "note": "",
+    "t": "00:36:49",
+    "repo": "colab/2026-12-26-interrupts-and-hitl.ipynb"
+   }
+  ],
+  "diagram": "flowchart LR\n  A[\"Graph runs a node\"] --> B[\"Node calls interrupt\"]\n  B --> C[\"State saved by thread ID\"]\n  C --> D[\"Person or code answers\"]\n  D --> E[\"Resume with Command\"]\n  E --> F[\"Node runs again\"]\n  F --> G[\"Proceed or cancel\"]",
+  "recording_notes": [
+   "Teaching starts at about 00:18:29 with a recap; interrupts begin at about 00:28:02.",
+   "Break from about 01:41:16 to 01:51:46.",
+   "Open Q&A begins at about 03:13:48."
+  ]
+ },
+ {
+  "n": 47,
+  "date": "2026-12-27",
+  "module": "08-langgraph",
+  "title": "Human-in-the-loop patterns and time travel",
+  "tagline": "Human-in-the-loop patterns, the rules of interrupts, and replaying or forking a graph from a saved checkpoint.",
+  "page": "classes/2026-12-27-human-in-the-loop-patterns-and-time-travel.md",
+  "transcript": "transcripts/2026-12-27.vtt",
+  "notes": null,
+  "recap": null,
+  "duration": "4 h 26 min",
+  "what_taught": "The class recapped interrupts and then continued the human-in-the-loop patterns: review and edit, an interrupt inside a tool, and validating an answer in a loop with a conditional edge. It then explained the rules of interrupts, including why a bare try/except breaks the pause and why work done before an interrupt must be idempotent. After the break, time travel was taught with checkpoints and state history: finding a checkpoint, replaying from it, forking with a changed state, and doing both on a graph that has an interrupt. It ended with open questions on parent checkpoints, snapshot storage and passing None on resume.",
+  "main_ideas": [
+   "Four common human-in-the-loop patterns are approve or reject, review and edit, an interrupt inside a tool, and validating the answer.",
+   "A resumed node runs again from its first line, so any side effect before an interrupt must be idempotent or moved after it or into another node.",
+   "An interrupt pauses the graph by raising a special exception, so a bare try/except around it stops the pause from working.",
+   "Keep interrupt calls in the same order inside a node, send only simple serializable values, and use a conditional edge instead of a loop to ask again.",
+   "Every step saves a state snapshot with its own checkpoint ID, and the state history lets you pick the exact point you want to return to.",
+   "Replay runs again from a saved checkpoint with the same state, while fork changes the state first and creates a new branch in the same thread.",
+   "Nodes before the chosen checkpoint are not run again, but later nodes are, including model calls, API calls and interrupts, so results can differ."
+  ],
+  "timeline": [
+   {
+    "t": "00:06:46",
+    "label": "Recap of interrupts",
+    "detail": "Recapped pausing a graph, resuming with Command, typed answers, several interrupts and why the whole node runs again."
+   },
+   {
+    "t": "00:14:43",
+    "label": "Review and edit",
+    "detail": "Built a node that sends generated text to a person and replaces it in state with the edited version."
+   },
+   {
+    "t": "00:19:41",
+    "label": "Interrupts in real assistants",
+    "detail": "Compared interrupts with the clarifying questions that chat assistants ask before starting a task."
+   },
+   {
+    "t": "00:27:45",
+    "label": "Interrupt inside a tool",
+    "detail": "Wrote a send-email tool that pauses for approval and lets the reviewer change the subject or body."
+   },
+   {
+    "t": "00:35:32",
+    "label": "The same approval in a mail connector",
+    "detail": "Showed tool permissions on an assistant's mail connector, where an approval prompt works like an interrupt."
+   },
+   {
+    "t": "00:47:37",
+    "label": "Validate the answer",
+    "detail": "Used a conditional edge to ask for an age again until the answer is a positive integer."
+   },
+   {
+    "t": "01:09:52",
+    "label": "Rules of interrupts",
+    "detail": "Showed that an interrupt raises an exception, so catching every exception stops the graph from pausing."
+   },
+   {
+    "t": "01:25:25",
+    "label": "Order and payload rules",
+    "detail": "Explained index-based matching of resume values, asking again with edges, and keeping payloads simple."
+   },
+   {
+    "t": "01:46:43",
+    "label": "Side effects and idempotency",
+    "detail": "Compared insert with upsert, placed side effects after the interrupt and covered approvals held in an external system."
+   },
+   {
+    "t": "02:07:20",
+    "label": "Time travel",
+    "detail": "Introduced replay and fork as going back to a checkpoint, with Git commits and chat branching as comparisons."
+   },
+   {
+    "t": "02:24:03",
+    "label": "Build the order graph and read history",
+    "detail": "Built a take order, cook and deliver graph, listed its state history and picked the checkpoint just before cook."
+   },
+   {
+    "t": "02:40:11",
+    "label": "Replay",
+    "detail": "Invoked the graph with None and the old checkpoint config, so only the later steps ran again."
+   },
+   {
+    "t": "02:47:53",
+    "label": "Fork",
+    "detail": "Changed the dish with update_state on the old checkpoint and ran the new branch in the same thread."
+   },
+   {
+    "t": "03:01:57",
+    "label": "Time travel with interrupts",
+    "detail": "Replayed and forked a graph with a question node and saw that the interrupt asks again."
+   },
+   {
+    "t": "03:18:52",
+    "label": "Snapshots and parent config",
+    "detail": "Discussed how each snapshot points to its parent, which shows how branches in one thread connect."
+   },
+   {
+    "t": "04:01:53",
+    "label": "Why invoke with None",
+    "detail": "Explained that the saved checkpoint already holds the state, so changes are made with update_state rather than passed again."
+   }
+  ],
+  "resources": [
+   {
+    "t": "00:07:41",
+    "kind": "colab",
+    "name": "Interrupts and HITL",
+    "path": "colab/2026-12-26-interrupts-and-hitl.ipynb",
+    "url": "https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW",
+    "how_used": "The notebook from the previous class, continued through the patterns, the interrupt rules and time travel."
+   },
+   {
+    "t": "00:08:15",
+    "kind": "slides",
+    "name": "Module 4 slides: human-in-the-loop and time travel",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/Module-4-HITL-Time-Travel-Slides.pdf",
+    "url": null,
+    "how_used": "Shown for the recap of interrupts and for the four rules summary."
+   },
+   {
+    "t": "01:03:47",
+    "kind": "notebook",
+    "name": "4.2 Human-in-the-loop patterns and the rules of interrupts",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.2_hitl_patterns.ipynb",
+    "url": null,
+    "how_used": "Repo notebook for revising the patterns and rules; students were told to use the repo notebooks for revision."
+   },
+   {
+    "t": "01:58:59",
+    "kind": "notebook",
+    "name": "4.1 Interrupts: pause and resume",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.1_interrupts.ipynb",
+    "url": null,
+    "how_used": "Repo notebook on interrupts, for revision alongside the live Colab."
+   },
+   {
+    "t": "02:07:20",
+    "kind": "notebook",
+    "name": "4.3 Time travel: replay and fork",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/04-hitl-time-travel/4.3_time_travel.ipynb",
+    "url": null,
+    "how_used": "Repo notebook on the time travel topics taught in this class."
+   },
+   {
+    "t": "00:35:32",
+    "kind": "tool",
+    "name": "Mail connector permissions in a chat assistant",
+    "path": null,
+    "url": null,
+    "source": "Shown on screen in class",
+    "how_used": "Shown with draft creation set to ask for approval, as a real example of a tool interrupt."
+   },
+   {
+    "t": "01:25:25",
+    "kind": "doc",
+    "name": "LangGraph interrupts documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Walked through for the rules on ordering, payloads and side effects."
+   },
+   {
+    "t": "02:10:45",
+    "kind": "doc",
+    "name": "LangGraph time travel documentation",
+    "path": null,
+    "url": null,
+    "source": "Official documentation",
+    "how_used": "Used to introduce replay and fork and what runs again."
+   },
+   {
+    "t": "02:23:44",
+    "kind": "tool",
+    "name": "Retry and branch in a chat assistant",
+    "path": null,
+    "url": null,
+    "source": "Shown on screen in class",
+    "how_used": "Showed retrying a reply and branching into a new chat as a form of time travel."
+   },
+   {
+    "t": "04:14:12",
+    "kind": "notebook",
+    "name": "3.2 Short-term memory",
+    "path": "modules/08-langgraph/LangGraph-Notebooks/03-memory-streaming/3.2_short_term_memory.ipynb",
+    "url": null,
+    "how_used": "Shown as an example of how the repo notebooks explain a topic with diagrams for revision."
+   },
+   {
+    "t": "04:14:38",
+    "kind": "repo",
+    "name": "Course GitHub repository and class pages",
+    "path": null,
+    "url": "https://github.com/mayank953/Live-Class-2026",
+    "how_used": "Students were advised to read the class page and its resources before watching a recording."
+   }
+  ],
+  "code": [
+   "modules/08-langgraph/LangGraph-Notebooks"
+  ],
+  "qa": [
+   {
+    "t": "00:23:13",
+    "q": "Was human-in-the-loop not already covered with LangChain?",
+    "a": "LangChain gives a ready-made human-in-the-loop feature. Here you use interrupt directly, which shows how it works and gives more control."
+   },
+   {
+    "t": "00:40:44",
+    "q": "Does a tool interrupt work if the tool comes from someone else, such as an MCP server?",
+    "a": "Yes. What matters is where the tool is executed, not who wrote it, so approval can happen at execution time."
+   },
+   {
+    "t": "00:44:18",
+    "q": "Why is the content of the AI message empty in the tool example?",
+    "a": "When a model only wants to call a tool, the message carries the tool call and usually has no text content."
+   },
+   {
+    "t": "00:54:45",
+    "q": "Should interrupts be async?",
+    "a": "It depends on the task. If the graph cannot continue without the answer, async adds little; in work that can carry on meanwhile it can help."
+   },
+   {
+    "t": "01:22:10",
+    "q": "What does the checkpointer do in all of this?",
+    "a": "It saves the state so a resume can continue from it. Without a checkpointer you cannot resume."
+   },
+   {
+    "t": "01:32:33",
+    "q": "How do you handle an interrupt that is only sometimes needed?",
+    "a": "Put the interrupt in its own node and use a condition to route to it."
+   },
+   {
+    "t": "02:16:23",
+    "q": "Is time travel the same as idempotency?",
+    "a": "No. Idempotency means repeating an operation leaves the same result. A replayed graph runs the nodes again and model or API calls may answer differently."
+   },
+   {
+    "t": "03:15:10",
+    "q": "Does the checkpoint ID change when you replay?",
+    "a": "The thread ID stays the same, and every step that runs again gets a new checkpoint ID."
+   },
+   {
+    "t": "03:40:59",
+    "q": "Is ReAct a separate workflow pattern?",
+    "a": "ReAct is reasoning and acting in a loop, which is essentially what a tool-using agent does."
+   },
+   {
+    "t": "03:43:39",
+    "q": "Will many state snapshots use up model tokens, and should they be summarized?",
+    "a": "No. Snapshots are database records and are not sent to the model, so there is usually no need to summarize them."
+   },
+   {
+    "t": "03:58:41",
+    "q": "How long should snapshots be kept?",
+    "a": "It is a company retention decision. They are ordinary database data and are useful for history and analysis."
+   },
+   {
+    "t": "04:01:33",
+    "q": "Why pass None when resuming from a checkpoint?",
+    "a": "The checkpoint config already points to the saved state. To change it, use update_state first and then invoke with None."
+   },
+   {
+    "t": "04:05:53",
+    "q": "If you update a state value to the same value it already had, does LangGraph skip it?",
+    "a": "No. LangGraph does not compare old and new values; the update still creates a new checkpoint."
+   }
+  ],
+  "assignments": [
+   "Revise interrupts and time travel with the Colab and the repo notebooks before the next class.",
+   "Create an AWS account ahead of the next project."
+  ],
+  "short_title": "LangGraph 8: HITL patterns and time travel",
+  "colabs": [
+   {
+    "name": "Interrupts and HITL",
+    "url": "https://colab.research.google.com/drive/15iV8oq1ne7U-SZyXBh07Zf7L9A1A13XW",
+    "shared": true,
+    "note": "Continued from 26 Dec.",
+    "t": "00:07:41",
+    "repo": "colab/2026-12-26-interrupts-and-hitl.ipynb"
+   }
+  ],
+  "diagram": "flowchart LR\n  A[\"Node calls interrupt\"] --> B[\"Human approves or edits\"]\n  B --> C[\"Resume and rerun node\"]\n  C --> D[\"Checkpoints in history\"]\n  D --> E[\"Replay same state\"]\n  D --> F[\"Fork changed state\"]",
+  "recording_notes": [
+   "Teaching starts at about 00:06:46.",
+   "Break from about 01:35:04 to 01:42:15.",
+   "Open Q&A begins at about 03:16:45."
+  ]
  }
 ]
